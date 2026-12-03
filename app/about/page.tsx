@@ -1,110 +1,116 @@
-import type { Metadata } from 'next'
-import AboutMe2 from '@/components/AboutMe2'
-import ContactUs from '@/components/ContactUs'
-import FAQs from '@/components/FAQs'
-import MyCreativeProcess from '@/components/MyCreativeProcess'
-import MyCreativeValues from '@/components/MyCreativeValues'
-import MyExpertise from '@/components/MyExpertise'
-import PageHero from '@/components/PageHero'
+import type { Metadata } from "next";
+import AboutMe2 from "@/components/AboutMe2";
+import ContactUs from "@/components/ContactUs";
+import FAQs from "@/components/FAQs";
+import MyCreativeProcess from "@/components/MyCreativeProcess";
+import MyCreativeValues from "@/components/MyCreativeValues";
+import MyExpertise from "@/components/MyExpertise";
+import PageHero from "@/components/PageHero";
 
 export const metadata: Metadata = {
-  title: 'About',
+  title: "About Megan",
   description:
-    'Meet Megan Manicom, a creative marketing specialist helping authors, coaches, and growing brands shape their stories and build meaningful connections.',
+    "Meet Megan Manicom, an author marketing and publishing specialist with more than 10 years helping authors and a record of supporting 120+ eBook publications.",
   alternates: {
-    canonical: '/about',
+    canonical: "/about",
   },
-}
+};
 
-const page = () => {
+export default function AboutPage() {
   return (
-    <section className='bg-white'>
-        <PageHero
-          heading="A Creative Mind Behind Meaningful Ideas."
-          text="I'm Megan Manicom, a creative marketing specialist passionate about bringing stories, brands, and ideas to life through thoughtful design and purposeful marketing."
-          buttonLabel="Work With Me"
-          buttonHref="/contact"
-          rating="4.8/5"
-          clientLabel={"500+ Happy\nClient Worldwide"}
-          clientAvatars={["/home/Ellipse 5.webp", "/home/Ellipse 6.webp", "/home/Ellipse 7.webp", "/home/Ellipse 8.webp"]}
-          partnersHeading="Our Trusted Partners"
-          partnerLogos={[
-            { name: "LOCO", src: "/home/Logo (4).webp", width: 112, height: 26 },
-            { name: "Infinity", src: "/home/Logo (1).webp", width: 50, height: 20 },
-            { name: "N", src: "/home/Logo (2).webp", width: 33, height: 28 },
-            { name: "IPSUM", src: "/home/Logo (3).webp", width: 108, height: 26 },
-          ]}
-        />
-        <AboutMe2
-          eyebrowText="About Me"
-          heading="Turning Creativity Into Something Meaningful."
-          imageSrc="/3d10acc26a868a5485f246941722d40e2d5993dc.webp"
-          imageAlt="Megan Manicom"
-          text={[
-            "Hi, I'm Megan!",
-            "I've always believed that every great idea deserves the opportunity to shine. Whether it's a story waiting to be published, a brand looking to grow, or a creative concept ready to take shape, I love being part of the journey that brings it to life.",
-            "My work brings together design, storytelling, and digital marketing to help authors, entrepreneurs, and brands communicate their ideas with confidence.",
-            "I enjoy the details that make each project unique, from selecting the right visual elements to creating content that truly resonates with an audience.",
-            "For me, it's not just about creating something that looks beautiful. It's about creating something that feels authentic, serves a purpose, and makes a difference.",
-          ]}
-          stats={[
-            { value: 100, suffix: "+", label: "Projects Completed" },
-            { value: 500, suffix: "+", label: "Happy Clients" },
-            { value: 10, suffix: "+", label: "Years of Experience" },
-          ]}
-          buttonLabel="Explore My Work"
-          buttonHref="/work"
-        />
-        <MyExpertise />
-        <MyCreativeProcess
-          eyebrowText="My Approach"
-          heading="Every Detail Has a Purpose."
-          text="I believe meaningful creative work begins with understanding the people and ideas behind each project."
-          buttonLabel="Let's Work Together"
-          buttonHref="/contact"
-          steps={[
-            { number: "01", title: "Listen First", text: "Lorem Ipsum is simply dummy text of the printing and typesetting industry." },
-            { number: "02", title: "Focus on the Details", text: "Lorem Ipsum is simply dummy text of the printing and typesetting industry." },
-            { number: "03", title: "Create With Intention", text: "Lorem Ipsum is simply dummy text of the printing and typesetting industry." },
-            { number: "04", title: "Bring It All Together", text: "Lorem Ipsum is simply dummy text of the printing and typesetting industry." },
-          ]}
-        />
-        <MyCreativeValues />
-        <FAQs
-          eyebrowText="FAQs"
-          heading="Got Questions? I've Got Answers!"
-          description="Everything you need to know about my creative services, working process, and how I can help bring your brand's vision to life."
-          questions={[
-            {
-              question: "What types of projects do you work on?",
-              answer:
-                "Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since 1966.",
-            },
-            {
-              question: "Do you work with first-time authors?",
-              answer:
-                "Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since 1966.",
-            },
-            {
-              question: "Can I request a custom project?",
-              answer:
-                "Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since 1966.",
-            },
-            {
-              question: "What should I include in my project inquiry?",
-              answer:
-                "Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since 1966.",
-            },
-            {
-              question: "How do I get started?",
-              answer:
-                "Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since 1966.",
-            },
-          ]}
-        />
-        <ContactUs />
+    <section className="bg-white">
+      <PageHero
+        heading="Publishing know-how. Thoughtful strategy. Creative follow-through."
+        text="I bring publishing guidance, creative direction, and audience-focused marketing together to help authors connect their work with readers. I also support coaches, speakers, and businesses using books and content to grow their visibility."
+        buttonLabel="Explore the Work"
+        buttonHref="/work"
+      />
+      <AboutMe2
+        eyebrowText="About Megan"
+        heading="A book is more than a manuscript. It can open a path to your next goal."
+        imageSrc="/3d10acc26a868a5485f246941722d40e2d5993dc.webp"
+        imageAlt="Megan Manicom"
+        text={[
+          "I'm Megan Manicom, an author marketing and publishing specialist. For more than a decade, I've helped authors make important decisions around positioning, production, and promotion.",
+          "I've supported the publication of more than 120 eBooks and worked with authors across the United States, United Kingdom, Canada, Australia, and beyond. My work brings practical publishing experience together with design and audience-focused marketing.",
+          "I also help coaches, speakers, and businesses use books and content to build a clearer presence. Whether you need a launch plan, design support, or a longer-term visibility strategy, the work starts with your goals and the people you want to reach.",
+        ]}
+        stats={[
+          { value: 10, suffix: "+", label: "Years Supporting Authors" },
+          { value: 120, suffix: "+", label: "eBooks Supported" },
+          { value: 4, suffix: "+", label: "Countries Served" },
+        ]}
+        buttonLabel="See Selected Work"
+        buttonHref="/work"
+      />
+      <MyExpertise />
+      <MyCreativeProcess
+        eyebrowText="My Approach"
+        heading="A clear process, shaped around your project."
+        text="Every collaboration starts by understanding the work, the audience, and the outcome you want. Then we agree on a practical scope and move through it together."
+        buttonLabel="Talk About Your Project"
+        buttonHref="/contact"
+        steps={[
+          {
+            number: "01",
+            title: "Listen and Understand",
+            text: "Talk through your book or business, who it is for, and what you need help with right now.",
+          },
+          {
+            number: "02",
+            title: "Set the Direction",
+            text: "Clarify the message, priorities, timeline, and services that make sense for your goals.",
+          },
+          {
+            number: "03",
+            title: "Create the Work",
+            text: "Develop the agreed design, publishing materials, and marketing content with care and consistency.",
+          },
+          {
+            number: "04",
+            title: "Prepare the Next Step",
+            text: "Bring the work to launch or delivery, then identify what will support continued visibility.",
+          },
+        ]}
+      />
+      <MyCreativeValues />
+      <FAQs
+        eyebrowText="Frequently Asked Questions"
+        heading="A little more about working together."
+        description="Learn about Megan's background, the kinds of projects she supports, and how a collaboration can take shape."
+        questions={[
+          {
+            question: "What is Megan's background?",
+            answer:
+              "Megan has more than 10 years of experience helping authors get seen and has supported the publication of more than 120 eBooks. Her work brings together publishing support, design, and marketing.",
+          },
+          {
+            question: "Do you work with first-time authors?",
+            answer:
+              "Yes. Megan can help first-time authors understand the steps around positioning, publishing, design, and launch, as well as work with authors who already have books in the market.",
+          },
+          {
+            question: "Can I hire you for one service?",
+            answer:
+              "Yes. Some projects focus on one need, such as a cover or launch plan. Others connect several stages of publishing and marketing. The scope is shaped around your priorities.",
+          },
+          {
+            question: "Where are your clients based?",
+            answer:
+              "Megan has worked with authors in the United States, United Kingdom, Canada, Australia, and other locations.",
+          },
+          {
+            question: "Can you help a business use a book or content to reach customers?",
+            answer:
+              "Yes. Coaches, speakers, and businesses can get support with positioning, author platforms, content, and social media built around their expertise and audience.",
+          },
+        ]}
+      />
+      <ContactUs
+        eyebrow="Work With Megan"
+        heading="Let&apos;s talk about what you want to build."
+        description="Tell me about your book, audience, timing, and the kind of support you have in mind. We can start with the clearest next step for your project."
+      />
     </section>
-  )
+  );
 }
-
-export default page

@@ -4,6 +4,7 @@ import { useEffect, useRef } from "react";
 import gsap from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
 import Image from "next/image";
+import Link from "next/link";
 import { FiArrowRight, FiArrowUpRight } from "react-icons/fi";
 
 const projects = [
@@ -23,7 +24,7 @@ const projects = [
     alt: "Faith Over Feelings and additional book cover designs",
   },
   {
-    title: "Laflaps",
+    title: "LAFLAPS",
     image: "/Laflaps-2-rmb0yhvsha3ffr00yah7lepmdxtfe1ygji3gwdswe8.png",
     alt: "Laflaps: Living a Fruitful Life After Prison System book cover",
   },
@@ -39,13 +40,9 @@ const projects = [
   },
 ];
 
-function ProjectCard({
-  project,
-  projectIndex,
-}: {
-  project: (typeof projects)[number];
-  projectIndex: number;
-}) {
+function ProjectCard({ project }: { project: (typeof projects)[number] }) {
+  const isFeaturedProject = project.title === "LAFLAPS";
+
   return (
     <article data-portfolio-card className="flex w-[78vw] min-w-0 shrink-0 snap-start flex-col sm:w-[42vw] lg:w-auto">
       <div className="flex h-[15.625rem] items-center justify-center rounded-[0.75rem] border border-[#E7E5DF] bg-[#EEEDE8] px-7 py-7 sm:h-[16.875rem] lg:h-[17.5rem]">
@@ -63,15 +60,14 @@ function ProjectCard({
         <h3 className="clash-display text-[1.25rem] font-medium leading-[1.2] text-[#282828]">
           {project.title}
         </h3>
-        <span aria-hidden="true" className="urbanist shrink-0 pt-1 text-xs tabular-nums text-[#999999]">{String(projectIndex + 1).padStart(2, "0")}</span>
       </div>
-      <a
-        href="/contact"
+      <Link
+        href={isFeaturedProject ? "/work/sub-work" : "/contact"}
         className="urbanist group mt-auto inline-flex w-fit items-center gap-3 pt-4 text-[0.8125rem] font-medium text-[#282828] transition-colors hover:text-[#8A6A35] focus-visible:rounded-sm focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#a36e3d]"
       >
-        Discuss a similar project
+        {isFeaturedProject ? "View featured project" : "Discuss a similar project"}
         <FiArrowRight data-button-arrow="right" aria-hidden="true" className="text-[1rem] text-[#A87932]" />
-      </a>
+      </Link>
     </article>
   );
 }
@@ -158,13 +154,13 @@ export default function Projects() {
             </span>
           </div>
           <h2 className="clash-display mt-3 max-w-full break-words text-balance text-[2rem] font-medium leading-[1.1] text-[#282828] sm:text-[clamp(2.25rem,4.2vw,3.5rem)]">
-            Stories, thoughtfully covered.
+            Book Covers, Designed with Purpose.
           </h2>
           <p className="urbanist mt-3 max-w-2xl text-base leading-[1.7] text-[#777777]">
-            A selection of book covers designed to give each story its own clear and memorable first impression.
+            Every title calls for a different visual approach. Browse selected covers created to communicate a book&apos;s subject and tone clearly to potential readers.
           </p>
           </div>
-          <p className="urbanist shrink-0 text-base tracking-wide text-[#777777]">BOOK DESIGN <span className="mx-2 text-[#D9B061]">/</span> 01—06</p>
+          <p className="urbanist shrink-0 text-base tracking-wide text-[#777777]">SELECTED BOOK COVERS</p>
         </header>
 
         <div
@@ -173,8 +169,8 @@ export default function Projects() {
           tabIndex={0}
           className="-mx-4 flex snap-x snap-mandatory scroll-px-4 gap-5 overflow-x-auto overscroll-x-contain px-4 pb-4 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#D9B061] [scrollbar-width:thin] sm:-mx-6 sm:scroll-px-6 sm:gap-6 sm:px-6 lg:mx-0 lg:grid lg:grid-cols-3 lg:gap-x-7 lg:gap-y-10 lg:overflow-visible lg:p-0"
         >
-          {projects.map((project, index) => (
-            <ProjectCard key={project.title} project={project} projectIndex={index} />
+          {projects.map((project) => (
+            <ProjectCard key={project.title} project={project} />
           ))}
         </div>
 

@@ -9,44 +9,44 @@ import { FiArrowUpRight } from "react-icons/fi";
 
 const services = [
   {
-    title: "Author Social Media Marketing",
-    text: "Social media strategy and content support for authors who want to stay visible before, during, and after launch.",
+    title: "Book Marketing & Positioning",
+    text: "Clarify who the book is for, what makes it distinct, and how to connect its message with the readers most likely to value it.",
   },
   {
-    title: "Book Launch Visibility",
-    text: "Launch-focused content, messaging, and posting direction to help build awareness around a new or upcoming book.",
+    title: "Book Launch Strategy",
+    text: "Plan the messaging and activity around pre-launch, release, and the months that follow, with a direction suited to your book and audience.",
   },
   {
-    title: "Book Positioning",
-    text: "Clear messaging around the book, the author, the reader, and the reason people should care.",
+    title: "Social Media Marketing",
+    text: "Build a practical content strategy and support for platforms such as LinkedIn, Instagram, and Facebook, in a voice that still feels like you.",
   },
   {
-    title: "Content Planning",
-    text: "Simple content plans for LinkedIn, Instagram, Facebook, and other platforms so you know what to post and why.",
+    title: "Amazon Discoverability",
+    text: "Review book metadata, keywords, and categories to help readers searching for relevant topics understand and find your book.",
   },
   {
-    title: "Publishing Support",
-    text: "Support with KDP, book setup direction, formatting guidance, and the key steps needed to prepare a book for release.",
+    title: "Editing, Proofreading & KDP Support",
+    text: "Refine your manuscript, address proofreading needs, and get guidance with KDP setup and the practical steps toward publication.",
   },
   {
-    title: "Audience Growth",
-    text: "Practical strategies to reach readers, communities, coaches, speakers, parents, schools, or business audiences, depending on the book.",
+    title: "eBook Design & Formatting",
+    text: "Present your manuscript in a clear, readable digital layout, with typography and structure considered for the intended reading experience.",
   },
   {
-    title: "EBook Design",
-    text: "Professional eBook layouts crafted for clarity, readability, and visual appeal. I design structured, engaging pages that enhance content and provide a seamless reading experience across all devices.",
+    title: "Cover Design & Illustration",
+    text: "Develop a visual direction that reflects the book's subject and tone, and gives readers a clear first impression in print and online listings.",
   },
   {
-    title: "Illustration",
-    text: "Custom illustrations designed to bring ideas to life with creativity and precision. Each piece is tailored to match your concept, style, and audience, ensuring visually compelling results.",
+    title: "Author Branding & Platform",
+    text: "Align your author bio, key messages, website, and social presence so readers and partners can quickly understand your work.",
   },
   {
-    title: "Cover Design",
-    text: "Striking and memorable covers that capture attention instantly. I create designs that reflect your content’s essence while making a strong first impression.",
+    title: "Email, Podcast & Media Outreach",
+    text: "Extend your reach with email marketing, list-building, podcast booking, and media outreach connected to your book and expertise.",
   },
   {
-    title: "Layout & Formatg",
-    text: "Clean and consistent formatting for eBooks and digital publications. From typography to spacing, every detail is refined for a polished and professional finish.",
+    title: "Marketing for Coaches & Businesses",
+    text: "Use books, content, and social media to make your expertise easier to find and give prospective clients a clearer sense of how you can help.",
   },
 ];
 
@@ -166,12 +166,12 @@ export default function ServicesSection() {
               id="services-title"
               className="clash-display mt-3.5 text-[2rem] font-medium leading-[1.2] text-[#282828] sm:text-[2.5rem] lg:mt-[0.94cqw] lg:text-[clamp(2rem,3.76cqw,3.375rem)]"
             >
-              Services Built Around
-              <span className="block">Visibility and Growth</span>
+              Support for the Book,
+              <span className="block">the Launch and Beyond</span>
             </h2>
 
             <p className="urbanist mt-4 text-base leading-[1.7] text-[#777777] lg:mt-[1.32cqw] lg:max-w-[95%]">
-              From book launches to social media content, I help make your message easier to find, understand, and trust.
+              From publishing preparation to ongoing marketing, Megan brings creative and strategic support together around your book, audience, and goals.
             </p>
 
             <div className="mt-5 lg:mt-[1.79cqw]">
@@ -192,8 +192,8 @@ export default function ServicesSection() {
 
             <div className="relative mt-6 aspect-[414/195] w-full overflow-hidden rounded-[1.25rem] lg:mt-[2.26cqw] lg:rounded-[1.89cqw]">
               <Image
-                src="/home/Rectangle 4.webp"
-                alt="Social media post mockups"
+                src="/what-i-offer-author-workspace.webp"
+                alt="Bright workspace with a laptop, books, and a plant"
                 fill
                 className="object-cover"
                 sizes="(min-width: 1024px) 45vw, (min-width: 640px) calc(100vw - 48px), calc(100vw - 32px)"
@@ -222,7 +222,7 @@ export default function ServicesSection() {
                       onClick={() => setActive(isActive ? null : i)}
                       aria-expanded={isActive}
                       aria-controls={panelId}
-                      className={`clash-display grid w-full grid-cols-[1.5rem_minmax(0,1fr)] items-start gap-x-3 text-left text-[1.0625rem] font-medium leading-[1.4] transition-colors duration-300 motion-reduce:transition-none focus-visible:rounded-sm focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#a36e3d] lg:grid-cols-[1.89cqw_minmax(0,1fr)] lg:text-[clamp(1rem,1.51cqw,1.375rem)] cursor-pointer ${
+                      className={`clash-display grid w-full grid-cols-1 items-start text-left text-[1.0625rem] font-medium leading-[1.4] transition-colors duration-300 motion-reduce:transition-none focus-visible:rounded-sm focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#a36e3d] lg:text-[clamp(1rem,1.51cqw,1.375rem)] cursor-pointer ${
                         i === 0 ? "pt-0" : "pt-5 lg:pt-[2.16cqw]"
                       } ${isActive ? "lg:gap-x-[1.42cqw]" : "lg:gap-x-[1.89cqw]"} ${
                         isActive
@@ -230,7 +230,6 @@ export default function ServicesSection() {
                           : "text-[#282828] hover:text-[#D9B061]"
                       }`}
                     >
-                      <span>{String(i + 1).padStart(2, "0")}</span>
                       <span className="min-w-0">{service.title}</span>
                     </button>
                   </h3>
@@ -246,7 +245,7 @@ export default function ServicesSection() {
                     inert={!isActive}
                     className="overflow-hidden"
                   >
-                    <p className="urbanist pt-1.5 pb-2 pl-9 text-sm leading-[1.5] text-[#777777] lg:pt-[0.47cqw] lg:pb-[0.5cqw] lg:pl-[3.31cqw]">
+                    <p className="urbanist pt-1.5 pb-2 text-sm leading-[1.5] text-[#777777] lg:pt-[0.47cqw] lg:pb-[0.5cqw]">
                       {service.text}
                     </p>
                   </div>

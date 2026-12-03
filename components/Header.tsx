@@ -5,12 +5,14 @@ import Image from "next/image";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { FiArrowUpRight } from "react-icons/fi";
-import brandPortrait from "../public/3d10acc26a868a5485f246941722d40e2d5993dc.webp";
+import brandLogo from "../public/Megan_Manicom_Website.webp";
 
 const navLinks = [
   { name: "Home", href: "/" },
   { name: "About", href: "/about" },
   { name: "Work", href: "/work" },
+  { name: "Books", href: "/books" },
+  { name: "Testimonials", href: "/testimonials" },
   { name: "Contact", href: "/contact" },
 ];
 
@@ -22,21 +24,16 @@ export default function Header() {
       <div className="relative mx-auto flex h-[4.5rem] w-full items-center justify-between px-4 sm:px-5 md:h-[6.5rem] md:px-[5%]">
         <Link
           href="/"
-          className="flex shrink-0 items-center gap-[0.575rem] transition-opacity hover:opacity-80 focus-visible:rounded-md focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#282828]"
+          className="flex shrink-0 items-center transition-opacity hover:opacity-80 focus-visible:rounded-md focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#282828]"
         >
-          <span className="relative h-[3.1625rem] w-[3.1625rem] overflow-hidden rounded-full border border-[#282828] bg-[#F4F4F4] md:h-[3.88125rem] md:w-[3.88125rem]">
-            <Image
-              src={brandPortrait}
-              alt="Megan"
-              fill
-              loading="eager"
-              className="object-contain object-bottom"
-              sizes="(min-width: 1578px) 3.94vw, (min-width: 768px) 62px, 51px"
-            />
-          </span>
-          <span className="clash-display text-[2.15625rem] font-medium leading-none tracking-tight text-[#282828] md:text-[2.44375rem]">
-            Megan
-          </span>
+          <Image
+            src={brandLogo}
+            alt="Megan Manicom"
+            width={126}
+            height={84}
+            loading="eager"
+            className="h-[3.75rem] w-[5.625rem] object-contain md:h-[5.25rem] md:w-[7.875rem]"
+          />
         </Link>
 
         <Suspense fallback={<DesktopNavigationFallback />}>
@@ -87,13 +84,13 @@ function DesktopNavigationFallback() {
   return (
     <nav
       aria-label="Main navigation"
-      className="urbanist absolute left-1/2 top-1/2 hidden w-[19.98125rem] -translate-x-1/2 -translate-y-1/2 items-center rounded-full bg-[#D9B061] p-[0.14375rem] shadow-[0_0.3125rem_0.75rem_rgba(0,0,0,0.16)] md:flex"
+      className="urbanist absolute left-1/2 top-1/2 hidden w-[24rem] -translate-x-1/2 -translate-y-1/2 items-center rounded-full bg-[#D9B061] p-[0.14375rem] shadow-[0_0.3125rem_0.75rem_rgba(0,0,0,0.16)] md:flex"
     >
       {navLinks.map((link) => (
         <Link
           key={link.name}
           href={link.href}
-          className="flex h-[2.3rem] flex-1 items-center justify-center rounded-full text-[0.8625rem] font-medium text-[#282828] transition-colors hover:bg-white/20 focus-visible:outline-2 focus-visible:outline-offset-1 focus-visible:outline-[#282828]"
+          className={`flex h-[2.3rem] min-w-0 ${link.name === "Testimonials" ? "flex-[1.25]" : "flex-1"} items-center justify-center whitespace-nowrap rounded-full text-xs font-medium text-[#282828] transition-colors hover:bg-white/20 focus-visible:outline-2 focus-visible:outline-offset-1 focus-visible:outline-[#282828]`}
         >
           {link.name}
         </Link>
@@ -108,7 +105,7 @@ function DesktopNavigation() {
   return (
     <nav
       aria-label="Main navigation"
-      className="urbanist absolute left-1/2 top-1/2 hidden w-[19.98125rem] -translate-x-1/2 -translate-y-1/2 items-center rounded-full bg-[#D9B061] p-[0.14375rem] shadow-[0_0.3125rem_0.75rem_rgba(0,0,0,0.16)] md:flex"
+      className="urbanist absolute left-1/2 top-1/2 hidden w-[24rem] -translate-x-1/2 -translate-y-1/2 items-center rounded-full bg-[#D9B061] p-[0.14375rem] shadow-[0_0.3125rem_0.75rem_rgba(0,0,0,0.16)] md:flex"
     >
       {navLinks.map((link) => {
         const isActive =
@@ -120,10 +117,10 @@ function DesktopNavigation() {
             key={link.name}
             href={link.href}
             aria-current={isActive ? "page" : undefined}
-            className={`flex h-[2.3rem] items-center justify-center rounded-full text-[0.8625rem] font-normal transition-colors focus-visible:outline-2 focus-visible:outline-offset-1 focus-visible:outline-[#282828] ${
+            className={`flex h-[2.3rem] min-w-0 ${link.name === "Testimonials" ? "flex-[1.25]" : "flex-1"} items-center justify-center whitespace-nowrap rounded-full text-xs font-normal transition-colors focus-visible:outline-2 focus-visible:outline-offset-1 focus-visible:outline-[#282828] ${
               isActive
-                ? "bg-[#282828] font-medium px-[0.646875rem] text-[#D9B061] shadow-sm hover:bg-[#1E1E1E]"
-                : "flex-1 font-medium text-[#282828] hover:bg-white/10"
+                ? "bg-[#282828] px-1.5 font-medium text-[#D9B061] shadow-sm hover:bg-[#1E1E1E]"
+                : "font-medium text-[#282828] hover:bg-white/10"
             }`}
           >
             {link.name}

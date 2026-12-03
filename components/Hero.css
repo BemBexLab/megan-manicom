@@ -11,7 +11,7 @@
   position: relative;
   container-type: inline-size;
   display: grid;
-  grid-template-areas: "title" "portrait" "intro" "rating" "partners";
+  grid-template-areas: "title" "portrait" "intro";
   gap: 1.75rem;
   width: 100%;
   margin-inline: auto;
@@ -128,91 +128,6 @@
   color: #282828;
 }
 
-.hero-rating {
-  grid-area: rating;
-  z-index: 3;
-  justify-self: center;
-  min-width: 0;
-  margin-top: 0.25rem;
-}
-
-.hero-avatars {
-  display: flex;
-  margin-bottom: 0.5rem;
-}
-.hero-avatar {
-  width: 2.25rem;
-  height: 2.25rem;
-  border: 0.0625rem solid #fff;
-  border-radius: 50%;
-  object-fit: cover;
-}
-.hero-avatar + .hero-avatar {
-  margin-left: -0.625rem;
-}
-.hero-rating-details {
-  display: flex;
-  align-items: center;
-  gap: 1rem;
-}
-.hero-score {
-  font-size: 3.625rem;
-  font-weight: 600;
-  line-height: 1;
-  letter-spacing: 0;
-  white-space: nowrap;
-}
-.hero-rating-caption {
-  font-size: 1rem;
-  line-height: 1.4;
-}
-
-.hero-partners {
-  grid-area: partners;
-  z-index: 3;
-  align-self: end;
-  width: 100%;
-  max-width: 25rem;
-  min-width: 0;
-  margin-inline: auto;
-}
-.hero-partners-heading {
-  display: flex;
-  align-items: center;
-  gap: 0.5rem;
-  font-size: 1rem;
-  line-height: 1.4;
-  white-space: nowrap;
-}
-.hero-partners-heading::before,
-.hero-partners-heading::after {
-  content: "";
-  flex: 1;
-  height: 0.0625rem;
-  background: linear-gradient(to right, transparent, #aaa);
-}
-.hero-partners-heading::after {
-  transform: rotate(180deg);
-}
-.hero-partner-logos {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  gap: clamp(0.75rem, 2vw, 1.375rem);
-  margin-top: 1.25rem;
-}
-.hero-partner-logo {
-  width: auto;
-  height: 1.125rem;
-  object-fit: contain;
-}
-.hero-partner-logo:nth-child(2) {
-  height: 0.875rem;
-}
-.hero-partner-logo:nth-child(3) {
-  height: 1.25rem;
-}
-
 @media (min-width: 768px) {
   .hero-section {
     padding-top: 9.375rem;
@@ -222,7 +137,7 @@
 @media (min-width: 640px) and (max-width: 1023px) {
   .hero-frame {
     grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
-    grid-template-areas: "title portrait" "intro portrait" "rating partners";
+    grid-template-areas: "title portrait" "intro portrait";
     gap: 1.75rem 1.5rem;
     padding: 2.25rem 2rem 0;
   }
@@ -238,9 +153,6 @@
   .hero-intro {
     align-self: start;
     text-align: left;
-  }
-  .hero-rating {
-    justify-self: start;
   }
 }
 
@@ -313,53 +225,5 @@
   .hero-cta-icon svg {
     width: 65%;
     height: 65%;
-  }
-  .hero-rating {
-    position: absolute;
-    bottom: 6%;
-    left: 5%;
-    margin: 0;
-  }
-  .hero-avatar {
-    width: 2.65cqw;
-    height: 2.65cqw;
-  }
-  .hero-avatar + .hero-avatar {
-    margin-left: -1.05cqw;
-  }
-  .hero-avatars {
-    margin-bottom: 0.9cqw;
-  }
-  .hero-rating-details {
-    gap: 1.3cqw;
-  }
-  .hero-score {
-    font-size: 4.62cqw;
-  }
-  .hero-rating-caption {
-    font-size: 1rem;
-  }
-  .hero-partners {
-    position: absolute;
-    right: 5.4%;
-    bottom: 7.3%;
-    width: 29%;
-    max-width: none;
-  }
-  .hero-partners-heading {
-    font-size: 1rem;
-  }
-  .hero-partner-logos {
-    gap: 1.8cqw;
-    margin-top: 1.8cqw;
-  }
-  .hero-partner-logo {
-    height: 1.35cqw;
-  }
-  .hero-partner-logo:nth-child(2) {
-    height: 1.08cqw;
-  }
-  .hero-partner-logo:nth-child(3) {
-    height: 1.54cqw;
   }
 }

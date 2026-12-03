@@ -8,24 +8,20 @@ import { FiArrowUpRight } from "react-icons/fi";
 
 const expertise = [
   {
-    number: "01",
-    title: "Social Media Marketing",
-    text: "Creating engaging content and thoughtful strategies that help brands build their presence and connect with their audience.",
+    title: "Publishing & Book Design",
+    text: "Prepare a polished book with editing and proofing support, eBook formatting, cover design, illustration, and guidance through KDP setup.",
   },
   {
-    number: "02",
-    title: "Book Cover & eBook Design",
-    text: "Designing visually appealing book covers and carefully formatted interiors that enhance the reading experience.",
+    title: "Book Marketing & Launches",
+    text: "Position your book, plan launch communications, and build a marketing rhythm that can continue after publication.",
   },
   {
-    number: "03",
-    title: "Author Branding & Book Marketing",
-    text: "Helping authors establish their identity, promote their work, and connect with readers through creative marketing.",
+    title: "Author Visibility",
+    text: "Connect author branding, social content, Amazon metadata, email, and outreach around the readers you want to reach.",
   },
   {
-    number: "04",
-    title: "Publishing Support",
-    text: "Supporting authors through the design, formatting, and preparation stages of bringing their books to market.",
+    title: "Business Content Strategy",
+    text: "Help coaches, speakers, and growing businesses shape a clear message and purposeful content that supports their wider goals.",
   },
 ];
 
@@ -96,20 +92,20 @@ export default function MyExpertise() {
               id="expertise-title"
               className="clash-display mt-3 break-words text-[clamp(1.75rem,5vw,2.5rem)] font-medium leading-[1.2] text-[#282828] min-[75rem]:mt-[0.7cqw] min-[75rem]:text-[clamp(2rem,3.56cqw,3.1875rem)]"
             >
-              Helping Great Ideas Find Their Place.
+              Strategy and Creative Support for Books and Brands.
             </h2>
 
             <p className="urbanist mt-4 text-base leading-[1.7] text-[#777777] min-[75rem]:mt-[1.32cqw]">
-              I bring together creativity, design, and marketing to help
-              individuals and businesses turn their visions into engaging
-              experiences.
+              From preparing a book for publication to building an ongoing
+              content plan, I connect the decisions that help the right people
+              understand and engage with your work.
             </p>
 
             <Link
               href="/work"
               className="urbanist mt-7 inline-flex w-fit max-w-full items-center gap-2 rounded-full bg-[#D9B061] py-1.5 pl-3 pr-1.5 text-sm text-[#282828] shadow-[0_0.5rem_0.75rem_rgba(0,0,0,0.18)] transition-all duration-200 hover:bg-accent-hover hover:shadow-[0_0.6875rem_1.0625rem_rgba(0,0,0,0.2)] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#282828] min-[75rem]:mt-[2.35cqw] min-[75rem]:gap-[0.66cqw] min-[75rem]:py-[0.56cqw] min-[75rem]:pl-[1.13cqw] min-[75rem]:pr-[0.56cqw] min-[75rem]:text-[clamp(0.75rem,1.13cqw,1rem)]"
             >
-              Discover My Services
+              Explore the Work
               <span className="flex h-7 w-7 shrink-0 items-center justify-center rounded-full bg-[#282828] text-[#D9B061] min-[75rem]:h-[2.63cqw] min-[75rem]:w-[2.63cqw]">
                 <FiArrowUpRight data-button-arrow="up-right"
                   aria-hidden="true"
@@ -120,25 +116,18 @@ export default function MyExpertise() {
             </Link>
           </div>
 
-          <ol
-            aria-label="Areas of expertise"
+          <ul
             className="isolate grid w-full min-w-0 list-none grid-cols-1 gap-4 sm:grid-cols-2 sm:gap-5 min-[75rem]:block"
           >
             {expertise.map((item, index) => (
               <li
-                key={item.number}
+                key={item.title}
                 data-expertise-card
                 className="relative min-w-0 rounded-lg border border-[#E1E1E1] border-t-[0.1875rem] border-t-[#D9B061] bg-[#FBFBFB] p-5 sm:p-6 min-[75rem]:min-h-[15.96cqw] min-[75rem]:rounded-none min-[75rem]:border-0 min-[75rem]:bg-transparent min-[75rem]:bg-[length:100%_100%] min-[75rem]:bg-no-repeat min-[75rem]:px-[2.04cqw] min-[75rem]:pb-[3.75cqw] min-[75rem]:pt-[1.16cqw] min-[75rem]:[background-image:var(--expertise-background)] min-[75rem]:[&:not(:first-child)]:-mt-[3cqw]"
                 style={{
                   "--expertise-background": `url("${index % 2 === 0 ? "/Union.webp" : "/Union%20(1).webp"}")`,
                 } as CSSProperties}
               >
-                <span
-                  aria-hidden="true"
-                  className="urbanist block text-sm font-medium leading-[1.2] tracking-widest text-[#946A24] min-[75rem]:pl-[0.55cqw] min-[75rem]:text-[clamp(1.125rem,1.88cqw,1.6875rem)] min-[75rem]:font-normal min-[75rem]:tracking-normal min-[75rem]:text-[#282828]"
-                >
-                  {item.number}
-                </span>
                 <h3 className="clash-display mt-4 break-words text-xl font-medium leading-[1.3] text-[#282828] min-[75rem]:mt-[1.32cqw] min-[75rem]:text-[clamp(1rem,1.76cqw,1.5625rem)]">
                   {item.title}
                 </h3>
@@ -147,7 +136,7 @@ export default function MyExpertise() {
                 </p>
               </li>
             ))}
-          </ol>
+          </ul>
         </div>
       </div>
     </section>

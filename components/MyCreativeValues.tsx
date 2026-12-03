@@ -9,31 +9,31 @@ import { FiArrowLeft, FiArrowRight, FiArrowUpRight } from "react-icons/fi";
 const values = [
   {
     step: "01",
-    label: "Strategy And Planning",
-    title: "Creativity",
+    label: "Audience First",
+    title: "Start with the reader",
     description:
-      "Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since 1966.",
+      "Useful marketing starts with understanding who the work is for, what they need, and why the message matters to them.",
   },
   {
     step: "02",
-    label: "Content Strategy",
-    title: "Authenticity",
+    label: "Keep Your Voice",
+    title: "Sound like you",
     description:
-      "I create thoughtful content that sounds true to your brand and builds meaningful connections with the people you want to reach.",
+      "Your book and brand should feel recognizable wherever people find you. The work keeps your voice and perspective at the center.",
   },
   {
     step: "03",
-    label: "Creative Execution",
-    title: "Collaboration",
+    label: "Connected Work",
+    title: "One clear direction",
     description:
-      "The best ideas grow through open collaboration, careful craft, and a shared commitment to creating work that matters.",
+      "Design, publishing, and marketing decisions work better when they support the same audience and goal.",
   },
   {
     step: "04",
-    label: "Growth Optimization",
-    title: "Meaningful Growth",
+    label: "Beyond Launch",
+    title: "Build visibility over time",
     description:
-      "Every detail has a purpose: helping your brand grow with a clear voice, considered strategy, and lasting impact.",
+      "A launch is a beginning. A practical plan helps you keep sharing the book and its ideas after release day.",
   },
 ];
 
@@ -87,19 +87,18 @@ export default function MyCreativeValues() {
               className="h-4 w-4 rounded-full border-3 border-[#282828] bg-[#D9B061]"
             />
             <span className="urbanist text-[1rem] text-[#777777]">
-              My Creative Values
+              How I Work
             </span>
           </div>
 
           <h2 className="clash-display my-2 max-w-full text-[2rem] font-medium leading-[1.05] text-[#282828] sm:text-[clamp(2.25rem,4.2vw,3.5rem)]">
-            The Values Behind My Work.
+            Thoughtful Work, Clear Reasons.
           </h2>
 
           <p className="urbanist mt-3 max-w-2xl text-base leading-[1.7] text-[#777777]">
-            My work is guided by creativity, authenticity, and a passion for
-            meaningful connections. I believe in thoughtful design, open
-            collaboration, and delivering quality work that reflects each
-            client&apos;s unique vision and brings their ideas to life.
+            The best support respects your voice, your audience, and the goals
+            behind the project. I keep the work collaborative, practical, and
+            connected from the first decision to the final deliverable.
           </p>
 
           <Link

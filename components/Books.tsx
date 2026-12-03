@@ -4,57 +4,66 @@ import { FiArrowUpRight, FiBookOpen } from "react-icons/fi";
 
 export type Book = {
   id: string;
+  title: string;
   src: string;
   alt: string;
   href?: string;
 };
 
 // Add your cover paths here, or pass a custom books array to this component.
-const bookCovers: Book[] = [
+export const bookCovers: Book[] = [
   {
     id: "book-01",
+    title: "Tales of the Hippie Dippie Gardener",
     src: "https://m.media-amazon.com/images/I/71opV+x8R5L._SY425_.jpg",
     alt: "Tales of the Hippie Dippie Gardener",
     href: "",
   },
   {
     id: "book-02",
+    title: "El Color del Renacer: Memorias de Fe, Tierra y Renacimiento (Spanish Edition)",
     src: "https://m.media-amazon.com/images/I/51kKrXJP3ZL._SY522_.jpg",
     alt: "El Color del Renacer: Memorias de Fe, Tierra y Renacimiento (Spanish Edition)",
     href: "",
   },
   {
     id: "book-03",
+    title: "Fresh Paths Unfolding: Vera's Journey Continues",
     src: "https://m.media-amazon.com/images/I/81dKKg+R5EL._SY425_.jpg",
-    alt: "FRESH PATHS UNFOLDING: VERA’S JOURNEY CONTINUES",
+    alt: "Fresh Paths Unfolding: Vera's Journey Continues",
     href: "",
   },
   {
     id: "book-04",
+    title: "LAFLAPS: Living a Fruitful Life After Prison System",
     src: "https://m.media-amazon.com/images/I/71juM83U+cL._SY466_.jpg",
     alt: "LAFLAPS: Living A Fruitful Life After Prison System",
     href: "",
   },
   {
     id: "book-05",
+    title: "Forged in the Mountains: A Family's Resilience",
     src: "https://m.media-amazon.com/images/I/71+QHcaqVKL._SY466_.jpg",
     alt: "Forged in the Mountains: A Family's Resilience",
     href: "",
   },
   {
     id: "book-06",
+    title: "The Time Capsule",
     src: "https://m.media-amazon.com/images/I/613ypngHL7L._SY466_.jpg",
     alt: "THE TIME CAPSULE",
     href: "",
   },
   {
     id: "book-07",
+    title: "Through the Eye of the Storm",
     src: "https://m.media-amazon.com/images/I/61HZcMSR5EL._SY522_.jpg",
     alt: "Through The Eye of The Storm",
     href: "",
   },
   {
     id: "book-08",
+    title: "God Carried Me: A Testament to Faith Through Life's Storms",
     src: "https://m.media-amazon.com/images/I/61SwnA42oIL._SY466_.jpg",
     alt: "God Carried Me: A Testament to Faith Through Life's Storms",
     href: "",
@@ -75,16 +84,16 @@ export default function Books({ books = bookCovers }: { books?: Book[] }) {
               className="h-4 w-4 rounded-full border-3 border-[#282828] bg-[#D9B061]"
             />
             <span className="urbanist text-[1rem] leading-[1.4] text-[#777777]">
-              Books &amp; Creative Projects
+              Selected Book Covers &amp; Interiors
             </span>
           </div>
           <h2 className="clash-display mt-3 text-balance text-[2rem] font-medium leading-[1.15] tracking-tight text-[#282828] sm:text-[clamp(2.25rem,4.2vw,3.5rem)]">
-            Every Cover Tells A Story.
+            Thoughtful Design for Every Story.
           </h2>
           <p className="urbanist mx-auto mt-4 max-w-2xl text-base leading-[1.7] text-[#777777]">
-            A selection of book covers, eBooks, and illustrations, thoughtfully
-            designed to bring each author&apos;s story to life. Explore the
-            details that make every project its own.
+            These selected projects span memoir, faith, family, and children&apos;s
+            books. Each cover gives readers an early sense of the story and a
+            clear first point of connection with the author&apos;s work.
           </p>
         </header>
 
@@ -154,7 +163,13 @@ export default function Books({ books = bookCovers }: { books?: Book[] }) {
           })}
         </ul>
 
-        <div className="mt-8 flex justify-center sm:mt-10">
+        <div className="mt-8 flex flex-col items-center justify-center gap-4 sm:mt-10 sm:flex-row">
+          <Link
+            href="/books"
+            className="urbanist rounded-full border border-[#282828] px-5 py-3 text-base font-medium text-[#282828] transition-colors hover:bg-[#282828] hover:text-white focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#282828]"
+          >
+            Explore All Books
+          </Link>
           <Link
             href="/contact"
             className="urbanist inline-flex items-center gap-2 rounded-full bg-[#D9B061] py-1.5 pl-4 pr-1.5 text-[0.9375rem] font-medium text-[#282828] shadow-[0_0.5rem_1rem_rgba(0,0,0,0.16)] hover:bg-accent-hover focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#282828]"

@@ -1,37 +1,69 @@
+import type { Metadata } from "next";
 import PageHero from "@/components/PageHero";
-import React from "react";
 
-const page = () => {
+export const metadata: Metadata = {
+  title: "Privacy Policy",
+  description:
+    "Learn how the contact form on Megan Manicom's website handles the information you choose to share.",
+};
+
+export default function PrivacyPolicyPage() {
   return (
     <section className="bg-white">
       <PageHero
         heading="Privacy Policy"
-        text="This Privacy Policy outlines how we collect, use, and protect your personal information when you visit our website. We are committed to ensuring that your privacy is protected and that your personal information is handled responsibly."
-        buttonLabel="Work With Me"
-        buttonHref="/contact"
-        rating="4.8/5"
-        clientLabel={"500+ Happy\nClient Worldwide"}
-        clientAvatars={[
-          "/home/Ellipse 5.webp",
-          "/home/Ellipse 6.webp",
-          "/home/Ellipse 7.webp",
-          "/home/Ellipse 8.webp",
-        ]}
-        partnersHeading="Our Trusted Partners"
-        partnerLogos={[
-          { name: "LOCO", src: "/home/Logo (4).webp", width: 112, height: 26 },
-          {
-            name: "Infinity",
-            src: "/home/Logo (1).webp",
-            width: 50,
-            height: 20,
-          },
-          { name: "N", src: "/home/Logo (2).webp", width: 33, height: 28 },
-          { name: "IPSUM", src: "/home/Logo (3).webp", width: 108, height: 26 },
-        ]}
+        text="The project enquiry form prepares an email for you to review and send from your own email app. This page explains what information the form includes and what happens when you choose to send it."
+        buttonLabel="Contact Megan"
+        buttonHref="mailto:info@meganmanicom.com"
       />
+      <section
+        aria-labelledby="privacy-details-heading"
+        className="section-spacing w-full bg-[#F7F7F7] px-5 sm:px-[5.1%]"
+      >
+        <div className="mx-auto w-full max-w-6xl">
+          <h2
+            id="privacy-details-heading"
+            className="clash-display max-w-3xl text-[2rem] font-medium leading-[1.15] text-[#282828] sm:text-[clamp(2.25rem,4.2vw,3.5rem)]"
+          >
+            How the enquiry form works
+          </h2>
+          <div className="mt-7 grid gap-5 md:grid-cols-2 lg:mt-9">
+            <article className="rounded-2xl border border-[#E5E5E5] bg-white p-5 sm:p-6">
+              <h3 className="clash-display text-xl font-medium text-[#282828]">
+                Information in your message
+              </h3>
+              <p className="urbanist mt-3 text-base leading-[1.7] text-[#666666]">
+                The form includes your name, email address, selected service,
+                and message. Your phone number is optional. The form prepares
+                these details in an email; it does not upload them to or store
+                them in a database on this website. You can review, edit, or
+                close the message before sending it.
+              </p>
+            </article>
+            <article className="rounded-2xl border border-[#E5E5E5] bg-white p-5 sm:p-6">
+              <h3 className="clash-display text-xl font-medium text-[#282828]">
+                Sending your enquiry
+              </h3>
+              <p className="urbanist mt-3 text-base leading-[1.7] text-[#666666]">
+                Submitting opens your device&apos;s configured email app. Your
+                details are sent only if you choose to send the email. If you
+                do, the message goes to info@meganmanicom.com and is handled
+                through the email services involved in sending and receiving
+                it.
+              </p>
+            </article>
+            <article className="rounded-2xl border border-[#E5E5E5] bg-white p-5 sm:p-6 md:col-span-2">
+              <h3 className="clash-display text-xl font-medium text-[#282828]">
+                Questions about an enquiry
+              </h3>
+              <p className="urbanist mt-3 text-base leading-[1.7] text-[#666666]">
+                For questions about information you have sent to Megan by
+                email, contact info@meganmanicom.com.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
     </section>
   );
-};
-
-export default page;
+}

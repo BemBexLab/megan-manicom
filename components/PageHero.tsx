@@ -2,7 +2,6 @@
 
 import { useEffect, useRef } from "react";
 import gsap from "gsap";
-import Image from "next/image";
 import Link from "next/link";
 import { FiArrowUpRight } from "react-icons/fi";
 
@@ -11,16 +10,6 @@ type PageHeroProps = {
   text: string;
   buttonLabel: string;
   buttonHref: string;
-  rating?: string;
-  clientLabel?: string;
-  clientAvatars?: string[];
-  partnersHeading?: string;
-  partnerLogos?: {
-    name: string;
-    src: string;
-    width: number;
-    height: number;
-  }[];
 };
 
 export default function PageHero({
@@ -28,11 +17,6 @@ export default function PageHero({
   text,
   buttonLabel,
   buttonHref,
-  rating,
-  clientLabel,
-  clientAvatars = [],
-  partnersHeading,
-  partnerLogos = [],
 }: PageHeroProps) {
   const sectionRef = useRef<HTMLElement>(null);
 
@@ -71,17 +55,6 @@ export default function PageHero({
               ease: "power2.out",
             },
             "-=0.25",
-          )
-          .from(
-            ["[data-pagehero-rating]", "[data-pagehero-partners]"],
-            {
-              y: 14,
-              autoAlpha: 0,
-              duration: 0.5,
-              stagger: 0.12,
-              ease: "power2.out",
-            },
-            "-=0.2",
           );
       }, section);
 
@@ -111,7 +84,10 @@ export default function PageHero({
           >
             {heading}
           </h1>
-          <p data-pagehero-copy className="urbanist mx-auto mt-4 max-w-2xl text-base leading-[1.7] text-[#777777] min-[900px]:mt-[1.6cqw] min-[900px]:max-w-[66%]">
+          <p
+            data-pagehero-copy
+            className="urbanist mx-auto mt-4 max-w-2xl text-base leading-[1.7] text-[#777777] min-[900px]:mt-[1.6cqw] min-[900px]:max-w-[66%]"
+          >
             {text}
           </p>
           <Link
@@ -121,7 +97,8 @@ export default function PageHero({
           >
             {buttonLabel}
             <span className="flex h-4 w-4 shrink-0 items-center justify-center rounded-full bg-[#D9B061] text-[#282828] transition-colors duration-200 group-hover:bg-[#282828] group-hover:text-[#D9B061] min-[900px]:h-[1.5cqw] min-[900px]:w-[1.5cqw]">
-              <FiArrowUpRight data-button-arrow="up-right"
+              <FiArrowUpRight
+                data-button-arrow="up-right"
                 aria-hidden="true"
                 size="0.75rem"
                 className="min-[900px]:h-[0.9cqw] min-[900px]:w-[0.9cqw]"
@@ -129,66 +106,6 @@ export default function PageHero({
             </span>
           </Link>
         </header>
-
-        {/* {(rating || clientLabel || clientAvatars.length > 0) && (
-          <div data-pagehero-rating className="relative z-10 mt-12 self-start text-left min-[900px]:absolute min-[900px]:bottom-[5.3%] min-[900px]:left-[5.2%] min-[900px]:mt-0">
-            {clientAvatars.length > 0 && (
-              <div className="mb-2 flex" aria-hidden="true">
-                {clientAvatars.map((avatar) => (
-                  <Image
-                    key={avatar}
-                    src={avatar}
-                    alt=""
-                    width={40}
-                    height={40}
-                    sizes="(min-width: 1024px) 3cqw, 32px"
-                    className="relative h-8 w-8 rounded-full border border-white object-cover first:z-10 [&:not(:first-child)]:-ml-[0.4375rem] min-[900px]:h-[2.75cqw] min-[900px]:w-[2.75cqw] min-[900px]:[&:not(:first-child)]:-ml-[0.65cqw]"
-                  />
-                ))}
-              </div>
-            )}
-            <div className="flex items-center gap-3 min-[900px]:gap-[1.1cqw]">
-              {rating && (
-                <span className="urbanist text-[2.75rem] font-semibold leading-none tracking-[-0.04em] text-[#282828] min-[900px]:text-[4.7cqw]">
-                  {rating}
-                </span>
-              )}
-              {clientLabel && (
-                <p className="urbanist whitespace-pre-line text-base leading-[1.5] text-[#282828]">
-                  {clientLabel}
-                </p>
-              )}
-            </div>
-          </div>
-        )} */}
-
-        {/* {partnersHeading && partnerLogos.length > 0 && (
-          <div data-pagehero-partners className="relative z-10 mt-10 w-full max-w-[22.5rem] min-[900px]:absolute min-[900px]:bottom-[5.3%] min-[900px]:right-[5.2%] min-[900px]:mt-0 min-[900px]:w-[29%] min-[900px]:max-w-none">
-            <p className="urbanist flex items-center justify-center gap-2 text-base leading-[1.4] text-[#282828] min-[900px]:gap-[0.65cqw]">
-              <span
-                aria-hidden="true"
-                className="h-px flex-1 bg-gradient-to-r from-transparent to-[#AFAFAF]"
-              />
-              {partnersHeading}
-              <span
-                aria-hidden="true"
-                className="h-px flex-1 bg-gradient-to-l from-transparent to-[#AFAFAF]"
-              />
-            </p>
-            <div className="mt-4 flex items-center justify-center gap-4 sm:gap-5 min-[900px]:mt-[1.5cqw] min-[900px]:gap-[1.55cqw]">
-              {partnerLogos.map((logo) => (
-                <Image
-                  key={logo.name}
-                  src={logo.src}
-                  alt={logo.name}
-                  width={logo.width}
-                  height={logo.height}
-                  className="h-[0.875rem] w-auto object-contain min-[900px]:h-[1.37cqw]"
-                />
-              ))}
-            </div>
-          </div>
-        )} */}
       </div>
     </section>
   );

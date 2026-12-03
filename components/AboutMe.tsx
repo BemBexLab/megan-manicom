@@ -6,15 +6,15 @@ import { ScrollTrigger } from "gsap/ScrollTrigger";
 import Image from "next/image";
 
 const stats = [
-  { value: 100, suffix: "+", label: "Projects Completed" },
-  { value: 500, suffix: "+", label: "Happy Clients" },
-  { value: 10, suffix: "+", label: "Years of Experience" },
+  { value: 10, suffix: "+", label: "Years Supporting Authors" },
+  { value: 120, suffix: "+", label: "eBooks Supported" },
+  { value: 4, suffix: "+", label: "Countries Served" },
 ];
 
 const features = [
   {
-    title: "Creative Excellence",
-    text: "Lorem Ipsum is simply dummy text of the printing and typesetting industry.",
+    title: "Connected Book Support",
+    text: "Bring positioning, publishing, design, and marketing into one coordinated plan, with fewer handoffs along the way.",
     icon: (
       <svg
         className="size-full"
@@ -40,8 +40,8 @@ const features = [
     ),
   },
   {
-    title: "Client-Focused Approach",
-    text: "Lorem Ipsum is simply dummy text of the printing and typesetting industry.",
+    title: "Built Around Your Reader",
+    text: "Shape the message and choose the channels around the people most likely to benefit from your book or service.",
     icon: (
       <svg
         className="size-full"
@@ -183,12 +183,13 @@ export default function AboutSection() {
             <span>About Me</span>
           </div>
           <h2 id="about-me-heading" className="mt-4 font-clash text-[clamp(2rem,5vw,3rem)] leading-[1.2] font-medium tracking-normal text-balance lg:mt-[0.83vw] lg:text-[clamp(2rem,3.34vw,5rem)] lg:leading-[1.22] lg:text-wrap">
-            The Mind Behind The Creativity
+            A Practical Partner for Books That Need to Find Their Readers
           </h2>
           <p className="mt-5 font-[family-name:var(--font-urbanist)] text-base leading-[1.7] text-[#777777] lg:mt-[0.94vw]">
-            I&apos;m a passionate social media marketer who loves turning
-            ideas into content that connects. My focus is helping brands tell
-            their stories and build a memorable online presence.
+            A strong book is only one part of its journey. Decisions around
+            positioning, publishing, launch, and ongoing visibility all shape
+            how easily the right readers can find it. Megan brings those pieces
+            together with practical guidance and hands-on creative support.
           </p>
           <div className="mt-8 grid gap-4 sm:grid-cols-2 lg:mt-[3.34vw] lg:gap-[1.04vw]">
             {features.map((feature) => (

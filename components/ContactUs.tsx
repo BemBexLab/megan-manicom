@@ -37,27 +37,32 @@ export type ContactUsProps = {
 };
 
 const defaultServices: ContactService[] = [
-  { value: "social-media", label: "Social Media Management" },
-  { value: "content-creation", label: "Content Creation & Design" },
-  { value: "strategy", label: "Social Media Strategy" },
-  { value: "ebook", label: "Ebook Design" },
+  { value: "book-marketing", label: "Book Marketing & Positioning" },
+  { value: "book-launch", label: "Book Launch Strategy" },
+  { value: "amazon", label: "Amazon Discoverability" },
+  { value: "publishing", label: "Editing, Proofreading & KDP Support" },
+  { value: "book-design", label: "eBook, Cover & Illustration Design" },
+  { value: "author-platform", label: "Author Branding & Platform" },
+  { value: "media-outreach", label: "Email, Podcast & Media Outreach" },
+  { value: "business-content", label: "Business Content & Social Strategy" },
+  { value: "other", label: "Something Else / Not Sure Yet" },
 ];
 
 export default function ContactUs({
-  eyebrow = "Contact Us",
-  heading = "Let's Talk About Your Ideas",
-  description = "Whether you're launching something new or refreshing your social media presence, I'd love to hear about it. Let's create something worth sharing.",
-  phone = { href: "tel:+01234567890", label: "(0) 123 456 789 0" },
+  eyebrow = "Get in Touch",
+  heading = "Tell me what you're building.",
+  description = "Share what you're working on, who you want to reach, your timeline, and the support you're considering. We'll start by finding the most useful next step.",
+  phone = null,
   email = { href: "mailto:info@meganmanicom.com", label: "info@meganmanicom.com" },
-  formHeading = "Fill This Form To Get Faster Response",
+  formHeading = "A few details about your project",
   services = defaultServices,
-  servicePlaceholder = "Select Service",
-  serviceErrorMessage = "Please select a service.",
+  servicePlaceholder = "Choose the closest fit",
+  serviceErrorMessage = "Choose the service that best fits your project.",
   placeholders = {},
-  consentLabel = "Submitting You Agree With",
+  consentLabel = "I have read and agree to the",
   privacyLink = { href: "/privacy-policy", label: "Privacy Policy" },
-  termsLink = { href: "/terms-of-service", label: "Terms Of Service." },
-  submitLabel = "Let's Get Connected",
+  termsLink = { href: "/terms-of-service", label: "Terms of Service" },
+  submitLabel = "Open Email App",
   cta,
 }: ContactUsProps) {
   const id = useId();
@@ -215,7 +220,23 @@ export default function ContactUs({
     if (!selectedService) {
       setServiceError(true);
       serviceButtonRef.current?.focus();
+      return;
     }
+
+    const formData = new FormData(event.currentTarget);
+    const fullName = `${formData.get("firstName")} ${formData.get("lastName")}`.trim();
+    const subject = `Project inquiry: ${selectedLabel}`;
+    const body = [
+      `Name: ${fullName}`,
+      `Email: ${formData.get("email")}`,
+      `Phone: ${formData.get("phone") || "Not provided"}`,
+      `Service: ${selectedLabel}`,
+      "",
+      "Project details:",
+      `${formData.get("message")}`,
+    ].join("\n");
+
+    window.location.href = `mailto:info@meganmanicom.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
   };
 
   const selectedLabel =
@@ -275,6 +296,9 @@ export default function ContactUs({
           <h3 className="clash-display break-words text-[clamp(1.125rem,2vw,1.375rem)] font-medium leading-tight text-[#282828]">
             {formHeading}
           </h3>
+          <p className="urbanist mt-2 text-sm leading-[1.5] text-[#777777]">
+            Submitting opens your email app with these details ready for you to review and send.
+          </p>
 
           <form
             onSubmit={handleSubmit}
@@ -285,7 +309,7 @@ export default function ContactUs({
                 className={fieldClassName}
                 type="text"
                 name="firstName"
-                placeholder={placeholders.firstName ?? "First Name"}
+                placeholder={placeholders.firstName ?? "First name"}
                 aria-label={placeholders.firstName ?? "First name"}
                 autoComplete="given-name"
                 required
@@ -294,7 +318,7 @@ export default function ContactUs({
                 className={fieldClassName}
                 type="text"
                 name="lastName"
-                placeholder={placeholders.lastName ?? "Last Name"}
+                placeholder={placeholders.lastName ?? "Last name"}
                 aria-label={placeholders.lastName ?? "Last name"}
                 autoComplete="family-name"
                 required
@@ -304,7 +328,7 @@ export default function ContactUs({
               className={fieldClassName}
               type="email"
               name="email"
-              placeholder={placeholders.email ?? "Email"}
+              placeholder={placeholders.email ?? "Email address"}
               aria-label={placeholders.email ?? "Email"}
               autoComplete="email"
               required
@@ -313,7 +337,7 @@ export default function ContactUs({
               className={fieldClassName}
               type="tel"
               name="phone"
-              placeholder={placeholders.phone ?? "Phone Number"}
+              placeholder={placeholders.phone ?? "Phone (optional)"}
               aria-label={placeholders.phone ?? "Phone number"}
               autoComplete="tel"
             />
@@ -413,7 +437,7 @@ export default function ContactUs({
             <textarea
               className="h-[6.0625rem] w-full resize-none rounded-[0.8125rem] border border-[#C8C8C8] bg-transparent px-3 py-3 text-[0.8125rem] text-[#333333] outline-none placeholder:text-[#C6C6C6] focus:border-[#D9B061] focus:ring-1 focus:ring-[#D9B061]/30"
               name="message"
-              placeholder={placeholders.message ?? "Message"}
+              placeholder={placeholders.message ?? "Tell me what you're working on and what kind of help you need."}
               aria-label={placeholders.message ?? "Message"}
               required
             />
@@ -433,7 +457,7 @@ export default function ContactUs({
                 >
                   {privacyLink.label}
                 </a>{" "}
-                And{" "}
+                and{" "}
                 <a
                   href={termsLink.href}
                   className="transition-colors hover:text-[#A87932] focus-visible:rounded-sm focus-visible:outline-2 focus-visible:outline-offset-1 focus-visible:outline-[#a36e3d]"

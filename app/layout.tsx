@@ -15,11 +15,11 @@ const urbanist = Urbanist({
 export const metadata: Metadata = {
   metadataBase: new URL("https://meganmanicom.com"),
   title: {
-    default: "Megan Manicom | Social Media Marketing & Creative Strategy",
+    default: "Megan Manicom | Author Marketing & Book Publishing",
     template: "%s | Megan Manicom",
   },
   description:
-    "Megan Manicom helps authors, coaches, creators, and growing brands build visibility through social media marketing, content, and thoughtful strategy.",
+    "Megan Manicom helps authors bring books to market and build visibility through publishing support, book marketing, design, and content strategy for businesses.",
 };
 
 export const ensureStatic = "navigation";
