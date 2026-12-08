@@ -177,4 +177,17 @@ a[class*="inline-flex"] {
   a[class*="inline-flex"] {
     transition-duration: 0.01ms;
   }
+
+  .scrollbar-hidden {
+    scroll-behavior: auto;
+  }
+}
+
+.scrollbar-hidden {
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+
+.scrollbar-hidden::-webkit-scrollbar {
+  display: none;
 }

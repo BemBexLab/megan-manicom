@@ -13,6 +13,11 @@ const nextConfig: NextConfig = {
         pathname: "/images/**",
         search: "",
       },
+      {
+        protocol: "https",
+        hostname: "images.unsplash.com",
+        pathname: "/photo-1455390582262-044cdead277a",
+      },
     ],
   },
   cacheComponents: true,

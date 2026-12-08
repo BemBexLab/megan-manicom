@@ -25,7 +25,7 @@ export default function Home() {
     <section className="bg-[#FFFFF3]">
       <HeroSection />
       <AboutSection />
-      <Projects />
+      <Projects slider />
       <MyCreativeProcess
         eyebrowText="My Process"
         heading="From Book Idea to Reader-Ready Work"
@@ -56,8 +56,8 @@ export default function Home() {
       <AboutMe2
         eyebrowText="How I Work"
         heading="A clear plan for the work around your book."
-        imageSrc="/3d10acc26a868a5485f246941722d40e2d5993dc.webp"
-        imageAlt="Megan Manicom"
+        imageSrc="https://images.unsplash.com/photo-1455390582262-044cdead277a?auto=format&fit=crop&w=1200&h=1350&q=85"
+        imageAlt="A person writing in a notebook at a desk"
         text={[
           "Getting a book ready involves many connected decisions: positioning, editing, design, publishing, launch content, and the work of staying visible afterward.",
           "Megan brings publishing guidance and creative marketing together, helping authors choose the support that fits their stage and goals. Coaches, speakers, and growing businesses can also build a book or content strategy around the people they want to reach.",

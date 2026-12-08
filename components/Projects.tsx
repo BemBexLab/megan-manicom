@@ -1,11 +1,11 @@
 "use client";
 
-import { useEffect, useRef } from "react";
+import { useEffect, useRef, useState } from "react";
 import gsap from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
 import Image from "next/image";
 import Link from "next/link";
-import { FiArrowRight, FiArrowUpRight } from "react-icons/fi";
+import { FiArrowLeft, FiArrowRight, FiArrowUpRight } from "react-icons/fi";
 
 const projects = [
   {
@@ -40,11 +40,24 @@ const projects = [
   },
 ];
 
-function ProjectCard({ project }: { project: (typeof projects)[number] }) {
+function ProjectCard({
+  project,
+  slider,
+}: {
+  project: (typeof projects)[number];
+  slider: boolean;
+}) {
   const isFeaturedProject = project.title === "LAFLAPS";
 
   return (
-    <article data-portfolio-card className="flex w-[78vw] min-w-0 shrink-0 snap-start flex-col sm:w-[42vw] lg:w-auto">
+    <article
+      data-portfolio-card
+      className={`flex min-w-0 shrink-0 snap-start flex-col ${
+        slider
+          ? "w-[84vw] sm:w-[46vw] md:w-[42vw] lg:w-[31vw] xl:w-[28vw] 2xl:w-[24rem]"
+          : "w-[78vw] sm:w-[42vw] lg:w-auto"
+      }`}
+    >
       <div className="flex h-[15.625rem] items-center justify-center rounded-[0.75rem] border border-[#E7E5DF] bg-[#EEEDE8] px-7 py-7 sm:h-[16.875rem] lg:h-[17.5rem]">
         <div className="relative h-full w-full max-w-[17.5rem]">
           <Image
@@ -72,8 +85,48 @@ function ProjectCard({ project }: { project: (typeof projects)[number] }) {
   );
 }
 
-export default function Projects() {
+export default function Projects({ slider = false }: { slider?: boolean }) {
   const sectionRef = useRef<HTMLElement>(null);
+  const carouselRef = useRef<HTMLDivElement>(null);
+  const [canScrollPrevious, setCanScrollPrevious] = useState(false);
+  const [canScrollNext, setCanScrollNext] = useState(true);
+
+  const scrollProjects = (direction: -1 | 1) => {
+    const carousel = carouselRef.current;
+    if (!carousel) return;
+
+    const firstCard = carousel.querySelector<HTMLElement>("[data-portfolio-card]");
+    const gap = Number.parseFloat(window.getComputedStyle(carousel).columnGap) || 20;
+    const distance = firstCard
+      ? firstCard.getBoundingClientRect().width + gap
+      : carousel.clientWidth * 0.8;
+    const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+    carousel.scrollBy({
+      left: distance * direction,
+      behavior: reduceMotion ? "auto" : "smooth",
+    });
+  };
+
+  useEffect(() => {
+    const carousel = carouselRef.current;
+    if (!carousel) return;
+
+    const updateControls = () => {
+      const maxScroll = carousel.scrollWidth - carousel.clientWidth;
+      setCanScrollPrevious(carousel.scrollLeft > 2);
+      setCanScrollNext(carousel.scrollLeft < maxScroll - 2);
+    };
+
+    updateControls();
+    carousel.addEventListener("scroll", updateControls, { passive: true });
+    window.addEventListener("resize", updateControls);
+
+    return () => {
+      carousel.removeEventListener("scroll", updateControls);
+      window.removeEventListener("resize", updateControls);
+    };
+  }, []);
 
   useEffect(() => {
     const section = sectionRef.current;
@@ -160,17 +213,51 @@ export default function Projects() {
             Every title calls for a different visual approach. Browse selected covers created to communicate a book&apos;s subject and tone clearly to potential readers.
           </p>
           </div>
-          <p className="urbanist shrink-0 text-base tracking-wide text-[#777777]">SELECTED BOOK COVERS</p>
+          {slider ? (
+            <div className="flex shrink-0 items-center justify-between gap-4 lg:flex-col lg:items-end lg:gap-3">
+              <p className="urbanist text-sm tracking-wide text-[#777777] sm:text-base">SELECTED BOOK COVERS</p>
+              <div className="flex items-center gap-2">
+                <button
+                  type="button"
+                  aria-label="Previous projects"
+                  aria-controls="projects-slider"
+                  onClick={() => scrollProjects(-1)}
+                  disabled={!canScrollPrevious}
+                  className="grid h-11 w-11 place-items-center rounded-full border border-[#282828]/20 bg-white text-[#282828] transition-colors hover:border-[#282828] hover:bg-[#282828] hover:text-white disabled:cursor-not-allowed disabled:opacity-40 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#A87932]"
+                >
+                  <FiArrowLeft data-button-arrow="left" aria-hidden="true" size="1.25rem" />
+                </button>
+                <button
+                  type="button"
+                  aria-label="Next projects"
+                  aria-controls="projects-slider"
+                  onClick={() => scrollProjects(1)}
+                  disabled={!canScrollNext}
+                  className="grid h-11 w-11 place-items-center rounded-full border border-[#282828]/20 bg-white text-[#282828] transition-colors hover:border-[#282828] hover:bg-[#282828] hover:text-white disabled:cursor-not-allowed disabled:opacity-40 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#A87932]"
+                >
+                  <FiArrowRight data-button-arrow="right" aria-hidden="true" size="1.25rem" />
+                </button>
+              </div>
+            </div>
+          ) : (
+            <p className="urbanist shrink-0 text-base tracking-wide text-[#777777]">SELECTED BOOK COVERS</p>
+          )}
         </header>
 
         <div
+          id={slider ? "projects-slider" : undefined}
+          ref={slider ? carouselRef : undefined}
           role="region"
           aria-label="Portfolio projects"
           tabIndex={0}
-          className="-mx-4 flex snap-x snap-mandatory scroll-px-4 gap-5 overflow-x-auto overscroll-x-contain px-4 pb-4 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#D9B061] [scrollbar-width:thin] sm:-mx-6 sm:scroll-px-6 sm:gap-6 sm:px-6 lg:mx-0 lg:grid lg:grid-cols-3 lg:gap-x-7 lg:gap-y-10 lg:overflow-visible lg:p-0"
+          className={
+            slider
+              ? "scrollbar-hidden -mx-4 flex snap-x snap-mandatory scroll-px-4 scroll-smooth gap-5 overflow-x-auto overscroll-x-contain px-4 pb-4 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#D9B061] sm:-mx-6 sm:scroll-px-6 sm:gap-6 sm:px-6 lg:mx-0"
+              : "-mx-4 flex snap-x snap-mandatory scroll-px-4 gap-5 overflow-x-auto overscroll-x-contain px-4 pb-4 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#D9B061] [scrollbar-width:thin] sm:-mx-6 sm:scroll-px-6 sm:gap-6 sm:px-6 lg:mx-0 lg:grid lg:grid-cols-3 lg:gap-x-7 lg:gap-y-10 lg:overflow-visible lg:p-0"
+          }
         >
           {projects.map((project) => (
-            <ProjectCard key={project.title} project={project} />
+            <ProjectCard key={project.title} project={project} slider={slider} />
           ))}
         </div>
 
