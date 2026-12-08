@@ -12,7 +12,6 @@ import gsap from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
 import { FiArrowUpRight, FiChevronDown } from "react-icons/fi";
 import { FaEnvelope, FaPhoneAlt } from "react-icons/fa";
-import { emailMailtoHref } from "@/lib/links";
 
 const fieldClassName =
   "h-[2.625rem] w-full rounded-[0.8125rem] border border-[#C8C8C8] bg-transparent px-3 text-[0.8125rem] text-[#333333] outline-none placeholder:text-[#C6C6C6] focus:border-[#D9B061] focus:ring-1 focus:ring-[#D9B061]/30";
@@ -88,6 +87,9 @@ export default function ContactUs({
   const [isServiceOpen, setIsServiceOpen] = useState(false);
   const [activeServiceIndex, setActiveServiceIndex] = useState(0);
   const [serviceError, setServiceError] = useState(false);
+  const [submissionStatus, setSubmissionStatus] = useState<
+    "idle" | "sending" | "sent" | "error"
+  >("idle");
   const serviceDropdownRef = useRef<HTMLDivElement>(null);
   const serviceButtonRef = useRef<HTMLButtonElement>(null);
   const emailLinks = email !== undefined ? (email ? [email] : []) : emails;
@@ -231,7 +233,7 @@ export default function ContactUs({
     }
   };
 
-  const handleSubmit = (event: FormEvent<HTMLFormElement>) => {
+  const handleSubmit = async (event: FormEvent<HTMLFormElement>) => {
     event.preventDefault();
     if (!selectedService) {
       setServiceError(true);
@@ -239,20 +241,34 @@ export default function ContactUs({
       return;
     }
 
+    const form = event.currentTarget;
     const formData = new FormData(event.currentTarget);
-    const fullName = `${formData.get("firstName")} ${formData.get("lastName")}`.trim();
-    const subject = `Project inquiry: ${selectedLabel}`;
-    const body = [
-      `Name: ${fullName}`,
-      `Email: ${formData.get("email")}`,
-      `Phone: ${formData.get("phone") || "Not provided"}`,
-      `Service: ${selectedLabel}`,
-      "",
-      "Project details:",
-      `${formData.get("message")}`,
-    ].join("\n");
+    setSubmissionStatus("sending");
 
-    window.location.href = `${emailMailtoHref}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+    try {
+      const response = await fetch("/api/contact", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({
+          firstName: formData.get("firstName"),
+          lastName: formData.get("lastName"),
+          email: formData.get("email"),
+          phone: formData.get("phone"),
+          service: selectedLabel,
+          message: formData.get("message"),
+          agreeToTerms: formData.has("agreeToTerms"),
+        }),
+      });
+
+      if (!response.ok) throw new Error("The enquiry could not be sent.");
+
+      form.reset();
+      setSelectedService("");
+      setServiceError(false);
+      setSubmissionStatus("sent");
+    } catch {
+      setSubmissionStatus("error");
+    }
   };
 
   const selectedLabel =
@@ -314,7 +330,7 @@ export default function ContactUs({
             {formHeading}
           </h3>
           <p className="urbanist mt-2 text-sm leading-[1.5] text-[#777777]">
-            When you submit, your email app opens with these details ready for you to review and send to me.
+            Send me a few details about your project, and I’ll get back to you by email.
           </p>
 
           <form
@@ -459,6 +475,25 @@ export default function ContactUs({
               required
             />
 
+            {submissionStatus === "sent" && (
+              <p role="status" className="urbanist text-sm text-green-700">
+                Thanks for getting in touch. I’ll read through your details and reply as soon as I can.
+              </p>
+            )}
+            {submissionStatus === "error" && (
+              <div role="alert" className="urbanist text-sm leading-[1.6] text-red-700">
+                <p>I couldn’t send your enquiry just now. You can email me directly:</p>
+                <div className="mt-1 flex flex-col items-start gap-1">
+                  <a className="underline underline-offset-2" href="mailto:mmanicom85@outlook.com">
+                    mmanicom85@outlook.com
+                  </a>
+                  <a className="underline underline-offset-2" href="mailto:meganmanicom844@gmail.com">
+                    meganmanicom844@gmail.com
+                  </a>
+                </div>
+              </div>
+            )}
+
             <label className="mt-1 flex items-center gap-2 text-[0.8125rem] leading-[1.5] text-[#444444]">
               <input
                 type="checkbox"
@@ -486,9 +521,10 @@ export default function ContactUs({
 
             <button
               type="submit"
+              disabled={submissionStatus === "sending"}
               className="urbanist mt-3 inline-flex w-fit items-center gap-2 rounded-full bg-[#D9B061] py-1.5 pl-4 pr-1.5 text-[1rem] font-medium text-[#282828] shadow-[0_0.5rem_1.125rem_rgba(0,0,0,0.18)] transition-all duration-200 hover:bg-accent-hover hover:shadow-[0_0.6875rem_1.25rem_rgba(0,0,0,0.2)] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#282828] cursor-pointer disabled:cursor-not-allowed disabled:opacity-50"
             >
-              {submitLabel}
+              {submissionStatus === "sending" ? "Sending..." : submitLabel}
               <span className="flex h-7 w-7 items-center justify-center rounded-full bg-[#282828] text-lg leading-none text-[#D9B061]">
                 <FiArrowUpRight data-button-arrow="up-right" aria-hidden="true" />
               </span>
