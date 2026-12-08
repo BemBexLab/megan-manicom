@@ -10,8 +10,9 @@ import {
 } from "react";
 import gsap from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
-import { FiArrowUpRight, FiChevronDown } from "react-icons/fi";
+import { FiArrowUpRight, FiCalendar, FiChevronDown } from "react-icons/fi";
 import { FaEnvelope, FaPhoneAlt } from "react-icons/fa";
+import { calendlyBookingUrl } from "@/lib/links";
 
 const fieldClassName =
   "h-[2.625rem] w-full rounded-[0.8125rem] border border-[#C8C8C8] bg-transparent px-3 text-[0.8125rem] text-[#333333] outline-none placeholder:text-[#C6C6C6] focus:border-[#D9B061] focus:ring-1 focus:ring-[#D9B061]/30";
@@ -77,7 +78,7 @@ export default function ContactUs({
   privacyLink = { href: "/privacy-policy", label: "Privacy Policy" },
   termsLink = { href: "/terms-of-service", label: "Terms of Service" },
   submitLabel = "Review & Send Enquiry",
-  cta,
+  cta = { label: "Tell Me About Your Project", href: calendlyBookingUrl },
 }: ContactUsProps) {
   const id = useId();
   const serviceOptionsId = `${id}-service-options`;
@@ -322,7 +323,21 @@ export default function ContactUs({
               </a>
             ))}
           </div>
-          {cta && <a href={cta.href} className="urbanist mt-7 inline-flex w-fit items-center gap-2 rounded-full bg-[#D9B061] py-1.5 pl-4 pr-1.5 text-[0.9375rem] font-medium text-[#282828] shadow-[0_0.5rem_1rem_rgba(0,0,0,0.16)] hover:bg-accent-hover focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#282828]">{cta.label}<span className="flex h-8 w-8 items-center justify-center rounded-full bg-[#282828] text-[#D9B061]"><FiArrowUpRight data-button-arrow="up-right" aria-hidden="true" size="1.25rem" /></span></a>}
+          {cta && (
+            <a
+              data-contact-link
+              href={cta.href}
+              className="group mt-3 flex w-fit items-center gap-4 rounded-full text-[#777777] transition-colors hover:text-[#946A24] focus-visible:rounded-md focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#a36e3d]"
+            >
+              <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-full bg-[#D9B061] text-[#282828] transition-colors group-hover:bg-accent-hover">
+                <FiCalendar aria-hidden="true" size="0.875rem" />
+              </span>
+              <span className="urbanist inline-flex items-center gap-1.5 text-[1rem] underline decoration-[#D9B061] decoration-1 underline-offset-4">
+                {cta.label}
+                <FiArrowUpRight aria-hidden="true" size="0.875rem" />
+              </span>
+            </a>
+          )}
         </div>
 
         <div data-contact-form className="min-w-0">
