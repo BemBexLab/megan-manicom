@@ -25,124 +25,127 @@ export default function SocialMediaHero() {
     <section
       ref={sectionRef}
       aria-labelledby="social-media-hero-title"
-      className="relative isolate mt-[4.5rem] overflow-hidden bg-[#FFFFF3] px-5 py-14 sm:px-8 md:mt-[5.625rem] lg:py-20"
+      className="relative isolate mt-[4.5rem] overflow-hidden bg-[#FFFFF3] px-5 py-14 sm:px-8 sm:py-16 md:mt-[5.625rem] lg:py-20"
     >
       <div
         aria-hidden="true"
-        className="pointer-events-none absolute -right-40 top-10 h-[32rem] w-[32rem] rounded-full bg-[#D9B061]/10 blur-3xl"
+        className="pointer-events-none absolute -right-40 top-0 h-[34rem] w-[34rem] rounded-full bg-[radial-gradient(circle,rgba(217,176,97,0.16)_0%,rgba(217,176,97,0)_70%)]"
       />
-      <div className="relative mx-auto grid w-full max-w-6xl items-center gap-10 lg:grid-cols-[0.98fr_1.02fr] lg:gap-14">
-        <div className="relative z-10">
+      <div
+        aria-hidden="true"
+        className="pointer-events-none absolute -bottom-48 -left-48 h-[30rem] w-[30rem] rounded-full border border-[#D9B061]/20"
+      />
+
+      <div className="relative mx-auto grid w-full max-w-7xl items-center gap-12 lg:grid-cols-[1.05fr_0.95fr] lg:gap-16">
+        <div className="relative z-10 max-w-2xl">
           <div data-reveal-item className="flex items-center gap-2.5">
             <span
               aria-hidden="true"
-              className="h-4 w-4 rounded-full border-3 border-[#282828] bg-[#D9B061]"
+              className="h-3.5 w-3.5 rounded-full border-[3px] border-[#282828] bg-[#D9B061]"
             />
-            <span className="urbanist text-sm text-[#777777] sm:text-base">
+            <span className="urbanist text-sm font-medium tracking-[0.08em] text-[#777777] sm:text-base">
               Social media marketing
             </span>
           </div>
+
           <h1
             id="social-media-hero-title"
             data-reveal-item
-            className="clash-display mt-4 text-balance text-[clamp(2.65rem,7.2vw,5.5rem)] font-medium leading-[1.05] text-[#282828]"
+            className="clash-display mt-5 max-w-2xl text-balance text-[clamp(2.75rem,6.4vw,5.5rem)] font-medium leading-[1.02] tracking-[-0.035em] text-[#282828]"
           >
-            I create social media plans that move your work forward.
+            I help your ideas find their people.
           </h1>
+
           <p
             data-reveal-item
-            className="urbanist mt-5 max-w-xl text-base leading-[1.75] text-[#666666] sm:text-lg"
+            className="urbanist mt-6 max-w-xl text-base leading-[1.8] text-[#666666] sm:text-lg"
           >
-            I bring strategy, content, creative, and campaign management
-            together to help authors and businesses connect with the people they
-            want to reach.
+            I bring strategy, content, and campaign management together to help
+            authors and businesses build a social presence with purpose.
           </p>
 
-          <div data-reveal-item className="mt-7 flex flex-wrap gap-3">
+          <div data-reveal-item className="mt-8 flex flex-col gap-3 sm:flex-row">
             <Link
-              href="#creative-work"
-              className="urbanist group inline-flex min-h-12 items-center gap-3 rounded-full bg-[#282828] py-1.5 pl-5 pr-1.5 text-sm font-medium text-[#D9B061] shadow-[0_0.5rem_1.25rem_rgba(40,40,40,0.16)] transition-colors hover:bg-[#3A3A3A] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#282828]"
+              href={calendlyBookingUrl}
+              className="urbanist group inline-flex min-h-12 items-center justify-center gap-3 rounded-full bg-[#282828] py-1.5 pl-5 pr-1.5 text-sm font-medium text-white shadow-[0_0.75rem_1.5rem_rgba(40,40,40,0.16)] transition-colors hover:bg-[#3A3A3A] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#282828]"
             >
-              See My Social Media Work
-              <span className="flex h-9 w-9 items-center justify-center rounded-full bg-[#D9B061] text-[#282828]">
-                <FiArrowDown aria-hidden="true" size={17} />
+              Plan My Social Media
+              <span className="flex h-9 w-9 items-center justify-center rounded-full bg-[#D9B061] text-[#282828] transition-transform group-hover:translate-x-0.5">
+                <FiArrowUpRight aria-hidden="true" size={17} />
               </span>
             </Link>
             <Link
-              href={calendlyBookingUrl}
-              className="urbanist inline-flex min-h-12 items-center gap-2 rounded-full border border-[#CFCBC2] px-5 text-sm font-medium text-[#282828] transition-colors hover:border-[#282828] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#282828]"
+              href="#creative-work"
+              className="urbanist inline-flex min-h-12 items-center justify-center gap-2 rounded-full border border-[#D5D0C5] px-5 text-sm font-medium text-[#282828] transition-colors hover:border-[#282828] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#282828]"
             >
-              Plan My Social Media
-              <FiArrowUpRight aria-hidden="true" size={16} />
+              See My Social Media Work
+              <FiArrowDown aria-hidden="true" size={16} />
             </Link>
           </div>
 
           <div
             data-reveal-item
-            className="mt-8 flex flex-wrap items-center gap-x-5 gap-y-2 border-t border-[#E5E1D8] pt-5"
+            className="mt-9 border-t border-[#E5E1D8] pt-5"
           >
-            <span className="urbanist text-xs font-medium uppercase tracking-[0.13em] text-[#88847D]">
-              Channel options
-            </span>
-            {platforms.map(({ label, Icon }) => (
-              <span
-                key={label}
-                className="urbanist inline-flex items-center gap-1.5 text-sm text-[#4F4F4F]"
-              >
-                <Icon aria-hidden="true" size={15} className="text-[#946A24]" />
-                {label}
-              </span>
-            ))}
+            <p className="urbanist text-xs font-medium uppercase tracking-[0.13em] text-[#88847D]">
+              Where I help you show up
+            </p>
+            <div className="mt-3 flex flex-wrap gap-2.5">
+              {platforms.map(({ label, Icon }) => (
+                <span
+                  key={label}
+                  className="urbanist inline-flex items-center gap-2 rounded-full border border-[#E7E1D5] bg-white/70 px-3.5 py-2 text-sm text-[#4F4F4F]"
+                >
+                  <Icon
+                    aria-hidden="true"
+                    size={15}
+                    className="text-[#946A24]"
+                  />
+                  {label}
+                </span>
+              ))}
+            </div>
           </div>
         </div>
 
-        <div data-reveal-item className="relative mx-auto w-full max-w-[38rem]">
-          <div className="absolute -left-4 top-12 h-28 w-28 rounded-full border border-[#D9B061]/55 sm:-left-8" />
-          <div className="relative overflow-hidden rounded-[1.65rem] border border-white bg-white p-2.5 shadow-[0_1.5rem_4rem_rgba(40,40,40,0.14)] sm:rounded-[2rem] sm:p-3.5">
-            <div className="relative aspect-[1.05/1] overflow-hidden rounded-[1.2rem] bg-[#E9E7E0] sm:rounded-[1.55rem]">
-              <Image
-                src="/home/Rectangle 4.webp"
-                alt="A feed-style collage of social media post designs"
-                fill
-                priority
-                sizes="(min-width: 1024px) 44vw, (min-width: 640px) 82vw, 94vw"
-                className="object-cover"
-              />
-              <div className="absolute inset-0 bg-gradient-to-t from-[#171717]/55 via-transparent to-transparent" />
-              <p className="urbanist absolute bottom-5 left-5 right-5 text-sm font-medium leading-relaxed text-white sm:bottom-7 sm:left-7 sm:right-7 sm:text-base">
-                I build a consistent presence around a clear message and a plan
-                that fits the people you want to reach.
-              </p>
-            </div>
+        <div
+          data-reveal-item
+          className="relative mx-auto w-full max-w-[34rem] lg:justify-self-end"
+        >
+          <div
+            aria-hidden="true"
+            className="absolute inset-x-[8%] bottom-[7%] top-[5%] rounded-[48%_48%_2rem_2rem] bg-[#EAD8B5]"
+          />
+          <div
+            aria-hidden="true"
+            className="absolute -right-2 top-[13%] h-24 w-24 rounded-full border border-[#946A24]/30 sm:-right-5 sm:h-32 sm:w-32"
+          />
+
+          <div className="relative mx-auto aspect-[0.88/1] w-full max-w-[31rem]">
+            <Image
+              src="/9415e7633ca7fb19f274a37c18a548db84e9b88d.webp"
+              alt="Megan Manicom"
+              fill
+              preload
+              sizes="(min-width: 1024px) 43vw, (min-width: 640px) 75vw, 92vw"
+              className="object-contain object-bottom drop-shadow-[0_1rem_1.5rem_rgba(40,40,40,0.12)]"
+            />
           </div>
 
-          <div className="absolute -bottom-6 left-3 flex max-w-[17rem] items-center gap-3 rounded-2xl border border-[#E9E3D8] bg-white p-3.5 shadow-[0_1rem_2.5rem_rgba(40,40,40,0.14)] sm:-left-7 sm:bottom-8 sm:max-w-[19rem] sm:p-4">
-            <div className="relative h-12 w-12 shrink-0 overflow-hidden rounded-full bg-[#ECEAE5]">
-              <Image
-                src="/3d10acc26a868a5485f246941722d40e2d5993dc.webp"
-                alt=""
-                fill
-                sizes="48px"
-                className="object-cover object-top"
-              />
-            </div>
+          <div className="relative mx-auto -mt-1 flex max-w-[31rem] items-center justify-between gap-4 rounded-2xl border border-[#E8E1D4] bg-white px-5 py-4 shadow-[0_0.75rem_2rem_rgba(40,40,40,0.08)] sm:px-6">
             <div>
-              <p className="urbanist text-sm font-semibold text-[#282828]">
+              <p className="clash-display text-xl font-medium text-[#282828]">
                 Megan Manicom
               </p>
-              <p className="urbanist mt-0.5 text-xs text-[#777777]">
-                Strategy · Creative · Management
+              <p className="urbanist mt-1 text-sm text-[#777777]">
+                Social media strategist
               </p>
             </div>
-          </div>
-
-          <div className="absolute -right-1 -top-5 flex h-[4.5rem] w-[4.5rem] items-center justify-center rounded-full bg-[#D9B061] text-[#282828] shadow-[0_0.75rem_1.5rem_rgba(40,40,40,0.16)] sm:-right-5 sm:-top-6 sm:h-[5.5rem] sm:w-[5.5rem]">
-            <span className="clash-display text-center text-[0.62rem] font-semibold uppercase leading-[1.25] tracking-[0.1em] sm:text-[0.7rem]">
-              Plan
-              <br />
-              Create
-              <br />
-              Connect
+            <span
+              aria-hidden="true"
+              className="clash-display flex h-11 w-11 shrink-0 items-center justify-center rounded-full bg-[#D9B061] text-sm font-semibold text-[#282828]"
+            >
+              MM
             </span>
           </div>
         </div>
