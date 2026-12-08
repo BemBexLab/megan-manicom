@@ -14,7 +14,7 @@ const stats = [
 const features = [
   {
     title: "Connected Book Support",
-    text: "Bring positioning, publishing, design, and marketing into one coordinated plan, with fewer handoffs along the way.",
+    text: "I bring positioning, publishing, design, and marketing into one coordinated plan, with fewer handoffs along the way.",
     icon: (
       <svg
         className="size-full"
@@ -41,7 +41,7 @@ const features = [
   },
   {
     title: "Built Around Your Reader",
-    text: "Shape the message and choose the channels around the people most likely to benefit from your book or service.",
+    text: "I shape your message and choose channels around the people most likely to benefit from your book or service.",
     icon: (
       <svg
         className="size-full"
@@ -180,16 +180,16 @@ export default function AboutSection() {
         <div data-about-copy className="min-w-0">
           <div className="flex items-center gap-3 font-[family-name:var(--font-urbanist)] text-base leading-[1.4] text-[#777777] lg:gap-[0.83vw] lg:text-[clamp(1rem,1.04vw,1.5rem)]">
             <span aria-hidden="true" className="size-3.5 shrink-0 rounded-full border-3 border-[#282828] bg-[#D9B061] lg:size-[max(0.75rem,0.875vw)]" />
-            <span>About Me</span>
+          <span>A Little About Me</span>
           </div>
           <h2 id="about-me-heading" className="mt-4 font-clash text-[clamp(2rem,5vw,3rem)] leading-[1.2] font-medium tracking-normal text-balance lg:mt-[0.83vw] lg:text-[clamp(2rem,3.34vw,5rem)] lg:leading-[1.22] lg:text-wrap">
-            A Practical Partner for Books That Need to Find Their Readers
+            I Help Books Find the Readers Who Need Them
           </h2>
           <p className="mt-5 font-[family-name:var(--font-urbanist)] text-base leading-[1.7] text-[#777777] lg:mt-[0.94vw]">
-            A strong book is only one part of its journey. Decisions around
-            positioning, publishing, launch, and ongoing visibility all shape
-            how easily the right readers can find it. Megan brings those pieces
-            together with practical guidance and hands-on creative support.
+            A strong book is only one part of its journey. I bring positioning,
+            publishing, launch, and ongoing visibility into the conversation
+            early, so we can make thoughtful choices about how the right
+            readers will find it.
           </p>
           <div className="mt-8 grid gap-4 sm:grid-cols-2 lg:mt-[3.34vw] lg:gap-[1.04vw]">
             {features.map((feature) => (

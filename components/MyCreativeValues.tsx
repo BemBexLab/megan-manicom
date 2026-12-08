@@ -12,28 +12,28 @@ const values = [
     label: "Audience First",
     title: "Start with the reader",
     description:
-      "Useful marketing starts with understanding who the work is for, what they need, and why the message matters to them.",
+      "I start by understanding who your work is for, what they need, and why your message matters to them.",
   },
   {
     step: "02",
     label: "Keep Your Voice",
     title: "Sound like you",
     description:
-      "Your book and brand should feel recognizable wherever people find you. The work keeps your voice and perspective at the center.",
+      "I keep your voice and perspective at the center, so your book and brand feel like you wherever people find them.",
   },
   {
     step: "03",
     label: "Connected Work",
     title: "One clear direction",
     description:
-      "Design, publishing, and marketing decisions work better when they support the same audience and goal.",
+      "I connect design, publishing, and marketing decisions so they support the same audience and goal.",
   },
   {
     step: "04",
     label: "Beyond Launch",
     title: "Build visibility over time",
     description:
-      "A launch is a beginning. A practical plan helps you keep sharing the book and its ideas after release day.",
+      "I see launch as a beginning. I help you keep sharing your book and its ideas after release day.",
   },
 ];
 
@@ -92,20 +92,20 @@ export default function MyCreativeValues() {
           </div>
 
           <h2 className="clash-display my-2 max-w-full text-[2rem] font-medium leading-[1.05] text-[#282828] sm:text-[clamp(2.25rem,4.2vw,3.5rem)]">
-            Thoughtful Work, Clear Reasons.
+            Thoughtful Work, With You in Mind.
           </h2>
 
           <p className="urbanist mt-3 max-w-2xl text-base leading-[1.7] text-[#777777]">
-            The best support respects your voice, your audience, and the goals
-            behind the project. I keep the work collaborative, practical, and
-            connected from the first decision to the final deliverable.
+            I respect your voice, your audience, and the goals behind your
+            project. I keep our work collaborative, practical, and connected
+            from the first decision to the final deliverable.
           </p>
 
           <Link
             href="/contact"
             className="urbanist mt-8 inline-flex items-center gap-2 rounded-full bg-[#D9B061] py-1.5 pl-4 pr-1.5 text-[1rem] font-medium text-[#282828] shadow-[0_0.4375rem_0.875rem_rgba(0,0,0,0.18)] transition-all duration-200 hover:bg-accent-hover hover:shadow-[0_0.625rem_1.125rem_rgba(0,0,0,0.2)] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#282828] lg:mt-[2.25rem]"
           >
-            Let&apos;s Create Together
+            Tell Me About Your Project
             <span className="flex h-7 w-7 shrink-0 items-center justify-center rounded-full bg-[#282828] text-[#D9B061]">
               <FiArrowUpRight data-button-arrow="up-right" aria-hidden="true" size="1rem" />
             </span>

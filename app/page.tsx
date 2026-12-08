@@ -14,7 +14,7 @@ import WhoIHelp from "@/components/WhoIHelp";
 export const metadata: Metadata = {
   title: "Book Marketing & Publishing for Authors",
   description:
-    "Megan Manicom brings more than a decade of experience helping authors and has supported 120+ eBook publications through marketing, design, and publishing services.",
+    "I’m Megan Manicom. I help authors prepare, publish, and promote their books, with more than a decade of experience and 120+ eBook publications supported.",
   alternates: {
     canonical: "/",
   },
@@ -29,25 +29,25 @@ export default function Home() {
       <MyCreativeProcess
         eyebrowText="My Process"
         heading="From Book Idea to Reader-Ready Work"
-        text="Clear milestones connect the creative, publishing, and marketing decisions, so each one supports the same audience and goal."
-        buttonLabel="Start a Conversation"
+        text="I start by learning what you’re making, who it’s for, and what you want it to do. Then we shape a clear plan for the creative, publishing, and marketing work ahead."
+        buttonLabel="Plan My Project"
         buttonHref="/contact"
         steps={[
           {
-            title: "Understand the Book and Goal",
-            text: "Clarify the reader, message, publishing stage, timeline, and what you want the book to do.",
+            title: "I Learn About Your Book",
+            text: "We talk about your reader, message, publishing stage, timeline, and what you want your book to make possible.",
           },
           {
-            title: "Set the Direction",
-            text: "Choose the right positioning, publishing support, and channels for your book or business.",
+            title: "We Set a Clear Direction",
+            text: "I recommend positioning, publishing support, and channels that fit your book, audience, and goals.",
           },
           {
-            title: "Create and Prepare",
-            text: "Develop the agreed design, content, and launch materials with your voice and audience in focus.",
+            title: "I Create With Your Voice in Mind",
+            text: "I develop the agreed design, content, and launch materials around your voice and the readers you want to reach.",
           },
           {
-            title: "Launch and Keep Building",
-            text: "Coordinate release activity and plan the next steps for ongoing visibility after launch.",
+            title: "We Prepare for What Comes Next",
+            text: "I help coordinate release activity and map useful next steps for staying visible after launch.",
           },
         ]}
       />
@@ -55,15 +55,15 @@ export default function Home() {
       <Books />
       <AboutMe2
         eyebrowText="How I Work"
-        heading="A clear plan for the work around your book."
+        heading="I bring the pieces around your book into focus."
         imageSrc="https://images.unsplash.com/photo-1455390582262-044cdead277a?auto=format&fit=crop&w=1200&h=1350&q=85"
         imageAlt="A person writing in a notebook at a desk"
         text={[
-          "Getting a book ready involves many connected decisions: positioning, editing, design, publishing, launch content, and the work of staying visible afterward.",
-          "Megan brings publishing guidance and creative marketing together, helping authors choose the support that fits their stage and goals. Coaches, speakers, and growing businesses can also build a book or content strategy around the people they want to reach.",
+          "Getting a book ready involves many connected decisions: positioning, editing, design, publishing, launch content, and staying visible after release. I help you see how those pieces fit together.",
+          "I bring publishing guidance and creative marketing together, then tailor the support to your stage and goals. I also work with coaches, speakers, and growing businesses on books and content that connect with the people they want to reach.",
         ]}
         stats={[]}
-        buttonLabel="Explore the Work"
+        buttonLabel="View My Portfolio"
         buttonHref="/work"
       />
       <WhoIHelp />
@@ -71,37 +71,37 @@ export default function Home() {
       <ContactUs
         eyebrow="Start a Conversation"
         heading="Tell me what you&apos;re working toward."
-        description="Share where your book, launch, or business is today and what you want to make happen. We can talk through the priorities and identify a useful next step."
+        description="Tell me where your book, launch, or business is today and what you hope to make happen. I’ll listen, talk through your priorities with you, and suggest a useful next step."
       />
       <FAQs
         eyebrowText="Frequently Asked Questions"
         heading="Questions before we start?"
-        description="A few helpful details about book marketing, publishing support, and working together."
+        description="Here are a few things authors and business owners often ask me about book marketing, publishing, and working together."
         questions={[
           {
             question: "Who do you work with?",
             answer:
-              "Megan works with first-time and established authors, self-publishers, coaches, speakers, and businesses using books or content to reach an audience.",
+              "I work with first-time and established authors, self-publishers, coaches, speakers, and businesses using books or content to reach an audience.",
           },
           {
             question: "What can you help me with?",
             answer:
-              "Support can include book positioning, launch planning, social media and content, Amazon discoverability, publishing guidance, editing, eBook design, cover design, illustration, email marketing, and media outreach.",
+              "I can help with book positioning, launch planning, social media and content, Amazon discoverability, publishing guidance, editing, eBook design, cover design, illustration, email marketing, and media outreach.",
           },
           {
             question: "Can you help after my book is published?",
             answer:
-              "Yes. Megan can help plan ongoing content and visibility so your marketing has a direction beyond launch week. The right approach depends on your book, audience, and goals.",
+              "Yes. I can help you plan ongoing content and visibility so your marketing has direction beyond launch week. We’ll shape the approach around your book, audience, and goals.",
           },
           {
             question: "Do you work with authors outside the United States?",
             answer:
-              "Yes. Megan has supported authors in the United States, United Kingdom, Canada, Australia, and other locations.",
+              "Yes. I’ve supported authors in the United States, United Kingdom, Canada, Australia, and other locations.",
           },
           {
             question: "How do I get started?",
             answer:
-              "Share a little about your book or business, where you are in the process, and what kind of support you need. The first conversation is a chance to understand the scope and decide on a practical next step.",
+              "Tell me a little about your book or business, where you are in the process, and what kind of support you need. We’ll use our first conversation to understand the scope and choose a practical next step.",
           },
         ]}
       />

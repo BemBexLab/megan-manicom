@@ -50,8 +50,8 @@ const defaultServices: ContactService[] = [
 
 export default function ContactUs({
   eyebrow = "Get in Touch",
-  heading = "Tell me what you're building.",
-  description = "Share what you're working on, who you want to reach, your timeline, and the support you're considering. We'll start by finding the most useful next step.",
+  heading = "Tell me what you’re building.",
+  description = "Share what you’re working on, who you want to reach, your timeline, and the support you’re considering. I’ll help you find the most useful next step.",
   phone = null,
   email = { href: "mailto:info@meganmanicom.com", label: "info@meganmanicom.com" },
   formHeading = "A few details about your project",
@@ -62,7 +62,7 @@ export default function ContactUs({
   consentLabel = "I have read and agree to the",
   privacyLink = { href: "/privacy-policy", label: "Privacy Policy" },
   termsLink = { href: "/terms-of-service", label: "Terms of Service" },
-  submitLabel = "Open Email App",
+  submitLabel = "Review & Send Enquiry",
   cta,
 }: ContactUsProps) {
   const id = useId();
@@ -297,7 +297,7 @@ export default function ContactUs({
             {formHeading}
           </h3>
           <p className="urbanist mt-2 text-sm leading-[1.5] text-[#777777]">
-            Submitting opens your email app with these details ready for you to review and send.
+            When you submit, your email app opens with these details ready for you to review and send to me.
           </p>
 
           <form
@@ -437,7 +437,7 @@ export default function ContactUs({
             <textarea
               className="h-[6.0625rem] w-full resize-none rounded-[0.8125rem] border border-[#C8C8C8] bg-transparent px-3 py-3 text-[0.8125rem] text-[#333333] outline-none placeholder:text-[#C6C6C6] focus:border-[#D9B061] focus:ring-1 focus:ring-[#D9B061]/30"
               name="message"
-              placeholder={placeholders.message ?? "Tell me what you're working on and what kind of help you need."}
+              placeholder={placeholders.message ?? "Tell me what you’re working on and what kind of help you need."}
               aria-label={placeholders.message ?? "Message"}
               required
             />

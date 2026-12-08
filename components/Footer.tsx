@@ -1,12 +1,12 @@
 import Image from "next/image";
 import Link from "next/link";
-import brandLogo from "../public/Megan_Manicom_Website.webp";
 
 const navigation = [
   { label: "Home", href: "/" },
   { label: "About", href: "/about" },
   { label: "Work", href: "/work" },
   { label: "Books", href: "/books" },
+  { label: "Social Media Marketing", href: "/social-media-marketing" },
   { label: "Testimonials", href: "/testimonials" },
   { label: "Contact Us", href: "/contact" },
 ];
@@ -22,8 +22,10 @@ export default function Footer() {
             aria-label="Megan Manicom home"
           >
             <Image
-              src={brandLogo}
+              src="/Megan_Manicom_Website.webp"
               alt="Megan Manicom"
+              width={126}
+              height={84}
               className="h-auto w-[12rem] object-contain sm:w-[14rem]"
             />
           </Link>

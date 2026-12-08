@@ -46,13 +46,13 @@ export default function SocialMediaHero() {
             data-reveal-item
             className="clash-display mt-4 text-balance text-[clamp(2.65rem,7.2vw,5.5rem)] font-medium leading-[1.05] text-[#282828]"
           >
-            Social media that moves your work forward.
+            I create social media plans that move your work forward.
           </h1>
           <p
             data-reveal-item
             className="urbanist mt-5 max-w-xl text-base leading-[1.75] text-[#666666] sm:text-lg"
           >
-            Megan brings strategy, content, creative, and campaign management
+            I bring strategy, content, creative, and campaign management
             together to help authors and businesses connect with the people they
             want to reach.
           </p>
@@ -62,7 +62,7 @@ export default function SocialMediaHero() {
               href="#creative-work"
               className="urbanist group inline-flex min-h-12 items-center gap-3 rounded-full bg-[#282828] py-1.5 pl-5 pr-1.5 text-sm font-medium text-[#D9B061] shadow-[0_0.5rem_1.25rem_rgba(40,40,40,0.16)] transition-colors hover:bg-[#3A3A3A] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#282828]"
             >
-              Explore the work
+              See My Social Media Work
               <span className="flex h-9 w-9 items-center justify-center rounded-full bg-[#D9B061] text-[#282828]">
                 <FiArrowDown aria-hidden="true" size={17} />
               </span>
@@ -71,7 +71,7 @@ export default function SocialMediaHero() {
               href="/contact"
               className="urbanist inline-flex min-h-12 items-center gap-2 rounded-full border border-[#CFCBC2] px-5 text-sm font-medium text-[#282828] transition-colors hover:border-[#282828] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#282828]"
             >
-              Discuss your goals
+              Plan My Social Media
               <FiArrowUpRight aria-hidden="true" size={16} />
             </Link>
           </div>
@@ -109,7 +109,7 @@ export default function SocialMediaHero() {
               />
               <div className="absolute inset-0 bg-gradient-to-t from-[#171717]/55 via-transparent to-transparent" />
               <p className="urbanist absolute bottom-5 left-5 right-5 text-sm font-medium leading-relaxed text-white sm:bottom-7 sm:left-7 sm:right-7 sm:text-base">
-                A consistent presence starts with a clear message and a plan
+                I build a consistent presence around a clear message and a plan
                 that fits the people you want to reach.
               </p>
             </div>

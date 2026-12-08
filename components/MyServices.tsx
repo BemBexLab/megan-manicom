@@ -10,43 +10,43 @@ import { FiArrowUpRight } from "react-icons/fi";
 const services = [
   {
     title: "Book Marketing & Positioning",
-    text: "Clarify who the book is for, what makes it distinct, and how to connect its message with the readers most likely to value it.",
+    text: "I help you clarify who your book is for, what makes it distinct, and how to connect its message with the readers most likely to value it.",
   },
   {
     title: "Book Launch Strategy",
-    text: "Plan the messaging and activity around pre-launch, release, and the months that follow, with a direction suited to your book and audience.",
+    text: "I plan your messaging and activity for pre-launch, release, and the months that follow, with a direction suited to your book and audience.",
   },
   {
     title: "Social Media Marketing",
-    text: "Build a practical content strategy and support for platforms such as LinkedIn, Instagram, and Facebook, in a voice that still feels like you.",
+    text: "I build a practical content strategy for platforms such as LinkedIn, Instagram, and Facebook, in a voice that still feels like you.",
   },
   {
     title: "Amazon Discoverability",
-    text: "Review book metadata, keywords, and categories to help readers searching for relevant topics understand and find your book.",
+    text: "I review your book metadata, keywords, and categories so readers searching for relevant topics can understand and find your book.",
   },
   {
     title: "Editing, Proofreading & KDP Support",
-    text: "Refine your manuscript, address proofreading needs, and get guidance with KDP setup and the practical steps toward publication.",
+    text: "I can refine your manuscript, proofread it, and guide you through KDP setup and the practical steps toward publication.",
   },
   {
     title: "eBook Design & Formatting",
-    text: "Present your manuscript in a clear, readable digital layout, with typography and structure considered for the intended reading experience.",
+    text: "I turn your manuscript into a clear, readable digital layout, with typography and structure suited to the reading experience you want.",
   },
   {
     title: "Cover Design & Illustration",
-    text: "Develop a visual direction that reflects the book's subject and tone, and gives readers a clear first impression in print and online listings.",
+    text: "I develop a visual direction that reflects your book’s subject and tone and gives readers a clear first impression in print and online listings.",
   },
   {
     title: "Author Branding & Platform",
-    text: "Align your author bio, key messages, website, and social presence so readers and partners can quickly understand your work.",
+    text: "I align your author bio, key messages, website, and social presence so readers and partners can quickly understand your work.",
   },
   {
     title: "Email, Podcast & Media Outreach",
-    text: "Extend your reach with email marketing, list-building, podcast booking, and media outreach connected to your book and expertise.",
+    text: "I help extend your reach with email marketing, list-building, podcast booking, and media outreach connected to your book and expertise.",
   },
   {
     title: "Marketing for Coaches & Businesses",
-    text: "Use books, content, and social media to make your expertise easier to find and give prospective clients a clearer sense of how you can help.",
+    text: "I use books, content, and social media to make your expertise easier to find and help prospective clients understand how you can help them.",
   },
 ];
 
@@ -166,12 +166,12 @@ export default function ServicesSection() {
               id="services-title"
               className="clash-display mt-3.5 text-[2rem] font-medium leading-[1.2] text-[#282828] sm:text-[2.5rem] lg:mt-[0.94cqw] lg:text-[clamp(2rem,3.76cqw,3.375rem)]"
             >
-              Support for the Book,
+                Support for Your Book,
               <span className="block">the Launch and Beyond</span>
             </h2>
 
             <p className="urbanist mt-4 text-base leading-[1.7] text-[#777777] lg:mt-[1.32cqw] lg:max-w-[95%]">
-              From publishing preparation to ongoing marketing, Megan brings creative and strategic support together around your book, audience, and goals.
+              From publishing preparation to ongoing marketing, I bring creative and strategic support together around your book, audience, and goals.
             </p>
 
             <div className="mt-5 lg:mt-[1.79cqw]">
@@ -179,7 +179,7 @@ export default function ServicesSection() {
                 href="/contact"
                 className="urbanist inline-flex items-center gap-2 rounded-full bg-[#D9B061] py-1.5 pl-3 pr-1.5 text-sm text-[#282828] shadow-[0_0.5rem_0.875rem_rgba(0,0,0,0.18)] transition-all duration-200 hover:bg-accent-hover hover:shadow-[0_0.6875rem_1.125rem_rgba(0,0,0,0.2)] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#a36e3d] lg:gap-[0.66cqw] lg:py-[0.566cqw] lg:pl-[1.13cqw] lg:pr-[0.566cqw] lg:text-[clamp(0.75rem,1.13cqw,1rem)]"
               >
-                Let&apos;s Talk
+                Tell Me What You Need
                 <span className="flex h-7 w-7 shrink-0 items-center justify-center rounded-full bg-[#282828] text-[#D9B061] lg:h-[2.25cqw] lg:w-[2.25cqw]">
                   <FiArrowUpRight data-button-arrow="up-right"
                     aria-hidden="true"

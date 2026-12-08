@@ -7,7 +7,7 @@ import WhatChallanges from "@/components/WhatChallanges";
 export const metadata: Metadata = {
   title: "LAFLAPS Book Cover Design",
   description:
-    "Explore Megan Manicom's cover design for LAFLAPS: Living a Fruitful Life After Prison System, a selected book project from her publishing portfolio.",
+    "See my cover design for LAFLAPS: Living a Fruitful Life After Prison System, a selected project from my book portfolio.",
   alternates: {
     canonical: "/work/sub-work",
   },
@@ -17,10 +17,9 @@ export default function FeaturedBookProjectPage() {
   return (
     <section className="bg-white">
       <PageHero
-        heading="A clear cover for a story of resilience."
-        text="LAFLAPS is one of the book projects in Megan's design portfolio. Its cover gives the title and subject a clear first impression for readers browsing online or in print."
-        buttonLabel="Discuss Book Design"
-        buttonHref="/contact"
+        heading="I designed a clear cover for a story of resilience."
+        text="LAFLAPS is one of the book projects in my design portfolio. I wanted the cover to give the title and subject a clear first impression, online and in print."
+        buttonLabel="Email Me About Cover Design"
       />
       <AboutTheProject
         eyebrowText="Featured Book Design"
@@ -28,8 +27,8 @@ export default function FeaturedBookProjectPage() {
         imageSrc="/Laflaps-2-rmb0yhvsha3ffr00yah7lepmdxtfe1ygji3gwdswe8.png"
         imageAlt="LAFLAPS: Living a Fruitful Life After Prison System book cover"
         description={[
-          "LAFLAPS is one of the book titles featured in Megan's design portfolio. The cover brings the title and subject forward, introducing a story about building a fruitful life after incarceration.",
-          "A book cover needs to communicate quickly and stay recognizable at the small sizes used in online listings. Megan's book design support can include cover direction, eBook formatting, illustration, and publishing preparation, with the scope agreed around each project.",
+          "I designed this cover for LAFLAPS: Living a Fruitful Life After Prison System, a book about building a fruitful life after incarceration. I brought the title and subject forward so readers could quickly understand what the book is about.",
+          "A cover needs to communicate quickly and stay recognizable as a small online thumbnail. I can help with cover direction, eBook formatting, illustration, and publishing preparation, with the scope shaped around your book.",
         ]}
         details={[
           { label: "Book", value: "LAFLAPS" },
@@ -40,38 +39,38 @@ export default function FeaturedBookProjectPage() {
       <WhatChallanges
         eyebrowText="Design Priorities"
         heading="Clear at a glance. True to the story."
-        description="A book cover introduces the work before a reader opens it. Strong visual decisions help communicate the subject, create a clear hierarchy, and keep the title readable at different sizes."
+        description="I treat a book cover as a reader’s first introduction to the story. I focus on communicating the subject, creating a clear hierarchy, and keeping the title readable at different sizes."
         challenges={[
           {
             number: "01",
             title: "Make the Subject Clear",
             description:
-              "Use the title and visual direction to signal the book's focus to the readers it is intended to reach.",
+              "I use the title and visual direction to signal the book’s focus to the readers it’s meant to reach.",
           },
           {
             number: "02",
             title: "Build a Readable Hierarchy",
             description:
-              "Give the title, subtitle, and author name a considered order so the cover is easy to scan.",
+              "I give the title, subtitle, and author name a clear order so readers can scan the cover easily.",
           },
           {
             number: "03",
             title: "Keep It Recognizable",
             description:
-              "Make the key elements legible and recognizable when the cover appears as a small online thumbnail.",
+              "I keep the key elements legible and recognizable when the cover appears as a small online thumbnail.",
           },
           {
             number: "04",
             title: "Prepare for Publication",
             description:
-              "Plan the artwork around the book's intended format and the requirements of its publishing path.",
+              "I plan the artwork around your book’s format and publishing requirements.",
           },
         ]}
       />
       <ContactUs
         eyebrow="Have a Book Project?"
-        heading="Let's talk about your cover or publishing needs."
-        description="Share your book's subject, format, timeline, and the support you need. We can discuss a scope that fits the project."
+        heading="Let’s talk about your cover or publishing needs."
+        description="Tell me about your book’s subject, format, timeline, and the support you need. I’ll help you work out a scope that fits."
       />
     </section>
   );

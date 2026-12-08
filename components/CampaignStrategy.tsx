@@ -16,25 +16,25 @@ const campaignSections = [
   {
     number: "01",
     title: "Objective",
-    copy: "Define the action the campaign should support, such as awareness, engagement, traffic, or inquiries.",
+    copy: "I define the action your campaign should support, such as awareness, engagement, traffic, or inquiries.",
     Icon: FiTarget,
   },
   {
     number: "02",
     title: "Audience & strategy",
-    copy: "Match the message, audience, and channel to the offer and the people it is meant to reach.",
+    copy: "I match your message, audience, and channel to the offer and the people it is meant to reach.",
     Icon: FiUsers,
   },
   {
     number: "03",
     title: "Ad creative",
-    copy: "Develop the right mix of static graphics, carousels, and short-form content, with variations to learn what resonates.",
+    copy: "I develop a mix of static graphics, carousels, and short-form content, with variations to learn what resonates.",
     Icon: FiImage,
   },
   {
     number: "04",
     title: "Setup & management",
-    copy: "Organize the campaign objective, audience, schedule, placements, budget, and tracking before monitoring delivery.",
+    copy: "I organize your objective, audience, schedule, placements, budget, and tracking before monitoring delivery.",
     Icon: FiSettings,
   },
 ];
@@ -64,11 +64,11 @@ export default function CampaignStrategy() {
             id="campaign-strategy-heading"
             className="clash-display mt-2 text-balance text-[2rem] font-medium leading-[1.15] text-white sm:text-[clamp(2.25rem,4.2vw,3.5rem)]"
           >
-            Every campaign starts with the outcome.
+            I start every campaign with the outcome.
           </h2>
           <p className="urbanist mt-3 max-w-2xl text-base leading-[1.7] text-white/70">
-            Clear objectives shape the audience, creative, setup, and measures
-            used to understand what is working.
+            I use clear objectives to shape the audience, creative, setup, and
+            measures that help us understand what is working.
           </p>
         </header>
 
@@ -109,15 +109,15 @@ export default function CampaignStrategy() {
               </p>
             </div>
             <h3 className="clash-display mt-3 text-2xl font-medium leading-[1.2] text-white sm:text-3xl">
-              Review the numbers against the original goal.
+              I review the numbers against the original goal.
             </h3>
           </div>
           <div className="lg:border-l lg:border-white/10 lg:pl-8">
             <p className="urbanist text-sm leading-[1.75] text-white/70 sm:text-base">
-              Reporting can include reach, engagement, clicks, or conversions,
-              depending on the campaign objective. Findings guide the next
-              creative and budget decisions. Client-specific results are
-              published with approval.
+              I look at reach, engagement, clicks, or conversions, depending on
+              the campaign objective. What I learn can guide the next creative
+              and budget decisions. I share client-specific results only with
+              approval.
             </p>
             <div className="mt-5 flex flex-wrap gap-2.5">
               {platforms.map(({ label, Icon }) => (
@@ -142,10 +142,8 @@ export default function CampaignStrategy() {
             className="mt-1.5 h-2 w-2 shrink-0 rounded-full bg-[#D9B061]"
           />
           <p className="urbanist text-xs leading-[1.65] text-white/60 sm:text-sm">
-            <span className="font-medium text-white/80">
-              Selected campaign case studies and results are pending
-            </span>
-            {" "}approved client details and performance figures.
+            I share client-specific campaigns and performance figures here
+            only when I have permission.
           </p>
         </div>
       </div>

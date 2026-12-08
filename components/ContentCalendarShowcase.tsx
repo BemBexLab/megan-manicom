@@ -59,11 +59,11 @@ export default function ContentCalendarShowcase() {
             id="content-calendar-heading"
             className="clash-display mt-3 text-balance text-[2rem] font-medium leading-[1.15] text-[#282828] sm:text-[clamp(2.25rem,4.2vw,3.5rem)]"
           >
-            A plan that makes consistency manageable.
+            I make consistency easier with a clear plan.
           </h2>
           <p className="urbanist mt-4 text-base leading-[1.75] text-[#666666]">
-            Calendars connect each post to a purpose and give everyone a clear
-            view of what is being created, reviewed, and scheduled.
+            I connect each post to a purpose and make it clear what I’m
+            creating, what needs review, and what’s ready to schedule.
           </p>
 
           <div className="mt-6 grid grid-cols-2 gap-3">
@@ -164,8 +164,9 @@ export default function ContentCalendarShowcase() {
 
           <div className="border-t border-[#EAE7E1] px-5 py-4 sm:px-6">
             <p className="urbanist text-xs leading-[1.6] text-[#85817A]">
-              Sample only. Posting days, channels, formats, and cadence are
-              tailored to each client&apos;s audience, goals, and capacity.
+            This is an illustration of how I organize a week. I tailor posting
+            days, channels, formats, and cadence to each client&apos;s audience,
+            goals, and capacity.
             </p>
           </div>
         </div>

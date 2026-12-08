@@ -8,9 +8,9 @@ import MyExpertise from "@/components/MyExpertise";
 import PageHero from "@/components/PageHero";
 
 export const metadata: Metadata = {
-  title: "About Megan",
+  title: "About Me",
   description:
-    "Meet Megan Manicom, an author marketing and publishing specialist with more than 10 years helping authors and a record of supporting 120+ eBook publications.",
+    "I’m Megan Manicom, an author marketing and publishing specialist. I’ve spent more than 10 years helping authors and supported 120+ eBook publications.",
   alternates: {
     canonical: "/about",
   },
@@ -20,14 +20,13 @@ export default function AboutPage() {
   return (
     <section className="bg-white">
       <PageHero
-        heading="Publishing know-how. Thoughtful strategy. Creative follow-through."
-        text="I bring publishing guidance, creative direction, and audience-focused marketing together to help authors connect their work with readers. I also support coaches, speakers, and businesses using books and content to grow their visibility."
-        buttonLabel="Explore the Work"
-        buttonHref="/work"
+        heading="I bring publishing know-how, thoughtful strategy, and creative follow-through."
+        text="I help authors connect their books with readers through practical publishing guidance, creative direction, and audience-focused marketing. I also work with coaches, speakers, and businesses using books and content to grow their visibility."
+        buttonLabel="Email Me About a Project"
       />
       <AboutMe2
-        eyebrowText="About Megan"
-        heading="A book is more than a manuscript. It can open a path to your next goal."
+        eyebrowText="A Little About Me"
+        heading="I see a book as the start of a bigger conversation."
         imageSrc="/3d10acc26a868a5485f246941722d40e2d5993dc.webp"
         imageAlt="Megan Manicom"
         text={[
@@ -40,36 +39,36 @@ export default function AboutPage() {
           { value: 120, suffix: "+", label: "eBooks Supported" },
           { value: 4, suffix: "+", label: "Countries Served" },
         ]}
-        buttonLabel="See Selected Work"
+        buttonLabel="See My Book Projects"
         buttonHref="/work"
       />
       <MyExpertise />
       <MyCreativeProcess
         eyebrowText="My Approach"
-        heading="A clear process, shaped around your project."
-        text="Every collaboration starts by understanding the work, the audience, and the outcome you want. Then we agree on a practical scope and move through it together."
-        buttonLabel="Talk About Your Project"
+        heading="I shape each process around the project in front of me."
+        text="I begin by understanding your work, audience, and desired outcome. Then we agree on a practical scope and move through it together."
+        buttonLabel="Tell Me About Your Project"
         buttonHref="/contact"
         steps={[
           {
             number: "01",
-            title: "Listen and Understand",
-            text: "Talk through your book or business, who it is for, and what you need help with right now.",
+            title: "I Listen First",
+            text: "We talk through your book or business, who it’s for, and what would help you most right now.",
           },
           {
             number: "02",
-            title: "Set the Direction",
-            text: "Clarify the message, priorities, timeline, and services that make sense for your goals.",
+            title: "We Choose the Priorities",
+            text: "Together, we clarify your message, timeline, and the services that fit your goals.",
           },
           {
             number: "03",
-            title: "Create the Work",
-            text: "Develop the agreed design, publishing materials, and marketing content with care and consistency.",
+            title: "I Bring the Plan to Life",
+            text: "I create the agreed design, publishing materials, and marketing content with care and consistency.",
           },
           {
             number: "04",
-            title: "Prepare the Next Step",
-            text: "Bring the work to launch or delivery, then identify what will support continued visibility.",
+            title: "We Look Beyond Delivery",
+            text: "Once the work is ready, we identify what will help you launch or keep building visibility.",
           },
         ]}
       />
@@ -77,39 +76,39 @@ export default function AboutPage() {
       <FAQs
         eyebrowText="Frequently Asked Questions"
         heading="A little more about working together."
-        description="Learn about Megan's background, the kinds of projects she supports, and how a collaboration can take shape."
+        description="A few more details about my background, the projects I support, and how we can work together."
         questions={[
           {
-            question: "What is Megan's background?",
+            question: "What’s your background?",
             answer:
-              "Megan has more than 10 years of experience helping authors get seen and has supported the publication of more than 120 eBooks. Her work brings together publishing support, design, and marketing.",
+              "I’ve spent more than 10 years helping authors get seen and have supported the publication of more than 120 eBooks. My work brings publishing support, design, and marketing together.",
           },
           {
             question: "Do you work with first-time authors?",
             answer:
-              "Yes. Megan can help first-time authors understand the steps around positioning, publishing, design, and launch, as well as work with authors who already have books in the market.",
+              "Yes. I can guide you through positioning, publishing, design, and launch. I also work with authors who already have books in the market.",
           },
           {
             question: "Can I hire you for one service?",
             answer:
-              "Yes. Some projects focus on one need, such as a cover or launch plan. Others connect several stages of publishing and marketing. The scope is shaped around your priorities.",
+              "Yes. You can bring me in for one need, such as a cover or launch plan, or for support across several stages of publishing and marketing. We’ll shape the scope around your priorities.",
           },
           {
             question: "Where are your clients based?",
             answer:
-              "Megan has worked with authors in the United States, United Kingdom, Canada, Australia, and other locations.",
+              "I’ve worked with authors in the United States, United Kingdom, Canada, Australia, and other locations.",
           },
           {
             question: "Can you help a business use a book or content to reach customers?",
             answer:
-              "Yes. Coaches, speakers, and businesses can get support with positioning, author platforms, content, and social media built around their expertise and audience.",
+              "Yes. I help coaches, speakers, and businesses shape positioning, author platforms, content, and social media around their expertise and audience.",
           },
         ]}
       />
       <ContactUs
-        eyebrow="Work With Megan"
+        eyebrow="Work With Me"
         heading="Let&apos;s talk about what you want to build."
-        description="Tell me about your book, audience, timing, and the kind of support you have in mind. We can start with the clearest next step for your project."
+        description="Tell me about your book, audience, timing, and the support you have in mind. I’ll help you find a clear, practical starting point."
       />
     </section>
   );

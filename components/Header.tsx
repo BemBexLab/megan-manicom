@@ -42,10 +42,10 @@ export default function Header() {
         </Suspense>
 
         <Link
-          href="mailto:info@meganmanicom.com"
+          href="/contact"
           className="urbanist hidden h-[2.5875rem] shrink-0 items-center gap-[0.575rem] rounded-full bg-[#D9B061] py-1 pl-[1.00625rem] pr-[0.43125rem] text-[0.934375rem] font-normal text-[#282828] shadow-[0_0.3125rem_0.75rem_rgba(0,0,0,0.16)] transition-all duration-200 hover:bg-accent-hover hover:shadow-[0_0.5rem_1rem_rgba(0,0,0,0.2)] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#282828] min-[1200px]:inline-flex"
         >
-          Work With Me
+          Tell Me About Your Project
           <span className="flex h-[1.725rem] w-[1.725rem] items-center justify-center rounded-full bg-[#282828] text-[#D9B061]">
             <FiArrowUpRight data-button-arrow="up-right" aria-hidden="true" size="1.265rem" />
           </span>
@@ -152,10 +152,10 @@ function MobileMenuFallback() {
           </Link>
         ))}
         <Link
-          href="mailto:info@meganmanicom.com"
+          href="/contact"
           className="urbanist mt-[1.15rem] flex items-center justify-between border-y border-[#D9B061]/60 py-[1.00625rem] text-[1.078125rem] font-medium text-[#282828] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#282828]"
         >
-          Work With Me
+          Tell Me About Your Project
           <FiArrowUpRight data-button-arrow="up-right" aria-hidden="true" size="1.4375rem" className="text-[#A87932]" />
         </Link>
       </nav>
@@ -197,11 +197,11 @@ function MobileMenu({ onNavigate }: { onNavigate: () => void }) {
           })(),
         )}
         <Link
-          href="mailto:info@meganmanicom.com"
+          href="/contact"
           className="urbanist mt-[1.15rem] flex items-center justify-between border-y border-[#D9B061]/60 py-[1.00625rem] text-[1.078125rem] font-medium text-[#282828] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#282828]"
           onClick={onNavigate}
         >
-          Work With Me
+          Tell Me About Your Project
           <FiArrowUpRight data-button-arrow="up-right" aria-hidden="true" size="1.4375rem" className="text-[#A87932]" />
         </Link>
       </nav>

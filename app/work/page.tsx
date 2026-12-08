@@ -8,7 +8,7 @@ import Projects from "@/components/Projects";
 export const metadata: Metadata = {
   title: "Book Design & Author Marketing Portfolio",
   description:
-    "Browse selected book covers and publishing projects from Megan Manicom's portfolio, featuring memoir, faith, family, and children's books.",
+    "Browse selected book covers and publishing projects I’ve worked on, from memoir and faith to family and children’s books.",
   alternates: {
     canonical: "/work",
   },
@@ -18,73 +18,72 @@ export default function WorkPage() {
   return (
     <section className="bg-white">
       <PageHero
-        heading="Book design shaped around each story."
-        text="Explore selected covers and book projects from Megan's publishing portfolio, with titles spanning memoir, faith, family, and children's stories."
-        buttonLabel="Discuss Your Book"
-        buttonHref="/contact"
+        heading="I shape each book design around its story."
+        text="Here are selected covers and book projects I’ve worked on, including memoir, faith, family, and children’s stories."
+        buttonLabel="Email Me About Your Book"
       />
       <Projects />
       <MyCreativeProcess
-        eyebrowText="How Projects Take Shape"
+        eyebrowText="How I Work"
         heading="A thoughtful path from brief to delivery."
-        text="A clear process keeps the publishing, creative, and marketing pieces moving in the same direction."
-        buttonLabel="Start a Conversation"
+        text="I keep the publishing, creative, and marketing pieces moving in the same direction, with clear decisions and regular communication along the way."
+        buttonLabel="Plan a Project With Me"
         buttonHref="/contact"
         steps={[
           {
-            title: "Understand the Brief",
-            text: "Define the book or business, audience, timeline, and what the work should help you do.",
+            title: "I Get to Know the Brief",
+            text: "We clarify your book or business, audience, timeline, and what you want the work to achieve.",
           },
           {
-            title: "Agree on the Scope",
-            text: "Select the services, message, and milestones that fit the project and your priorities.",
+            title: "We Agree on the Scope",
+            text: "I outline the services, message, and milestones that fit your project and priorities.",
           },
           {
-            title: "Create and Refine",
-            text: "Develop the design, publishing materials, or content and refine it against the agreed direction.",
+            title: "I Create and Refine",
+            text: "I develop the design, publishing materials, or content and refine it against our agreed direction.",
           },
           {
-            title: "Prepare for Release",
-            text: "Deliver the finished work and outline useful next steps for launch and ongoing visibility.",
+            title: "We Prepare for Release",
+            text: "I deliver the finished work and help you identify next steps for launch and ongoing visibility.",
           },
         ]}
       />
       <FAQs
         eyebrowText="Portfolio FAQs"
         heading="Looking for a particular kind of work?"
-        description="Here are a few details about the projects shown and how Megan's services can fit your needs."
+        description="A few answers about my portfolio and how I can support your book or business."
         questions={[
           {
-            question: "What kinds of projects can Megan support?",
+            question: "What kinds of projects do you support?",
             answer:
-              "Megan supports book positioning, editing and proofreading, eBook formatting, cover design, publishing preparation, launch planning, and ongoing marketing.",
+              "I support book positioning, editing and proofreading, eBook formatting, cover design, publishing preparation, launch planning, and ongoing marketing.",
           },
           {
             question: "Can you help with only one part of my book?",
             answer:
-              "Yes. Projects can focus on a single need, such as a cover or launch plan, or combine services when a more connected approach is useful.",
+              "Yes. I can focus on one need, such as a cover or launch plan, or combine services when a connected approach would help.",
           },
           {
             question: "Do you also help with book marketing?",
             answer:
-              "Yes. Megan supports book positioning, launch planning, social media, Amazon discoverability, email, and media outreach.",
+              "Yes. I support book positioning, launch planning, social media, Amazon discoverability, email, and media outreach.",
           },
           {
             question: "Do you work with businesses as well as authors?",
             answer:
-              "Yes. Coaches, speakers, and growing businesses can get help with content strategy, social media, and using a book to support their wider goals.",
+              "Yes. I help coaches, speakers, and growing businesses with content strategy, social media, and books that support their wider goals.",
           },
           {
-            question: "How do I discuss a similar project?",
+            question: "How do I ask about a similar project?",
             answer:
-              "Get in touch with a short description of your book or business, your timeline, and the support you are looking for. Megan can help clarify a practical scope.",
+              "Send me a short description of your book or business, your timeline, and the support you’re looking for. I’ll help you clarify a practical scope.",
           },
         ]}
       />
       <ContactUs
         eyebrow="Have a Project in Mind?"
-        heading="Let's find the right starting point."
-        description="Tell me what you are creating, who it is for, and where you need support. We can talk through a scope that fits the work."
+        heading="Let&apos;s find the right starting point."
+        description="Tell me what you’re creating, who it’s for, and where you need support. I’ll help you find a scope that fits the work."
       />
     </section>
   );

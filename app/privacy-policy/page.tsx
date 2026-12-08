@@ -4,7 +4,7 @@ import PageHero from "@/components/PageHero";
 export const metadata: Metadata = {
   title: "Privacy Policy",
   description:
-    "Learn how the contact form on Megan Manicom's website handles the information you choose to share.",
+    "Learn how my project enquiry form handles the information you choose to share and what happens when you email me.",
 };
 
 export default function PrivacyPolicyPage() {
@@ -12,9 +12,8 @@ export default function PrivacyPolicyPage() {
     <section className="bg-white">
       <PageHero
         heading="Privacy Policy"
-        text="The project enquiry form prepares an email for you to review and send from your own email app. This page explains what information the form includes and what happens when you choose to send it."
-        buttonLabel="Contact Megan"
-        buttonHref="mailto:info@meganmanicom.com"
+        text="My project enquiry form prepares an email for you to review and send from your own email app. Here’s what the form includes and what happens when you choose to send it."
+        buttonLabel="Email Me a Question"
       />
       <section
         aria-labelledby="privacy-details-heading"
@@ -25,7 +24,7 @@ export default function PrivacyPolicyPage() {
             id="privacy-details-heading"
             className="clash-display max-w-3xl text-[2rem] font-medium leading-[1.15] text-[#282828] sm:text-[clamp(2.25rem,4.2vw,3.5rem)]"
           >
-            How the enquiry form works
+            How my enquiry form works
           </h2>
           <div className="mt-7 grid gap-5 md:grid-cols-2 lg:mt-9">
             <article className="rounded-2xl border border-[#E5E5E5] bg-white p-5 sm:p-6">
@@ -33,7 +32,7 @@ export default function PrivacyPolicyPage() {
                 Information in your message
               </h3>
               <p className="urbanist mt-3 text-base leading-[1.7] text-[#666666]">
-                The form includes your name, email address, selected service,
+                My form includes your name, email address, selected service,
                 and message. Your phone number is optional. The form prepares
                 these details in an email; it does not upload them to or store
                 them in a database on this website. You can review, edit, or
@@ -57,7 +56,7 @@ export default function PrivacyPolicyPage() {
                 Questions about an enquiry
               </h3>
               <p className="urbanist mt-3 text-base leading-[1.7] text-[#666666]">
-                For questions about information you have sent to Megan by
+                If you have a question about information you’ve sent me by
                 email, contact info@meganmanicom.com.
               </p>
             </article>

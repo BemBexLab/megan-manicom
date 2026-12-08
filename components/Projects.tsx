@@ -78,7 +78,7 @@ function ProjectCard({
         href={isFeaturedProject ? "/work/sub-work" : "/contact"}
         className="urbanist group mt-auto inline-flex w-fit items-center gap-3 pt-4 text-[0.8125rem] font-medium text-[#282828] transition-colors hover:text-[#8A6A35] focus-visible:rounded-sm focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#a36e3d]"
       >
-        {isFeaturedProject ? "View featured project" : "Discuss a similar project"}
+        {isFeaturedProject ? "See How I Designed This Cover" : "Ask Me About Similar Work"}
         <FiArrowRight data-button-arrow="right" aria-hidden="true" className="text-[1rem] text-[#A87932]" />
       </Link>
     </article>
@@ -203,19 +203,19 @@ export default function Projects({ slider = false }: { slider?: boolean }) {
               className="h-4 w-4 rounded-full border-3 border-[#282828] bg-[#D9B061]"
             />
             <span className="urbanist text-[1rem] font-light text-[#777777]">
-              Projects
+              Selected Projects
             </span>
           </div>
           <h2 className="clash-display mt-3 max-w-full break-words text-balance text-[2rem] font-medium leading-[1.1] text-[#282828] sm:text-[clamp(2.25rem,4.2vw,3.5rem)]">
-            Book Covers, Designed with Purpose.
+            I Design Book Covers with Purpose.
           </h2>
           <p className="urbanist mt-3 max-w-2xl text-base leading-[1.7] text-[#777777]">
-            Every title calls for a different visual approach. Browse selected covers created to communicate a book&apos;s subject and tone clearly to potential readers.
+            Every title calls for a different visual approach. Here are selected covers I’ve designed to communicate a book&apos;s subject and tone clearly to potential readers.
           </p>
           </div>
           {slider ? (
             <div className="flex shrink-0 items-center justify-between gap-4 lg:flex-col lg:items-end lg:gap-3">
-              <p className="urbanist text-sm tracking-wide text-[#777777] sm:text-base">SELECTED BOOK COVERS</p>
+              <p className="urbanist text-sm tracking-wide text-[#777777] sm:text-base">BOOK COVERS I’VE DESIGNED</p>
               <div className="flex items-center gap-2">
                 <button
                   type="button"
@@ -240,7 +240,7 @@ export default function Projects({ slider = false }: { slider?: boolean }) {
               </div>
             </div>
           ) : (
-            <p className="urbanist shrink-0 text-base tracking-wide text-[#777777]">SELECTED BOOK COVERS</p>
+            <p className="urbanist shrink-0 text-base tracking-wide text-[#777777]">BOOK COVERS I’VE DESIGNED</p>
           )}
         </header>
 
@@ -262,13 +262,13 @@ export default function Projects({ slider = false }: { slider?: boolean }) {
         </div>
 
         <div className="mt-9 flex flex-col items-center justify-between gap-5 border-t border-[#D9D9D5] pt-7 text-center sm:mt-10 sm:flex-row sm:text-left">
-          <p className="clash-display text-base font-medium text-[#282828]">Have a story ready for its cover?</p>
+          <p className="clash-display text-base font-medium text-[#282828]">Have a story you’d like me to help bring to life?</p>
           <a
             href="/contact"
             data-portfolio-cta
             className="urbanist inline-flex items-center gap-2 rounded-full bg-[#D9B061] py-1.5 pl-4 pr-1.5 text-[1rem] font-medium text-[#282828] shadow-[0_0.5rem_1rem_rgba(0,0,0,0.2)] transition-all duration-200 hover:bg-accent-hover hover:shadow-[0_0.6875rem_1.25rem_rgba(0,0,0,0.22)] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#282828] "
           >
-            Start a Project
+            Plan Your Book Cover
             <span className="flex h-7 w-7 items-center justify-center rounded-full bg-[#282828] text-lg leading-none text-[#D9B061]">
               <FiArrowUpRight data-button-arrow="up-right" aria-hidden="true" />
             </span>

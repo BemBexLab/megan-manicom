@@ -9,7 +9,7 @@ const creativeSamples = [
     label: "Content direction",
     title: "Start with the message",
     description:
-      "A content strategy visual that brings the goal, audience, and plan into one clear direction.",
+      "I bring the goal, audience, and plan into one clear content direction.",
     image: "/0c2c7797fabb6552fe2de813d20747ddd623d7db.webp",
     alt: "Social content strategy concept displayed on a laptop",
     imageClass: "object-cover object-center",
@@ -18,7 +18,7 @@ const creativeSamples = [
     label: "Promotion creative",
     title: "Give an offer a visual moment",
     description:
-      "An example of promotional artwork designed to make an offer easy to notice and understand.",
+      "I design promotional artwork to make an offer easy to notice and understand.",
     image: "/547ad26614441f4e48ee3ef03e7b75e0bf59a408.webp",
     alt: "Tablet mockup showing a pink promotional campaign graphic",
     imageClass: "object-cover object-center",
@@ -27,7 +27,7 @@ const creativeSamples = [
     label: "Feed planning",
     title: "Make each post part of a whole",
     description:
-      "A feed-style view of social post formats planned to work together across a channel.",
+      "I plan post formats to work together across a channel, rather than treating each one in isolation.",
     image: "/home/Rectangle 4.webp",
     alt: "A grid of sample social media post designs arranged as a feed",
     imageClass: "object-cover object-center",
@@ -53,11 +53,11 @@ export default function SocialCreativeWork() {
             id="social-creative-heading"
             className="clash-display mt-2 text-balance text-[2rem] font-medium leading-[1.15] text-[#282828] sm:text-[clamp(2.25rem,4.2vw,3.5rem)]"
           >
-            Creative with a clear job to do.
+            I make creative choices with a clear job to do.
           </h2>
           <p className="urbanist mt-3 max-w-2xl text-base leading-[1.7] text-[#666666]">
-            A look at the message, visual, and format choices that help social
-            content feel connected to a larger goal.
+            I connect the message, visual, and format choices so your social
+            content supports a larger goal.
           </p>
         </header>
 
@@ -97,14 +97,14 @@ export default function SocialCreativeWork() {
           className="mt-6 flex flex-col gap-4 rounded-2xl border border-[#E7E3DA] bg-[#F7F5EF] p-5 sm:flex-row sm:items-center sm:justify-between sm:px-6"
         >
           <p className="urbanist max-w-3xl text-sm leading-[1.7] text-[#666666]">
-            Campaign context, client attribution, and before-and-after pairs are
-            included when approved source material is available.
+            I shape each campaign around its audience, message, and goal, then
+            choose creative that supports the intended action.
           </p>
           <a
             href="#campaign-strategy"
             className="urbanist group inline-flex shrink-0 items-center gap-2 text-sm font-medium text-[#282828] underline decoration-[#D9B061] decoration-2 underline-offset-4 focus-visible:rounded-sm focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#282828]"
           >
-            See the campaign approach
+            See How I Plan Campaigns
             <FiArrowUpRight
               aria-hidden="true"
               size={16}

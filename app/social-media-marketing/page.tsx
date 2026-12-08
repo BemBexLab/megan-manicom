@@ -9,7 +9,7 @@ import SocialMediaServices from "@/components/SocialMediaServices";
 export const metadata: Metadata = {
   title: "Social Media Marketing for Authors & Businesses",
   description:
-    "Explore Megan Manicom's social media strategy, content creation, campaign management, and scheduling services for authors and growing businesses.",
+    "I help authors and growing businesses plan social content, create campaign assets, and manage a consistent presence around their goals.",
   alternates: {
     canonical: "/social-media-marketing",
   },
@@ -26,7 +26,7 @@ export default function SocialMediaMarketingPage() {
       <ContactUs
         eyebrow="Social Media Marketing"
         heading="Let’s shape a social plan around your goals."
-        description="Tell Megan who you want to reach, what you want your social presence to support, and where you need help. We can map a practical next step together."
+        description="Tell me who you want to reach, what you want social media to support, and where you need help. I’ll help you map a practical next step."
       />
     </section>
   );

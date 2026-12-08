@@ -9,14 +9,12 @@ type PageHeroProps = {
   heading: string;
   text: string;
   buttonLabel: string;
-  buttonHref: string;
 };
 
 export default function PageHero({
   heading,
   text,
   buttonLabel,
-  buttonHref,
 }: PageHeroProps) {
   const sectionRef = useRef<HTMLElement>(null);
 
@@ -91,17 +89,17 @@ export default function PageHero({
             {text}
           </p>
           <Link
-            href={buttonHref}
+            href="mailto:mmanicom85@outlook.com,meganmanicom844@gmail.com"
             data-pagehero-cta
-            className="urbanist group mx-auto mt-5 inline-flex h-9 items-center justify-start gap-2 whitespace-nowrap rounded-full bg-[#282828] py-1 pl-3 pr-1 text-[0.75rem] font-normal text-[#D9B061] shadow-[0_0.375rem_0.75rem_rgba(0,0,0,0.2)] transition-all duration-200 hover:bg-[#D9B061] hover:text-[#282828] hover:shadow-[0_0.5625rem_1.125rem_rgba(0,0,0,0.2)] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#a36e3d] min-[900px]:mt-[1.8cqw] min-[900px]:h-auto min-[900px]:w-fit min-[900px]:gap-[0.45cqw] min-[900px]:py-[0.48cqw] min-[900px]:pl-[0.8cqw] min-[900px]:pr-[0.4cqw] min-[900px]:text-[clamp(0.625rem,0.98cqw,0.875rem)]"
+            className="urbanist group mx-auto mt-5 inline-flex min-h-[2.75rem] items-center justify-start gap-[0.375rem] whitespace-nowrap rounded-full bg-[#282828] py-1.5 pl-3.5 pr-1.5 text-[0.875rem] leading-none font-normal text-[#D9B061] shadow-[0_0.375rem_0.75rem_rgba(0,0,0,0.2)] transition-all duration-200 hover:bg-[#D9B061] hover:text-[#282828] hover:shadow-[0_0.5625rem_1.125rem_rgba(0,0,0,0.2)] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#a36e3d] min-[900px]:mt-[1.8cqw] min-[900px]:h-auto min-[900px]:w-fit min-[900px]:min-h-[max(2.75rem,3.3cqw)] min-[900px]:gap-[0.6cqw] min-[900px]:py-[0.5cqw] min-[900px]:pl-[1.05cqw] min-[900px]:pr-[0.55cqw] min-[900px]:text-[max(0.8125rem,1.04cqw)]"
           >
             {buttonLabel}
-            <span className="flex h-4 w-4 shrink-0 items-center justify-center rounded-full bg-[#D9B061] text-[#282828] transition-colors duration-200 group-hover:bg-[#282828] group-hover:text-[#D9B061] min-[900px]:h-[1.5cqw] min-[900px]:w-[1.5cqw]">
+            <span className="flex h-[1.875rem] w-[1.875rem] shrink-0 items-center justify-center rounded-full bg-[#D9B061] text-[#282828] transition-colors duration-200 group-hover:bg-[#282828] group-hover:text-[#D9B061] min-[900px]:h-[max(1.875rem,2.3cqw)] min-[900px]:w-[max(1.875rem,2.3cqw)]">
               <FiArrowUpRight
                 data-button-arrow="up-right"
                 aria-hidden="true"
-                size="0.75rem"
-                className="min-[900px]:h-[0.9cqw] min-[900px]:w-[0.9cqw]"
+                size="1.125rem"
+                className="min-[900px]:h-[65%] min-[900px]:w-[65%]"
               />
             </span>
           </Link>

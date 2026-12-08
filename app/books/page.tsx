@@ -4,9 +4,9 @@ import PageHero from "@/components/PageHero";
 import { bookCovers } from "@/components/Books";
 
 export const metadata: Metadata = {
-  title: "Books Megan Has Worked On",
+  title: "Books I’ve Worked On",
   description:
-    "Explore selected books Megan Manicom has worked on and promoted, spanning memoir, faith, family, gardening, and children's stories.",
+    "Explore selected books I’ve worked on across memoir, faith, family, gardening, and children’s stories.",
   alternates: {
     canonical: "/books",
   },
@@ -16,10 +16,9 @@ export default function BooksPage() {
   return (
     <section className="bg-white">
       <PageHero
-        heading="Books Megan Has Worked On and Promoted"
-        text="Explore selected titles across memoir, faith, family, gardening, and children&apos;s stories. Each book brings a distinct voice and subject to its readers."
-        buttonLabel="Discuss Your Book"
-        buttonHref="/contact"
+        heading="Books I’ve Worked On and Promoted"
+        text="I’ve supported books across memoir, faith, family, gardening, and children’s stories. Each one brings a distinct voice and subject to its readers."
+        buttonLabel="Email Me About Your Book"
       />
 
       <section

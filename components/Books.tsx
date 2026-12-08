@@ -91,9 +91,9 @@ export default function Books({ books = bookCovers }: { books?: Book[] }) {
             Thoughtful Design for Every Story.
           </h2>
           <p className="urbanist mx-auto mt-4 max-w-2xl text-base leading-[1.7] text-[#777777]">
-            These selected projects span memoir, faith, family, and children&apos;s
-            books. Each cover gives readers an early sense of the story and a
-            clear first point of connection with the author&apos;s work.
+            I’ve supported books across memoir, faith, family, and children&apos;s
+            stories. I shape each cover around the book&apos;s subject and tone,
+            while giving its title a clear presence.
           </p>
         </header>
 
@@ -168,13 +168,13 @@ export default function Books({ books = bookCovers }: { books?: Book[] }) {
             href="/books"
             className="urbanist rounded-full border border-[#282828] px-5 py-3 text-base font-medium text-[#282828] transition-colors hover:bg-[#282828] hover:text-white focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#282828]"
           >
-            Explore All Books
+            See All the Books I’ve Worked On
           </Link>
           <Link
             href="/contact"
             className="urbanist inline-flex items-center gap-2 rounded-full bg-[#D9B061] py-1.5 pl-4 pr-1.5 text-[0.9375rem] font-medium text-[#282828] shadow-[0_0.5rem_1rem_rgba(0,0,0,0.16)] hover:bg-accent-hover focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#282828]"
           >
-            Let&apos;s Create Together
+            Ask Me About Your Book
             <span className="flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-[#282828] text-[#D9B061]">
               <FiArrowUpRight data-button-arrow="up-right" aria-hidden="true" size="1.25rem" />
             </span>

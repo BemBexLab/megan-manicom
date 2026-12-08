@@ -91,8 +91,8 @@ export default function VideoTestimonials({
             Hear the stories in their own words.
           </h2>
           <p className="urbanist mt-3 max-w-2xl text-base leading-[1.7] text-[#666666]">
-            Every book and business has a story behind it. Here, clients can
-            share what it was like to bring their ideas to life with Megan.
+            Every book and business has a story behind it. I’m glad to make
+            space here for clients to share what it was like to work together.
           </p>
         </header>
 
@@ -117,28 +117,28 @@ export default function VideoTestimonials({
                   Stories in the making
                 </p>
                 <span className="urbanist mt-3 rounded-full border border-white/15 px-3 py-1 text-[0.6875rem] font-medium uppercase tracking-[0.16em] text-white/65">
-                  Video stories coming soon
+                Video stories coming soon
                 </span>
               </div>
             </div>
 
             <div className="flex flex-col justify-center p-6 sm:p-9 lg:p-11">
               <p className="urbanist text-xs font-semibold uppercase tracking-[0.16em] text-[#946A24]">
-                Real experiences, shared directly
+                A space for client stories
               </p>
               <h3 className="clash-display mt-3 text-[1.75rem] font-medium leading-[1.2] text-[#282828] sm:text-[2.25rem]">
-                Good work is best told by the people behind it.
+                I want you to hear their experiences in their own words.
               </h3>
               <p className="urbanist mt-4 text-base leading-[1.75] text-[#666666]">
-                Video testimonials will be added here as clients share their
-                stories. In the meantime, explore the written feedback below or
-                get in touch to talk through your own project.
+                I’ll add video testimonials here as clients choose to share
+                their stories. For now, you can read the author note below or
+                tell me about your own project.
               </p>
               <Link
                 href="/contact"
                 className="urbanist group mt-6 inline-flex min-h-11 w-fit items-center gap-2 rounded-full bg-[#D9B061] py-1.5 pl-4 pr-1.5 text-sm font-medium text-[#282828] transition-colors hover:bg-[#CFA657] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#282828]"
               >
-                Start a conversation
+                Tell Me About Your Project
                 <span className="flex h-8 w-8 items-center justify-center rounded-full bg-[#282828] text-[#D9B061]">
                   <FiArrowUpRight
                     data-button-arrow="up-right"

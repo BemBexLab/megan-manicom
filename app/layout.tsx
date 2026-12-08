@@ -19,7 +19,7 @@ export const metadata: Metadata = {
     template: "%s | Megan Manicom",
   },
   description:
-    "Megan Manicom helps authors bring books to market and build visibility through publishing support, book marketing, design, and content strategy for businesses.",
+    "I help authors bring books to market and build visibility through publishing support, book marketing, design, and content strategy for businesses.",
 };
 
 export const ensureStatic = "navigation";

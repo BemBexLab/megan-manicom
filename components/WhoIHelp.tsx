@@ -3,18 +3,18 @@ import Link from "next/link";
 const audiences = [
   {
     label: "Authors",
-    title: "Give your book a plan beyond the page.",
-    text: "Clarify its position, prepare a thoughtful launch, and build marketing that can keep introducing it to readers after release.",
+    title: "I help your book reach beyond the page.",
+    text: "Together, we clarify its position, prepare a thoughtful launch, and build marketing that keeps introducing it to readers after release.",
   },
   {
     label: "Coaches & Speakers",
-    title: "Connect your expertise to your next opportunity.",
-    text: "Shape a book and author platform around the ideas you teach, the people you serve, and the work you want to grow.",
+    title: "I connect your expertise to your next opportunity.",
+    text: "I help shape a book and author platform around the ideas you teach, the people you serve, and the work you want to grow.",
   },
   {
     label: "Growing Businesses",
-    title: "Make your message easier to understand and trust.",
-    text: "Bring brand strategy, useful content, and social media into a clearer direction for the audience you want to reach.",
+    title: "I help people understand what your business offers.",
+    text: "I bring brand strategy, useful content, and social media into a clearer direction for the audience you want to reach.",
   },
 ];
 
@@ -39,11 +39,11 @@ export default function WhoIHelp() {
             id="who-i-help-heading"
             className="clash-display mt-3 text-balance text-[2rem] font-medium leading-[1.15] text-[#282828] sm:text-[clamp(2.25rem,4.2vw,3.5rem)]"
           >
-            Support for the work you want to put into the world.
+            I support the work you want to put into the world.
           </h2>
           <p className="urbanist mx-auto mt-4 max-w-2xl text-base leading-[1.7] text-[#777777]">
-            The right plan depends on your audience, your timeline, and what you
-            want your book or business to make possible.
+            I shape the plan around your audience, timeline, and what you want
+            your book or business to make possible.
           </p>
         </header>
 
@@ -71,7 +71,7 @@ export default function WhoIHelp() {
             href="/contact"
             className="urbanist inline-flex items-center gap-2 rounded-full bg-[#D9B061] py-1.5 pl-4 pr-1.5 text-base font-medium text-[#282828] shadow-[0_0.4375rem_0.875rem_rgba(0,0,0,0.16)] transition-colors hover:bg-accent-hover focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#282828]"
           >
-            Find the right support
+            Tell Me What You’re Working On
           </Link>
         </div>
       </div>

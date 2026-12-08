@@ -97,13 +97,13 @@ export default function HeroSection() {
 
         <div className="hero-intro urbanist" data-hero-intro>
           <p className="text-base">
-            For more than a decade, I&apos;ve helped authors build visibility and
-            supported the publication of 120+ eBooks. I also work with coaches,
+            I’ve spent more than a decade helping authors build visibility and
+            have supported 120+ eBook publications. I also work with coaches,
             speakers, and businesses to bring books and content to the people
             they want to reach.
           </p>
-          <Link href="/contact" className="hero-cta group">
-            Work With Me
+          <Link href="mailto:mmanicom85@outlook.com,meganmanicom844@gmail.com" className="hero-cta group">
+            Tell Me About Your Project
             <span className="hero-cta-icon">
               <FiArrowUpRight data-button-arrow="up-right" aria-hidden="true" size="1.125rem" />
             </span>

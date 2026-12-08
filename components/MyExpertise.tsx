@@ -9,19 +9,19 @@ import { FiArrowUpRight } from "react-icons/fi";
 const expertise = [
   {
     title: "Publishing & Book Design",
-    text: "Prepare a polished book with editing and proofing support, eBook formatting, cover design, illustration, and guidance through KDP setup.",
+    text: "I help you prepare a polished book with editing and proofing, eBook formatting, cover design, illustration, and guidance through KDP setup.",
   },
   {
     title: "Book Marketing & Launches",
-    text: "Position your book, plan launch communications, and build a marketing rhythm that can continue after publication.",
+    text: "I help position your book, plan launch communications, and build a marketing rhythm that can continue after publication.",
   },
   {
     title: "Author Visibility",
-    text: "Connect author branding, social content, Amazon metadata, email, and outreach around the readers you want to reach.",
+    text: "I connect your author branding, social content, Amazon metadata, email, and outreach around the readers you want to reach.",
   },
   {
     title: "Business Content Strategy",
-    text: "Help coaches, speakers, and growing businesses shape a clear message and purposeful content that supports their wider goals.",
+    text: "I help coaches, speakers, and growing businesses shape a clear message and purposeful content that supports their wider goals.",
   },
 ];
 
@@ -92,7 +92,7 @@ export default function MyExpertise() {
               id="expertise-title"
               className="clash-display mt-3 break-words text-[clamp(1.75rem,5vw,2.5rem)] font-medium leading-[1.2] text-[#282828] min-[75rem]:mt-[0.7cqw] min-[75rem]:text-[clamp(2rem,3.56cqw,3.1875rem)]"
             >
-              Strategy and Creative Support for Books and Brands.
+              I Bring Strategy and Creative Support to Books and Brands.
             </h2>
 
             <p className="urbanist mt-4 text-base leading-[1.7] text-[#777777] min-[75rem]:mt-[1.32cqw]">
@@ -105,7 +105,7 @@ export default function MyExpertise() {
               href="/work"
               className="urbanist mt-7 inline-flex w-fit max-w-full items-center gap-2 rounded-full bg-[#D9B061] py-1.5 pl-3 pr-1.5 text-sm text-[#282828] shadow-[0_0.5rem_0.75rem_rgba(0,0,0,0.18)] transition-all duration-200 hover:bg-accent-hover hover:shadow-[0_0.6875rem_1.0625rem_rgba(0,0,0,0.2)] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#282828] min-[75rem]:mt-[2.35cqw] min-[75rem]:gap-[0.66cqw] min-[75rem]:py-[0.56cqw] min-[75rem]:pl-[1.13cqw] min-[75rem]:pr-[0.56cqw] min-[75rem]:text-[clamp(0.75rem,1.13cqw,1rem)]"
             >
-              Explore the Work
+              View My Book Projects
               <span className="flex h-7 w-7 shrink-0 items-center justify-center rounded-full bg-[#282828] text-[#D9B061] min-[75rem]:h-[2.63cqw] min-[75rem]:w-[2.63cqw]">
                 <FiArrowUpRight data-button-arrow="up-right"
                   aria-hidden="true"

@@ -22,42 +22,42 @@ const services: {
   {
     title: "Social media management",
     description:
-      "Keep channels active with a clear publishing rhythm and coordinated day-to-day support.",
+      "I keep your channels active with a clear publishing rhythm and coordinated day-to-day support.",
     detail: "Planning · Publishing · Channel coordination",
     Icon: FiShare2,
   },
   {
     title: "Content creation & design",
     description:
-      "Create social posts and campaign assets that carry your message clearly across formats.",
+      "I create social posts and campaign assets that carry your message clearly across formats.",
     detail: "Captions · Graphics · Carousels · Campaign assets",
     Icon: FiPenTool,
   },
   {
     title: "Social media strategy",
     description:
-      "Set a direction around your audience, offer, voice, content themes, and goals.",
+      "I set a direction around your audience, offer, voice, content themes, and goals.",
     detail: "Audience · Positioning · Content themes",
     Icon: FiTarget,
   },
   {
     title: "Paid advertising campaigns",
     description:
-      "Plan, create, set up, and manage paid campaigns with the agreed objective in view.",
+      "I plan, create, set up, and manage paid campaigns with your agreed objective in view.",
     detail: "Creative · Campaign setup · Monitoring",
     Icon: FiTrendingUp,
   },
   {
     title: "Content calendars & scheduling",
     description:
-      "Make upcoming content visible, organized, and easier to review and publish on time.",
+      "I make upcoming content visible, organized, and easier to review and publish on time.",
     detail: "Calendars · Approvals · Scheduling",
     Icon: FiCalendar,
   },
   {
     title: "Audience engagement & visibility",
     description:
-      "Support meaningful interaction and build a recognizable, consistent presence over time.",
+      "I support meaningful interaction and help build a recognizable, consistent presence over time.",
     detail: "Community · Conversation · Brand visibility",
     Icon: FiMessageCircle,
   },
@@ -85,8 +85,8 @@ export default function SocialMediaServices() {
             The right support for your next stage.
           </h2>
           <p className="urbanist mt-3 max-w-2xl text-base leading-[1.7] text-[#666666]">
-            Choose a focused service or bring the pieces together into a social
-            media plan shaped around your goals and capacity.
+            You can choose one service or bring the pieces together into a
+            social media plan I shape around your goals and capacity.
           </p>
         </header>
 
@@ -129,7 +129,7 @@ export default function SocialMediaServices() {
             href="/contact"
             className="urbanist group inline-flex min-h-11 w-fit shrink-0 items-center gap-2 rounded-full bg-[#D9B061] py-1.5 pl-4 pr-1.5 text-sm font-medium text-[#282828] transition-colors hover:bg-[#CFA657] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-white"
           >
-            Talk with Megan
+              Tell Me About Your Social Goals
             <span className="flex h-8 w-8 items-center justify-center rounded-full bg-[#282828] text-[#D9B061]">
               <FiArrowUpRight
                 aria-hidden="true"
