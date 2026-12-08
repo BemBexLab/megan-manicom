@@ -17,7 +17,7 @@ export default function TestimonialsPage() {
     <section className="bg-white">
       <PageHero
         heading="Testimonials"
-        text="Includes one publicly shared client testimonial."
+        text="Includes publicly shared client testimonial."
         buttonLabel="Work With Megan"
         buttonHref="/contact"
       />
