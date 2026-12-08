@@ -12,6 +12,7 @@ const navLinks = [
   { name: "About", href: "/about" },
   { name: "Work", href: "/work" },
   { name: "Books", href: "/books" },
+  { name: "Social Media Marketing", href: "/social-media-marketing" },
   { name: "Testimonials", href: "/testimonials" },
   { name: "Contact", href: "/contact" },
 ];
@@ -20,7 +21,7 @@ export default function Header() {
   const [isMenuOpen, setIsMenuOpen] = useState(false);
 
   return (
-    <header className="fixed inset-x-0 top-0 z-50 border-b border-[#282828]/10 bg-[#FFFFF3]/95 shadow-[0_0.3125rem_1.25rem_rgba(40,40,40,0.04)] backdrop-blur-md md:rounded-b-4xl md:border-0 md:bg-transparent md:shadow-none md:backdrop-blur-none">
+    <header className="fixed inset-x-0 top-0 z-50 border-b border-[#282828]/10 bg-[#FFFFF3]/95 shadow-[0_0.3125rem_1.25rem_rgba(40,40,40,0.04)] backdrop-blur-md min-[1200px]:rounded-b-4xl min-[1200px]:border-0 min-[1200px]:bg-transparent min-[1200px]:shadow-none min-[1200px]:backdrop-blur-none">
       <div className="relative mx-auto flex h-[4.5rem] w-full items-center justify-between px-4 sm:px-5 md:h-[6.5rem] md:px-[5%]">
         <Link
           href="/"
@@ -42,7 +43,7 @@ export default function Header() {
 
         <Link
           href="mailto:info@meganmanicom.com"
-          className="urbanist hidden h-[2.5875rem] shrink-0 items-center gap-[0.575rem] rounded-full bg-[#D9B061] py-1 pl-[1.00625rem] pr-[0.43125rem] text-[0.934375rem] font-normal text-[#282828] shadow-[0_0.3125rem_0.75rem_rgba(0,0,0,0.16)] transition-all duration-200 hover:bg-accent-hover hover:shadow-[0_0.5rem_1rem_rgba(0,0,0,0.2)] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#282828] md:inline-flex"
+          className="urbanist hidden h-[2.5875rem] shrink-0 items-center gap-[0.575rem] rounded-full bg-[#D9B061] py-1 pl-[1.00625rem] pr-[0.43125rem] text-[0.934375rem] font-normal text-[#282828] shadow-[0_0.3125rem_0.75rem_rgba(0,0,0,0.16)] transition-all duration-200 hover:bg-accent-hover hover:shadow-[0_0.5rem_1rem_rgba(0,0,0,0.2)] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#282828] min-[1200px]:inline-flex"
         >
           Work With Me
           <span className="flex h-[1.725rem] w-[1.725rem] items-center justify-center rounded-full bg-[#282828] text-[#D9B061]">
@@ -53,7 +54,7 @@ export default function Header() {
         <button
           type="button"
           onClick={() => setIsMenuOpen(!isMenuOpen)}
-          className="grid h-[3.1625rem] w-[3.1625rem] place-content-center gap-[0.43125rem] text-[#282828] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#282828] md:hidden"
+          className="grid h-[3.1625rem] w-[3.1625rem] place-content-center gap-[0.43125rem] text-[#282828] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#282828] min-[1200px]:hidden"
           aria-label={isMenuOpen ? "Close menu" : "Open menu"}
           aria-expanded={isMenuOpen}
           aria-controls="mobile-navigation"
@@ -84,13 +85,14 @@ function DesktopNavigationFallback() {
   return (
     <nav
       aria-label="Main navigation"
-      className="urbanist absolute left-1/2 top-1/2 hidden w-[24rem] -translate-x-1/2 -translate-y-1/2 items-center rounded-full bg-[#D9B061] p-[0.14375rem] shadow-[0_0.3125rem_0.75rem_rgba(0,0,0,0.16)] md:flex"
+      className="urbanist absolute left-1/2 top-1/2 hidden w-max -translate-x-1/2 -translate-y-1/2 items-center gap-1 rounded-full bg-[#D9B061] p-[0.2rem] shadow-[0_0.3125rem_0.75rem_rgba(0,0,0,0.16)] min-[1200px]:flex"
     >
       {navLinks.map((link) => (
         <Link
           key={link.name}
           href={link.href}
-          className={`flex h-[2.3rem] min-w-0 ${link.name === "Testimonials" ? "flex-[1.25]" : "flex-1"} items-center justify-center whitespace-nowrap rounded-full text-xs font-medium text-[#282828] transition-colors hover:bg-white/20 focus-visible:outline-2 focus-visible:outline-offset-1 focus-visible:outline-[#282828]`}
+          aria-label={link.name}
+          className="flex h-[2.3rem] shrink-0 items-center justify-center whitespace-nowrap rounded-full px-[0.72rem] text-[0.75rem] font-medium text-[#282828] transition-colors hover:bg-white/20 focus-visible:outline-2 focus-visible:outline-offset-1 focus-visible:outline-[#282828]"
         >
           {link.name}
         </Link>
@@ -105,7 +107,7 @@ function DesktopNavigation() {
   return (
     <nav
       aria-label="Main navigation"
-      className="urbanist absolute left-1/2 top-1/2 hidden w-[24rem] -translate-x-1/2 -translate-y-1/2 items-center rounded-full bg-[#D9B061] p-[0.14375rem] shadow-[0_0.3125rem_0.75rem_rgba(0,0,0,0.16)] md:flex"
+      className="urbanist absolute left-1/2 top-1/2 hidden w-max -translate-x-1/2 -translate-y-1/2 items-center gap-1 rounded-full bg-[#D9B061] p-[0.2rem] shadow-[0_0.3125rem_0.75rem_rgba(0,0,0,0.16)] min-[1200px]:flex"
     >
       {navLinks.map((link) => {
         const isActive =
@@ -116,10 +118,11 @@ function DesktopNavigation() {
           <Link
             key={link.name}
             href={link.href}
+            aria-label={link.name}
             aria-current={isActive ? "page" : undefined}
-            className={`flex h-[2.3rem] min-w-0 ${link.name === "Testimonials" ? "flex-[1.25]" : "flex-1"} items-center justify-center whitespace-nowrap rounded-full text-xs font-normal transition-colors focus-visible:outline-2 focus-visible:outline-offset-1 focus-visible:outline-[#282828] ${
+            className={`flex h-[2.3rem] shrink-0 items-center justify-center whitespace-nowrap rounded-full px-[0.72rem] text-[0.75rem] font-normal transition-colors focus-visible:outline-2 focus-visible:outline-offset-1 focus-visible:outline-[#282828] ${
               isActive
-                ? "bg-[#282828] px-1.5 font-medium text-[#D9B061] shadow-sm hover:bg-[#1E1E1E]"
+                ? "bg-[#282828] font-medium text-[#D9B061] shadow-sm hover:bg-[#1E1E1E]"
                 : "font-medium text-[#282828] hover:bg-white/10"
             }`}
           >
@@ -135,7 +138,7 @@ function MobileMenuFallback() {
   return (
     <div
       id="mobile-navigation"
-      className="border-t border-[#282828]/10 bg-[#FFFFF3] px-5 pt-1 pb-5 shadow-[0_0.875rem_1.375rem_rgba(40,40,40,0.06)] md:hidden"
+      className="border-t border-[#282828]/10 bg-[#FFFFF3] px-5 pt-1 pb-5 shadow-[0_0.875rem_1.375rem_rgba(40,40,40,0.06)] min-[1200px]:hidden"
     >
       <nav aria-label="Mobile navigation">
         {navLinks.map((link, index) => (
@@ -166,7 +169,7 @@ function MobileMenu({ onNavigate }: { onNavigate: () => void }) {
   return (
     <div
       id="mobile-navigation"
-      className="border-t border-[#282828]/10 bg-[#FFFFF3] px-5 pt-1 pb-5 shadow-[0_0.875rem_1.375rem_rgba(40,40,40,0.06)] md:hidden"
+      className="border-t border-[#282828]/10 bg-[#FFFFF3] px-5 pt-1 pb-5 shadow-[0_0.875rem_1.375rem_rgba(40,40,40,0.06)] min-[1200px]:hidden"
     >
       <nav aria-label="Mobile navigation">
         {navLinks.map((link, index) =>

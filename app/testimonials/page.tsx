@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import PageHero from "@/components/PageHero";
 import { TestimonialsPageCards } from "@/components/Testimonials";
+import VideoTestimonials from "@/components/VideoTestimonials";
 
 export const metadata: Metadata = {
   title: "Testimonials",
@@ -20,6 +21,7 @@ export default function TestimonialsPage() {
         buttonLabel="Work With Megan"
         buttonHref="/contact"
       />
+      <VideoTestimonials />
       <TestimonialsPageCards />
     </section>
   );

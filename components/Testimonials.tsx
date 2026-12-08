@@ -11,14 +11,14 @@ type Testimonial = {
 };
 
 const testimonials: Testimonial[] = [
-  {
-    quote:
-      "She asked questions. She listened. She asked about my book, my audience, my struggles.",
-    name: "Anonymous author client",
-    project: "Author marketing support",
-    source:
-      "https://www.linkedin.com/posts/megan-manicom-authorstrategist_clientsuccess-bookmarketing-authormarketing-activity-7467715960431497216-NZbR",
-  },
+  // {
+  //   quote:
+  //     "She asked questions. She listened. She asked about my book, my audience, my struggles.",
+  //   name: "Anonymous author client",
+  //   project: "Author marketing support",
+  //   source:
+  //     "https://www.linkedin.com/posts/megan-manicom-authorstrategist_clientsuccess-bookmarketing-authormarketing-activity-7467715960431497216-NZbR",
+  // },
   {
     quote:
       "I finally understood what to focus on before launch. Megan helped me bring the message, the reader, and the next steps into one clear plan.",
