@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { calendlyBookingUrl } from "@/lib/links";
 
 const audiences = [
   {
@@ -68,7 +69,7 @@ export default function WhoIHelp() {
 
         <div className="mt-7 flex justify-center">
           <Link
-            href="/contact"
+            href={calendlyBookingUrl}
             className="urbanist inline-flex items-center gap-2 rounded-full bg-[#D9B061] py-1.5 pl-4 pr-1.5 text-base font-medium text-[#282828] shadow-[0_0.4375rem_0.875rem_rgba(0,0,0,0.16)] transition-colors hover:bg-accent-hover focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#282828]"
           >
             Tell Me What You’re Working On

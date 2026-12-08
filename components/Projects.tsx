@@ -6,6 +6,7 @@ import { ScrollTrigger } from "gsap/ScrollTrigger";
 import Image from "next/image";
 import Link from "next/link";
 import { FiArrowLeft, FiArrowRight, FiArrowUpRight } from "react-icons/fi";
+import { calendlyBookingUrl } from "@/lib/links";
 
 const projects = [
   {
@@ -75,7 +76,7 @@ function ProjectCard({
         </h3>
       </div>
       <Link
-        href={isFeaturedProject ? "/work/sub-work" : "/contact"}
+        href={isFeaturedProject ? "/work/sub-work" : calendlyBookingUrl}
         className="urbanist group mt-auto inline-flex w-fit items-center gap-3 pt-4 text-[0.8125rem] font-medium text-[#282828] transition-colors hover:text-[#8A6A35] focus-visible:rounded-sm focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#a36e3d]"
       >
         {isFeaturedProject ? "See How I Designed This Cover" : "Ask Me About Similar Work"}
@@ -264,7 +265,7 @@ export default function Projects({ slider = false }: { slider?: boolean }) {
         <div className="mt-9 flex flex-col items-center justify-between gap-5 border-t border-[#D9D9D5] pt-7 text-center sm:mt-10 sm:flex-row sm:text-left">
           <p className="clash-display text-base font-medium text-[#282828]">Have a story you’d like me to help bring to life?</p>
           <a
-            href="/contact"
+            href={calendlyBookingUrl}
             data-portfolio-cta
             className="urbanist inline-flex items-center gap-2 rounded-full bg-[#D9B061] py-1.5 pl-4 pr-1.5 text-[1rem] font-medium text-[#282828] shadow-[0_0.5rem_1rem_rgba(0,0,0,0.2)] transition-all duration-200 hover:bg-accent-hover hover:shadow-[0_0.6875rem_1.25rem_rgba(0,0,0,0.22)] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#282828] "
           >

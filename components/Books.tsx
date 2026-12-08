@@ -1,6 +1,7 @@
 import Image from "next/image";
 import Link from "next/link";
 import { FiArrowUpRight, FiBookOpen } from "react-icons/fi";
+import { calendlyBookingUrl } from "@/lib/links";
 
 export type Book = {
   id: string;
@@ -171,7 +172,7 @@ export default function Books({ books = bookCovers }: { books?: Book[] }) {
             See All the Books I’ve Worked On
           </Link>
           <Link
-            href="/contact"
+            href={calendlyBookingUrl}
             className="urbanist inline-flex items-center gap-2 rounded-full bg-[#D9B061] py-1.5 pl-4 pr-1.5 text-[0.9375rem] font-medium text-[#282828] shadow-[0_0.5rem_1rem_rgba(0,0,0,0.16)] hover:bg-accent-hover focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#282828]"
           >
             Ask Me About Your Book

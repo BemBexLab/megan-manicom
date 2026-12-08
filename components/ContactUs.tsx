@@ -12,18 +12,32 @@ import gsap from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
 import { FiArrowUpRight, FiChevronDown } from "react-icons/fi";
 import { FaEnvelope, FaPhoneAlt } from "react-icons/fa";
+import { emailMailtoHref } from "@/lib/links";
 
 const fieldClassName =
   "h-[2.625rem] w-full rounded-[0.8125rem] border border-[#C8C8C8] bg-transparent px-3 text-[0.8125rem] text-[#333333] outline-none placeholder:text-[#C6C6C6] focus:border-[#D9B061] focus:ring-1 focus:ring-[#D9B061]/30";
 
 export type ContactService = { value: string; label: string };
+type ContactEmailLink = { href: string; label: string };
+
+const defaultEmailLinks: ContactEmailLink[] = [
+  {
+    href: "mailto:mmanicom85@outlook.com",
+    label: "mmanicom85@outlook.com",
+  },
+  {
+    href: "mailto:meganmanicom844@gmail.com",
+    label: "meganmanicom844@gmail.com",
+  },
+];
 
 export type ContactUsProps = {
   eyebrow?: string;
   heading?: string;
   description?: string;
   phone?: { href: string; label: string } | null;
-  email?: { href: string; label: string } | null;
+  email?: ContactEmailLink | null;
+  emails?: ContactEmailLink[];
   formHeading?: string;
   services?: ContactService[];
   servicePlaceholder?: string;
@@ -53,7 +67,8 @@ export default function ContactUs({
   heading = "Tell me what you’re building.",
   description = "Share what you’re working on, who you want to reach, your timeline, and the support you’re considering. I’ll help you find the most useful next step.",
   phone = null,
-  email = { href: "mailto:info@meganmanicom.com", label: "info@meganmanicom.com" },
+  email,
+  emails = defaultEmailLinks,
   formHeading = "A few details about your project",
   services = defaultServices,
   servicePlaceholder = "Choose the closest fit",
@@ -75,6 +90,7 @@ export default function ContactUs({
   const [serviceError, setServiceError] = useState(false);
   const serviceDropdownRef = useRef<HTMLDivElement>(null);
   const serviceButtonRef = useRef<HTMLButtonElement>(null);
+  const emailLinks = email !== undefined ? (email ? [email] : []) : emails;
 
   useEffect(() => {
     const section = sectionRef.current;
@@ -236,7 +252,7 @@ export default function ContactUs({
       `${formData.get("message")}`,
     ].join("\n");
 
-    window.location.href = `mailto:info@meganmanicom.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+    window.location.href = `${emailMailtoHref}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
   };
 
   const selectedLabel =
@@ -276,18 +292,19 @@ export default function ContactUs({
               </span>
               <span className="urbanist text-[1rem]">{phone.label}</span>
             </a>}
-            {email && <a
-              data-contact-link
-              href={email.href}
-              className="group flex w-fit items-center gap-4 rounded-full text-[#777777] transition-colors hover:text-[#D9B061] focus-visible:rounded-md focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#a36e3d]"
-            >
-              <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-full bg-[#D9B061] text-[#282828] transition-colors group-hover:bg-accent-hover">
-                <FaEnvelope aria-hidden="true" size="0.875rem" />
-              </span>
-              <span className="urbanist text-[1rem]">
-                {email.label}
-              </span>
-            </a>}
+            {emailLinks.map((emailLink) => (
+              <a
+                key={emailLink.href}
+                data-contact-link
+                href={emailLink.href}
+                className="group flex w-fit items-center gap-4 rounded-full text-[#777777] transition-colors hover:text-[#D9B061] focus-visible:rounded-md focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#a36e3d]"
+              >
+                <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-full bg-[#D9B061] text-[#282828] transition-colors group-hover:bg-accent-hover">
+                  <FaEnvelope aria-hidden="true" size="0.875rem" />
+                </span>
+                <span className="urbanist text-[1rem]">{emailLink.label}</span>
+              </a>
+            ))}
           </div>
           {cta && <a href={cta.href} className="urbanist mt-7 inline-flex w-fit items-center gap-2 rounded-full bg-[#D9B061] py-1.5 pl-4 pr-1.5 text-[0.9375rem] font-medium text-[#282828] shadow-[0_0.5rem_1rem_rgba(0,0,0,0.16)] hover:bg-accent-hover focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#282828]">{cta.label}<span className="flex h-8 w-8 items-center justify-center rounded-full bg-[#282828] text-[#D9B061]"><FiArrowUpRight data-button-arrow="up-right" aria-hidden="true" size="1.25rem" /></span></a>}
         </div>

@@ -12,6 +12,7 @@ import {
 } from "react-icons/fi";
 import type { IconType } from "react-icons";
 import { useSectionReveal } from "@/components/social-media/useSectionReveal";
+import { calendlyBookingUrl } from "@/lib/links";
 
 const services: {
   title: string;
@@ -126,7 +127,7 @@ export default function SocialMediaServices() {
             </p>
           </div>
           <Link
-            href="/contact"
+            href={calendlyBookingUrl}
             className="urbanist group inline-flex min-h-11 w-fit shrink-0 items-center gap-2 rounded-full bg-[#D9B061] py-1.5 pl-4 pr-1.5 text-sm font-medium text-[#282828] transition-colors hover:bg-[#CFA657] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-white"
           >
               Tell Me About Your Social Goals

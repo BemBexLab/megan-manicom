@@ -6,6 +6,7 @@ import MyCreativeProcess from "@/components/MyCreativeProcess";
 import MyCreativeValues from "@/components/MyCreativeValues";
 import MyExpertise from "@/components/MyExpertise";
 import PageHero from "@/components/PageHero";
+import { calendlyBookingUrl } from "@/lib/links";
 
 export const metadata: Metadata = {
   title: "About Me",
@@ -48,7 +49,7 @@ export default function AboutPage() {
         heading="I shape each process around the project in front of me."
         text="I begin by understanding your work, audience, and desired outcome. Then we agree on a practical scope and move through it together."
         buttonLabel="Tell Me About Your Project"
-        buttonHref="/contact"
+        buttonHref={calendlyBookingUrl}
         steps={[
           {
             number: "01",

@@ -10,6 +10,7 @@ import {
   FiLinkedin,
 } from "react-icons/fi";
 import { useSectionReveal } from "@/components/social-media/useSectionReveal";
+import { calendlyBookingUrl } from "@/lib/links";
 
 const platforms = [
   { label: "Instagram", Icon: FiInstagram },
@@ -68,7 +69,7 @@ export default function SocialMediaHero() {
               </span>
             </Link>
             <Link
-              href="/contact"
+              href={calendlyBookingUrl}
               className="urbanist inline-flex min-h-12 items-center gap-2 rounded-full border border-[#CFCBC2] px-5 text-sm font-medium text-[#282828] transition-colors hover:border-[#282828] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#282828]"
             >
               Plan My Social Media

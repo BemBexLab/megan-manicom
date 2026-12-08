@@ -6,6 +6,7 @@ import { ScrollTrigger } from "gsap/ScrollTrigger";
 import Image from "next/image";
 import Link from "next/link";
 import { FiArrowUpRight } from "react-icons/fi";
+import { calendlyBookingUrl } from "@/lib/links";
 
 const services = [
   {
@@ -176,7 +177,7 @@ export default function ServicesSection() {
 
             <div className="mt-5 lg:mt-[1.79cqw]">
               <Link
-                href="/contact"
+                href={calendlyBookingUrl}
                 className="urbanist inline-flex items-center gap-2 rounded-full bg-[#D9B061] py-1.5 pl-3 pr-1.5 text-sm text-[#282828] shadow-[0_0.5rem_0.875rem_rgba(0,0,0,0.18)] transition-all duration-200 hover:bg-accent-hover hover:shadow-[0_0.6875rem_1.125rem_rgba(0,0,0,0.2)] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#a36e3d] lg:gap-[0.66cqw] lg:py-[0.566cqw] lg:pl-[1.13cqw] lg:pr-[0.566cqw] lg:text-[clamp(0.75rem,1.13cqw,1rem)]"
               >
                 Tell Me What You Need

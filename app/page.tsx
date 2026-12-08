@@ -10,6 +10,7 @@ import ServicesSection from "@/components/MyServices";
 import Projects from "@/components/Projects";
 import { TestimonialsPreview } from "@/components/Testimonials";
 import WhoIHelp from "@/components/WhoIHelp";
+import { calendlyBookingUrl } from "@/lib/links";
 
 export const metadata: Metadata = {
   title: "Book Marketing & Publishing for Authors",
@@ -31,7 +32,7 @@ export default function Home() {
         heading="From Book Idea to Reader-Ready Work"
         text="I start by learning what you’re making, who it’s for, and what you want it to do. Then we shape a clear plan for the creative, publishing, and marketing work ahead."
         buttonLabel="Plan My Project"
-        buttonHref="/contact"
+        buttonHref={calendlyBookingUrl}
         steps={[
           {
             title: "I Learn About Your Book",

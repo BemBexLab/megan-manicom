@@ -5,6 +5,7 @@ import Link from "next/link";
 import gsap from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
 import { FiArrowUpRight, FiFilm } from "react-icons/fi";
+import { calendlyBookingUrl } from "@/lib/links";
 
 export type VideoTestimonial = {
   id: string;
@@ -135,7 +136,7 @@ export default function VideoTestimonials({
                 tell me about your own project.
               </p>
               <Link
-                href="/contact"
+                href={calendlyBookingUrl}
                 className="urbanist group mt-6 inline-flex min-h-11 w-fit items-center gap-2 rounded-full bg-[#D9B061] py-1.5 pl-4 pr-1.5 text-sm font-medium text-[#282828] transition-colors hover:bg-[#CFA657] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#282828]"
               >
                 Tell Me About Your Project

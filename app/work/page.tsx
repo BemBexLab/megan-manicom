@@ -4,6 +4,7 @@ import FAQs from "@/components/FAQs";
 import MyCreativeProcess from "@/components/MyCreativeProcess";
 import PageHero from "@/components/PageHero";
 import Projects from "@/components/Projects";
+import { calendlyBookingUrl } from "@/lib/links";
 
 export const metadata: Metadata = {
   title: "Book Design & Author Marketing Portfolio",
@@ -28,7 +29,7 @@ export default function WorkPage() {
         heading="A thoughtful path from brief to delivery."
         text="I keep the publishing, creative, and marketing pieces moving in the same direction, with clear decisions and regular communication along the way."
         buttonLabel="Plan a Project With Me"
-        buttonHref="/contact"
+        buttonHref={calendlyBookingUrl}
         steps={[
           {
             title: "I Get to Know the Brief",
