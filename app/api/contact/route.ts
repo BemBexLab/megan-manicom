@@ -1,7 +1,5 @@
 import nodemailer from "nodemailer";
 
-export const runtime = "nodejs";
-
 const recipients = [
   "mmanicom85@outlook.com",
   "meganmanicom844@gmail.com",

@@ -99,7 +99,7 @@ export default function CampaignStrategy() {
 
         <div
           data-reveal-item
-          className="mt-5 grid gap-5 rounded-[1.25rem] border border-white/10 bg-[#343434] p-5 sm:p-7 lg:grid-cols-[0.85fr_1.15fr] lg:items-center lg:p-8"
+          className="mt-5 grid gap-5 rounded-[1.25rem] border border-white/10 bg-[#343434] p-5 sm:p-7 lg:grid-cols-[minmax(0,0.85fr)_minmax(0,1.15fr)] lg:items-center lg:p-8"
         >
           <div>
             <div className="flex items-center gap-2 text-[#D9B061]">

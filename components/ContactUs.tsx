@@ -319,7 +319,9 @@ export default function ContactUs({
                 <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-full bg-[#D9B061] text-[#282828] transition-colors group-hover:bg-accent-hover">
                   <FaEnvelope aria-hidden="true" size="0.875rem" />
                 </span>
-                <span className="urbanist text-[1rem]">{emailLink.label}</span>
+                <span className="urbanist min-w-0 break-all text-[1rem]">
+                  {emailLink.label}
+                </span>
               </a>
             ))}
           </div>

@@ -116,7 +116,7 @@ export default function SocialMediaServices() {
 
         <div
           data-reveal-item
-          className="mt-8 flex flex-col gap-4 rounded-[1.4rem] bg-[#282828] p-6 sm:flex-row sm:items-center sm:justify-between sm:px-8 sm:py-7"
+          className="mt-8 flex flex-col gap-4 rounded-[1.4rem] bg-[#282828] p-6 lg:flex-row lg:items-center lg:justify-between sm:px-8 sm:py-7"
         >
           <div>
             <p className="urbanist text-xs font-medium uppercase tracking-[0.14em] text-[#D9B061]">

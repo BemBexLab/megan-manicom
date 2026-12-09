@@ -36,7 +36,7 @@ export default function SocialMediaHero() {
         className="pointer-events-none absolute -bottom-48 -left-48 h-[30rem] w-[30rem] rounded-full border border-[#D9B061]/20"
       />
 
-      <div className="relative mx-auto grid w-full max-w-7xl items-center gap-12 lg:grid-cols-[1.05fr_0.95fr] lg:gap-16">
+      <div className="relative mx-auto grid w-full max-w-7xl items-center gap-12 lg:grid-cols-[minmax(0,1.05fr)_minmax(0,0.95fr)] lg:gap-12 xl:gap-16">
         <div className="relative z-10 max-w-2xl">
           <div data-reveal-item className="flex items-center gap-2.5">
             <span

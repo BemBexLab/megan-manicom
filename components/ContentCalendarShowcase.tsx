@@ -47,8 +47,8 @@ export default function ContentCalendarShowcase() {
       aria-labelledby="content-calendar-heading"
       className="section-spacing w-full bg-[#F5F5F5] px-5 sm:px-[5.1%]"
     >
-      <div className="mx-auto grid w-full max-w-6xl gap-9 lg:grid-cols-[0.72fr_1.28fr] lg:items-start lg:gap-14">
-        <div data-reveal-item className="lg:sticky lg:top-28">
+      <div className="mx-auto grid w-full max-w-6xl gap-9 lg:grid-cols-[minmax(0,0.72fr)_minmax(0,1.28fr)] lg:items-start lg:gap-10 xl:gap-14">
+        <div data-reveal-item className="xl:sticky xl:top-28">
           <div className="flex items-center gap-2 text-[#946A24]">
             <FiCalendar aria-hidden="true" size={17} />
             <p className="urbanist text-sm font-medium sm:text-base">
@@ -114,7 +114,7 @@ export default function ContentCalendarShowcase() {
             {samplePosts.map((post, index) => (
               <article
                 key={post.day}
-                className="grid gap-4 p-5 sm:grid-cols-[5.75rem_1fr_auto] sm:items-center sm:px-6"
+                className="grid gap-4 p-5 sm:grid-cols-[5.75rem_minmax(0,1fr)] sm:items-center sm:px-6 xl:grid-cols-[5.75rem_minmax(0,1fr)_auto]"
               >
                 <div className="flex items-center gap-3 sm:block">
                   <span className="clash-display text-2xl font-medium leading-none text-[#282828]">
@@ -134,7 +134,7 @@ export default function ContentCalendarShowcase() {
                     <span aria-hidden="true" className="text-[#C8C3B8]">
                       /
                     </span>
-                    <span className="inline-flex items-center gap-1.5">
+                    <span className="inline-flex min-w-0 flex-wrap items-center gap-1.5">
                       {post.channels.includes("LinkedIn") ? (
                         <FiLinkedin aria-hidden="true" size={13} />
                       ) : (
@@ -145,7 +145,7 @@ export default function ContentCalendarShowcase() {
                   </div>
                 </div>
 
-                <div className="flex items-center gap-2 sm:justify-end">
+                <div className="flex flex-wrap items-center gap-2 sm:col-start-2 xl:col-start-auto xl:justify-end">
                   <span className="urbanist rounded-full bg-[#F3F0E9] px-3 py-1 text-xs text-[#625D53]">
                     {post.goal}
                   </span>
