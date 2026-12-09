@@ -6,17 +6,17 @@ import { ScrollTrigger } from "gsap/ScrollTrigger";
 import { FiArrowUpRight } from "react-icons/fi";
 
 const stepPositions = [
-  "lg:left-0 lg:top-0",
-  "lg:right-0 lg:top-0",
-  "lg:bottom-0 lg:left-0",
-  "lg:bottom-0 lg:right-0",
+  "lg:col-start-1 lg:row-start-1",
+  "lg:col-start-3 lg:row-start-1",
+  "lg:col-start-1 lg:row-start-3",
+  "lg:col-start-3 lg:row-start-3",
 ];
 
 const connectors = [
-  "left-[20.8%] top-[22.5%]",
-  "right-[20.8%] top-[22.5%] -scale-x-100",
-  "bottom-[21.5%] left-[20.8%] -scale-y-100",
-  "right-[20.8%] bottom-[21.5%] rotate-180",
+  "left-[20.8%] top-[-1.6cqw]",
+  "right-[20.8%] top-[-1.6cqw] -scale-x-100",
+  "bottom-[-1.6cqw] left-[20.8%] -scale-y-100",
+  "right-[20.8%] bottom-[-1.6cqw] rotate-180",
 ];
 
 // Preserve the GIF's 434 × 182 canvas and tapered curve as scalable vectors.
@@ -70,7 +70,7 @@ function StepCard({ step, index }: { step: ProcessStep; index: number }) {
   return (
     <article
       data-process-card
-      className={`relative z-10 flex min-h-[8.75rem] w-[min(84vw,22.5rem)] min-w-0 shrink-0 snap-center flex-col justify-center rounded-[1.5rem] border border-[#DDDDDD] bg-[#FBFBFB] px-4 py-5 shadow-[0_0.125rem_0.1875rem_rgba(0,0,0,0.10)] sm:w-[min(66vw,26.25rem)] lg:absolute lg:h-[27.027%] lg:min-h-0 lg:w-[24.663%] lg:rounded-[1.93cqw] lg:p-[1.2cqw] ${stepPositions[index] ?? ""}`}
+      className={`relative z-10 flex min-h-[8.75rem] w-[min(84%,22.5rem)] min-w-0 shrink-0 snap-center flex-col justify-center break-words rounded-[1.5rem] border border-[#DDDDDD] bg-[#FBFBFB] px-4 py-5 shadow-[0_0.125rem_0.1875rem_rgba(0,0,0,0.10)] sm:w-[min(66%,26.25rem)] lg:min-h-[9.64cqw] lg:w-full lg:rounded-[1.93cqw] lg:p-[1.2cqw] ${stepPositions[index] ?? ""}`}
     >
       {step.number !== undefined && (
         <span className="clash-display mb-3 text-sm font-semibold leading-none text-[#282828] lg:mb-[0.9cqw] lg:text-[clamp(0.75rem,1.05cqw,0.9375rem)]">
@@ -218,13 +218,16 @@ export default function MyCreativeProcess({
           </p>
         </header>
 
-        <div className="relative mx-auto mt-6 w-full min-w-0 lg:mt-[0.1cqw] lg:aspect-[1038/370]">
-          {connectors.map((position) => (
-            <ProcessConnector
-              key={position}
-              position={position}
-            />
-          ))}
+        {/* Content-sized rows keep the corner cards clear of the central CTA. */}
+        <div className="relative mx-auto mt-6 w-full min-w-0 lg:mt-[0.1cqw] lg:grid lg:grid-cols-[24.663%_minmax(0,1fr)_24.663%] lg:grid-rows-[auto_minmax(8rem,16.38cqw)_auto]">
+          <div aria-hidden="true" className="pointer-events-none relative hidden lg:col-span-3 lg:col-start-1 lg:row-start-2 lg:block">
+            {connectors.map((position) => (
+              <ProcessConnector
+                key={position}
+                position={position}
+              />
+            ))}
+          </div>
 
           <div
             role="region"
@@ -237,13 +240,13 @@ export default function MyCreativeProcess({
             ))}
           </div>
 
-          <div className="relative z-20 flex justify-center py-3 lg:absolute lg:left-1/2 lg:top-[50.811%] lg:-translate-x-1/2 lg:-translate-y-1/2 lg:py-0">
+          <div className="relative z-20 flex min-w-0 items-center justify-center py-3 lg:col-start-2 lg:row-start-2 lg:px-3">
             <a
               data-process-cta
               href={buttonHref}
-              className="urbanist flex w-fit items-center justify-center gap-2 whitespace-nowrap rounded-full bg-[#D9B061] py-1.5 pl-3 pr-1.5 text-base font-medium text-[#282828] shadow-[0_0.5rem_1.125rem_rgba(0,0,0,0.18)] transition-all duration-200 hover:bg-accent-hover hover:shadow-[0_0.6875rem_1.25rem_rgba(0,0,0,0.2)] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#282828] lg:gap-[0.55cqw] lg:py-[0.58cqw] lg:pl-[1.16cqw] lg:pr-[0.58cqw] lg:text-[clamp(0.75rem,1.16cqw,1.0625rem)] lg:font-normal"
+              className="urbanist flex min-h-11 w-fit max-w-full items-center justify-center gap-2 rounded-full bg-[#D9B061] py-1.5 pl-3 pr-1.5 text-center text-base font-medium text-[#282828] shadow-[0_0.5rem_1.125rem_rgba(0,0,0,0.18)] transition-all duration-200 hover:bg-accent-hover hover:shadow-[0_0.6875rem_1.25rem_rgba(0,0,0,0.2)] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#282828] lg:gap-[0.55cqw] lg:py-[0.58cqw] lg:pl-[1.16cqw] lg:pr-[0.58cqw] lg:text-[clamp(0.75rem,1.16cqw,1.0625rem)] lg:font-normal"
             >
-              {buttonLabel}
+              <span className="min-w-0 break-words">{buttonLabel}</span>
               <span className="flex h-7 w-7 shrink-0 items-center justify-center rounded-full bg-[#282828] text-lg leading-none text-[#D9B061] lg:h-[2.7cqw] lg:w-[2.7cqw]">
                 <FiArrowUpRight data-button-arrow="up-right"
                   aria-hidden="true"
