@@ -17,7 +17,7 @@ export default function TestimonialsPage() {
     <section className="bg-white">
       <PageHero
         heading="A note from an author I’ve supported."
-        text="Every project starts with a conversation. Here’s one publicly shared note from an author about what that felt like."
+        text="Every project starts with a conversation. Here’s publicly shared notes from authors about what they felt like."
         buttonLabel="Email Me About Your Project"
       />
       <VideoTestimonials />
