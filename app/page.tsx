@@ -29,26 +29,61 @@ export default function Home() {
       <Projects slider />
       <MyCreativeProcess
         eyebrowText="My Process"
-        heading="From Book Idea to Reader-Ready Work"
-        text="I start by learning what you’re making, who it’s for, and what you want it to do. Then we shape a clear plan for the creative, publishing, and marketing work ahead."
+        heading="From Your Book to the Right Readers"
+        footnote="Let's Build Your Book's Visibility. Your book has a story worth sharing. Let's create a strategy to help more readers discover it."
+        footnoteButtonHref={calendlyBookingUrl}
+        footnoteButtonLabel="Start a Conversation"
+        text="A thoughtful, strategic process that turns your book, your message, and your goals into a consistent marketing presence."
         buttonLabel="Plan My Project"
         buttonHref={calendlyBookingUrl}
         steps={[
           {
-            title: "I Learn About Your Book",
-            text: "We talk about your reader, message, publishing stage, timeline, and what you want your book to make possible.",
+            number: "01.",
+            title: "Understand Your Book & Vision",
+            text: "Every successful campaign starts with understanding your story, your audience, and what you want to achieve.",
+            listHeading: "We explore:",
+            items: [
+              "Your book and its message",
+              "Your ideal readers",
+              "Your marketing goals",
+              "Your current publishing or launch stage",
+            ],
           },
           {
-            title: "We Set a Clear Direction",
-            text: "I recommend positioning, publishing support, and channels that fit your book, audience, and goals.",
+            number: "02.",
+            title: "Build Your Marketing Strategy",
+            text: "Develop a clear direction for positioning your book and reaching the right audience through suitable marketing channels.",
+            listHeading: "We establish:",
+            items: [
+              "Author positioning",
+              "Platform selection",
+              "Content direction",
+              "Advertising opportunities",
+            ],
           },
           {
-            title: "I Create With Your Voice in Mind",
-            text: "I develop the agreed design, content, and launch materials around your voice and the readers you want to reach.",
+            number: "03.",
+            title: "Create & Prepare Your Content",
+            text: "Turn the strategy into meaningful marketing materials that communicate your book's value and reflect your author identity.",
+            listHeading: "This includes:",
+            items: [
+              "Social media content",
+              "Book promotional graphics",
+              "Captions and content calendars",
+              "Campaign creatives and ad assets",
+            ],
           },
           {
-            title: "We Prepare for What Comes Next",
-            text: "I help coordinate release activity and map useful next steps for staying visible after launch.",
+            number: "04.",
+            title: "Launch, Promote & Grow",
+            text: "Put your marketing plan into action and build consistent visibility through ongoing content, audience engagement, and advertising.",
+            listHeading: "The focus is on:",
+            items: [
+              "Content publishing",
+              "Meta advertising campaigns",
+              "Audience engagement",
+              "Performance monitoring and refinement",
+            ],
           },
         ]}
       />
