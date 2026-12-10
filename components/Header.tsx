@@ -6,7 +6,7 @@ import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { FiArrowUpRight } from "react-icons/fi";
 import { calendlyBookingUrl } from "@/lib/links";
-import brandLogo from "../public/Megan_Manicom_Website.webp";
+import brandLogo from "../public/Megan_Manicom_Website (1).webp";
 
 const navLinks = [
   { name: "Home", href: "/" },
@@ -34,7 +34,7 @@ export default function Header() {
             width={126}
             height={84}
             loading="eager"
-            className="h-[3.75rem] w-[5.625rem] object-contain md:h-[5.25rem] md:w-[7.875rem]"
+            className="h-[5rem] w-[7.5rem] object-contain md:h-[7rem] md:w-[10.5rem]"
           />
         </Link>
 
@@ -44,11 +44,11 @@ export default function Header() {
 
         <Link
           href={calendlyBookingUrl}
-          className="urbanist hidden h-[2.5875rem] shrink-0 items-center gap-[0.575rem] rounded-full bg-[#D9B061] py-1 pl-[1.00625rem] pr-[0.43125rem] text-[0.934375rem] font-normal text-[#282828] shadow-[0_0.3125rem_0.75rem_rgba(0,0,0,0.16)] transition-all duration-200 hover:bg-accent-hover hover:shadow-[0_0.5rem_1rem_rgba(0,0,0,0.2)] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#282828] min-[1200px]:inline-flex"
+          className="urbanist hidden h-[3.25rem] shrink-0 items-center gap-[0.65rem] rounded-full bg-[#D9B061] py-1 pl-[1.1rem] pr-[0.5rem] text-base font-normal text-[#282828] shadow-[0_0.3125rem_0.75rem_rgba(0,0,0,0.16)] transition-all duration-200 hover:bg-accent-hover hover:shadow-[0_0.5rem_1rem_rgba(0,0,0,0.2)] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#282828] min-[1200px]:inline-flex"
         >
           Tell Me About Your Project
-          <span className="flex h-[1.725rem] w-[1.725rem] items-center justify-center rounded-full bg-[#282828] text-[#D9B061]">
-            <FiArrowUpRight data-button-arrow="up-right" aria-hidden="true" size="1.265rem" />
+          <span className="flex h-[1.9rem] w-[1.9rem] items-center justify-center rounded-full bg-[#282828] text-[#D9B061]">
+            <FiArrowUpRight data-button-arrow="up-right" aria-hidden="true" size="1.35rem" />
           </span>
         </Link>
 
@@ -86,14 +86,14 @@ function DesktopNavigationFallback() {
   return (
     <nav
       aria-label="Main navigation"
-      className="urbanist absolute left-1/2 top-1/2 hidden w-max -translate-x-1/2 -translate-y-1/2 items-center gap-1 rounded-full bg-[#D9B061] p-[0.2rem] shadow-[0_0.3125rem_0.75rem_rgba(0,0,0,0.16)] min-[1200px]:flex"
+      className="urbanist absolute left-[47%] top-1/2 hidden w-max -translate-x-1/2 -translate-y-1/2 items-center gap-1 rounded-full bg-[#D9B061] p-[0.2rem] shadow-[0_0.3125rem_0.75rem_rgba(0,0,0,0.16)] min-[1200px]:flex min-[1280px]:left-1/2"
     >
       {navLinks.map((link) => (
         <Link
           key={link.name}
           href={link.href}
           aria-label={link.name}
-          className="flex h-[2.3rem] shrink-0 items-center justify-center whitespace-nowrap rounded-full px-[0.72rem] text-[0.75rem] font-medium text-[#282828] transition-colors hover:bg-white/20 focus-visible:outline-2 focus-visible:outline-offset-1 focus-visible:outline-[#282828]"
+          className="flex h-[2.85rem] shrink-0 items-center justify-center whitespace-nowrap rounded-full px-[0.85rem] text-[0.875rem] font-medium text-[#282828] transition-colors hover:bg-white/20 focus-visible:outline-2 focus-visible:outline-offset-1 focus-visible:outline-[#282828]"
         >
           {link.name}
         </Link>
@@ -108,7 +108,7 @@ function DesktopNavigation() {
   return (
     <nav
       aria-label="Main navigation"
-      className="urbanist absolute left-1/2 top-1/2 hidden w-max -translate-x-1/2 -translate-y-1/2 items-center gap-1 rounded-full bg-[#D9B061] p-[0.2rem] shadow-[0_0.3125rem_0.75rem_rgba(0,0,0,0.16)] min-[1200px]:flex"
+      className="urbanist absolute left-[47%] top-1/2 hidden w-max -translate-x-1/2 -translate-y-1/2 items-center gap-1 rounded-full bg-[#D9B061] p-[0.2rem] shadow-[0_0.3125rem_0.75rem_rgba(0,0,0,0.16)] min-[1200px]:flex min-[1280px]:left-1/2"
     >
       {navLinks.map((link) => {
         const isActive =
@@ -121,7 +121,7 @@ function DesktopNavigation() {
             href={link.href}
             aria-label={link.name}
             aria-current={isActive ? "page" : undefined}
-            className={`flex h-[2.3rem] shrink-0 items-center justify-center whitespace-nowrap rounded-full px-[0.72rem] text-[0.75rem] font-normal transition-colors focus-visible:outline-2 focus-visible:outline-offset-1 focus-visible:outline-[#282828] ${
+            className={`flex h-[2.85rem] shrink-0 items-center justify-center whitespace-nowrap rounded-full px-[0.85rem] text-[0.875rem] font-normal transition-colors focus-visible:outline-2 focus-visible:outline-offset-1 focus-visible:outline-[#282828] ${
               isActive
                 ? "bg-[#282828] font-medium text-[#D9B061] shadow-sm hover:bg-[#1E1E1E]"
                 : "font-medium text-[#282828] hover:bg-white/10"
