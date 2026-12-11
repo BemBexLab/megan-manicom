@@ -13,7 +13,7 @@ const navLinks = [
   { name: "About", href: "/about" },
   { name: "Work", href: "/work" },
   { name: "Books", href: "/books" },
-  { name: "Social Media Marketing", href: "/social-media-marketing" },
+  { name: "SMM", href: "/social-media-marketing" },
   { name: "Testimonials", href: "/testimonials" },
   { name: "Contact", href: "/contact" },
 ];
