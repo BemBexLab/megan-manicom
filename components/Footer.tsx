@@ -1,7 +1,7 @@
 import Image from "next/image";
 import Link from "next/link";
 import { FiArrowUpRight, FiLinkedin } from "react-icons/fi";
-import brandLogo from "../public/Megan_Manicom_Website (1).webp";
+import brandLogo from "../public/WhatsApp Image 2026-12-11 at 11.44.04 PM.jpeg";
 
 const navigation = [
   { label: "Home", href: "/" },

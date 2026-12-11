@@ -22,7 +22,7 @@ export default function Header() {
   const [isMenuOpen, setIsMenuOpen] = useState(false);
 
   return (
-    <header className="fixed bg-white inset-x-0 top-0 z-50 border-b border-[#282828]/10 shadow-[0_0.3125rem_1.25rem_rgba(40,40,40,0.04)] backdrop-blur-md min-[1200px]:rounded-b-4xl min-[1200px]:border-0 min-[1200px]:shadow-none min-[1200px]:backdrop-blur-none">
+    <header className="fixed bg-[#F5F5F5] inset-x-0 top-0 z-50 border-b border-[#282828]/10 shadow-[0_0.3125rem_1.25rem_rgba(40,40,40,0.04)] backdrop-blur-md min-[1200px]:rounded-b-4xl min-[1200px]:border-0 min-[1200px]:shadow-none min-[1200px]:backdrop-blur-none">
       <div className="relative mx-auto flex h-[4.5rem] w-full items-center justify-between px-4 sm:px-5 md:h-[6.5rem] md:px-[5%]">
         <Link
           href="/"
