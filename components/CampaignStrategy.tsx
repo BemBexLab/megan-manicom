@@ -40,9 +40,11 @@ const campaignSections = [
 ];
 
 const platforms = [
-  { label: "Instagram", Icon: FiInstagram },
-  { label: "Facebook", Icon: FiFacebook },
-  { label: "LinkedIn", Icon: FiLinkedin },
+  {
+    label: "LinkedIn",
+    href: "https://www.linkedin.com/in/megan-manicom-authorstrategist/",
+    Icon: FiLinkedin,
+  },
 ];
 
 export default function CampaignStrategy() {
@@ -120,14 +122,15 @@ export default function CampaignStrategy() {
               approval.
             </p>
             <div className="mt-5 flex flex-wrap gap-2.5">
-              {platforms.map(({ label, Icon }) => (
-                <span
+              {platforms.map(({ label, href, Icon }) => (
+                <a
                   key={label}
-                  className="urbanist inline-flex items-center gap-2 rounded-full border border-white/15 px-3.5 py-2 text-xs text-white/80"
+                  href={href}
+                  className="urbanist inline-flex items-center gap-2 rounded-full border border-white/15 px-3.5 py-2 text-xs text-white/80 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white"
                 >
                   <Icon aria-hidden="true" size={15} className="text-[#E1BD74]" />
                   {label}
-                </span>
+                </a>
               ))}
             </div>
           </div>
