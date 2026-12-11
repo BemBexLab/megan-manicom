@@ -1,7 +1,7 @@
 import Image from "next/image";
 import Link from "next/link";
 import { FiArrowUpRight, FiLinkedin } from "react-icons/fi";
-import brandLogo from "../public/WhatsApp Image 2026-12-11 at 11.44.04 PM.jpeg";
+import brandLogo from "../public/Megan_Manicom_Website_PNG.png";
 
 const navigation = [
   { label: "Home", href: "/" },
@@ -53,7 +53,7 @@ export default function Footer() {
             <Link
               href="/"
               aria-label="Megan Manicom home"
-              className="inline-block shrink-0 rounded-2xl bg-[#FFFFF3] px-3 py-2.5 transition-colors hover:bg-[#F4E8CE] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#E4BA6A] md:px-4 md:py-3"
+              className="inline-block shrink-0 rounded-2xl px-3 py-2.5 transition-colors focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#E4BA6A] md:px-4 md:py-3"
             >
               <Image
                 src={brandLogo}
