@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect, useRef, useState } from "react";
+import { useEffect, useId, useRef, useState } from "react";
 import gsap from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
 import Image from "next/image";
@@ -10,36 +10,71 @@ import { calendlyBookingUrl } from "@/lib/links";
 
 const projects = [
   {
-    title: "Dreams From My Grandfather",
-    image: "/A.D-Bradley-2-1-rmb2b7umq4sh848agcn1u43quxocd9dl8nfiepk9vk.png",
-    alt: "Dreams From My Grandfather by A. D. Bradley book cover",
+    id: "book-01",
+    title: "Tales of the Hippie Dippie Gardener",
+    image: "https://m.media-amazon.com/images/I/71opV+x8R5L._SY425_.jpg",
+    alt: "Tales of the Hippie Dippie Gardener",
+    backdrop: "from-[#EFF2E7] to-[#ACBDA6]",
   },
   {
-    title: "God Carried Me",
-    image: "/Group-33-rmb2b9qb3sv1vc5k5dgaz3mo1pf2snl1wwqhd9hhj4.png",
-    alt: "God Carried Me and additional book cover designs",
+    id: "book-02",
+    title: "El Color del Renacer",
+    subtitle: "Memorias de Fe, Tierra y Renacimiento (Spanish Edition)",
+    image: "https://m.media-amazon.com/images/I/51kKrXJP3ZL._SY522_.jpg",
+    alt: "El Color del Renacer: Memorias de Fe, Tierra y Renacimiento (Spanish Edition)",
+    backdrop: "from-[#F6EBD1] to-[#CDB481]",
   },
   {
-    title: "Faith Over Feelings",
-    image: "/image-95-rmb2bcjtoaywu61gowo6okx1tv16fqw8xaoxt3db0g.png",
-    alt: "Faith Over Feelings and additional book cover designs",
+    id: "book-03",
+    title: "Fresh Paths Unfolding",
+    subtitle: "Vera's Journey Continues",
+    image: "https://m.media-amazon.com/images/I/81dKKg+R5EL._SY425_.jpg",
+    alt: "Fresh Paths Unfolding: Vera's Journey Continues",
+    backdrop: "from-[#F8E5DA] to-[#D4A18C]",
   },
   {
+    id: "book-04",
     title: "LAFLAPS",
-    image: "/Laflaps-2-rmb0yhvsha3ffr00yah7lepmdxtfe1ygji3gwdswe8.png",
-    alt: "Laflaps: Living a Fruitful Life After Prison System book cover",
+    subtitle: "Living a Fruitful Life After Prison System",
+    image: "https://m.media-amazon.com/images/I/71juM83U+cL._SY466_.jpg",
+    alt: "LAFLAPS: Living A Fruitful Life After Prison System",
+    backdrop: "from-[#E8EDF2] to-[#A5B3C0]",
+    caseStudyHref: "/work/sub-work",
   },
   {
-    title: "The Adventure of Scott and Lenny",
-    image: "/Leonard-2-1-rmb2bao5amwc6y46zvuxjle4n3ag0cos91dyujg3cw.png",
-    alt: "The Adventure of Scott and Lenny book cover",
+    id: "book-05",
+    title: "Forged in the Mountains",
+    subtitle: "A Family's Resilience",
+    image: "https://m.media-amazon.com/images/I/71+QHcaqVKL._SY466_.jpg",
+    alt: "Forged in the Mountains: A Family's Resilience",
+    backdrop: "from-[#EEE3D8] to-[#B49A84]",
   },
   {
+    id: "book-06",
+    title: "The Time Capsule",
+    image: "https://m.media-amazon.com/images/I/613ypngHL7L._SY466_.jpg",
+    alt: "THE TIME CAPSULE",
+    backdrop: "from-[#EBEAF5] to-[#ACAED0]",
+  },
+  {
+    id: "book-07",
     title: "Through the Eye of the Storm",
-    image: "/The-Storm-2-rmb0yg043m0usj2r99nygf6p762oynqzv8shxtvoqo.png",
-    alt: "Through the Eye of the Storm book cover",
+    image: "https://m.media-amazon.com/images/I/61HZcMSR5EL._SY522_.jpg",
+    alt: "Through The Eye of The Storm",
+    backdrop: "from-[#E4E8E7] to-[#A5B2AD]",
+  },
+  {
+    id: "book-08",
+    title: "God Carried Me",
+    subtitle: "A Testament to Faith Through Life's Storms",
+    image: "https://m.media-amazon.com/images/I/61SwnA42oIL._SY466_.jpg",
+    alt: "God Carried Me: A Testament to Faith Through Life's Storms",
+    backdrop: "from-[#F2E9DF] to-[#C4A994]",
   },
 ];
+
+const carouselButtonClassName =
+  "grid size-11 shrink-0 place-items-center rounded-full border border-[#BDB09D] bg-[#FFFCF6] text-[#292620] enabled:hover:border-[#D9B061] enabled:hover:bg-[#D9B061] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#785727] disabled:opacity-40";
 
 function ProjectCard({
   project,
@@ -48,45 +83,60 @@ function ProjectCard({
   project: (typeof projects)[number];
   slider: boolean;
 }) {
-  const isFeaturedProject = project.title === "LAFLAPS";
-
   return (
     <article
       data-portfolio-card
-      className={`flex min-w-0 shrink-0 snap-start flex-col ${
+      className={`group flex min-w-0 flex-col rounded-3xl border border-[#DFD5C5] bg-[#FFFCF6] shadow-[0_0.1875rem_0.5rem_#3223140A] ${
         slider
-          ? "w-[84vw] sm:w-[46vw] md:w-[42vw] lg:w-[31vw] xl:w-[28vw] 2xl:w-[24rem]"
-          : "w-[78vw] sm:w-[42vw] lg:w-auto"
+          ? "w-[82vw] shrink-0 snap-start sm:w-[43vw] lg:w-[calc((100%_-_3rem)/3)]"
+          : ""
       }`}
     >
-      <div className="flex h-[15.625rem] items-center justify-center rounded-[0.75rem] border border-[#E7E5DF] bg-[#EEEDE8] px-7 py-7 sm:h-[16.875rem] lg:h-[17.5rem]">
-        <div className="relative h-full w-full max-w-[17.5rem]">
+      <div
+        className={`relative grid h-[16.25rem] place-items-center overflow-hidden rounded-t-[calc(1.5rem-1px)] bg-radial-[at_50%_15%] px-8 py-6 before:pointer-events-none before:absolute before:inset-3 before:rounded-xl before:border before:border-white/55 sm:h-[17rem] xl:h-[18.5rem] ${project.backdrop}`}
+      >
+        <div className="relative h-full w-full max-w-[14rem] motion-safe:transition-transform motion-safe:duration-300 motion-safe:group-hover:scale-[1.04] motion-safe:group-focus-within:scale-[1.04]">
           <Image
             src={project.image}
             alt={project.alt}
             fill
-            sizes="(min-width: 1578px) 17.75vw, (min-width: 640px) 280px, 65vw"
-            className="object-contain drop-shadow-[0_0.5rem_0.5rem_rgba(40,40,40,0.12)]"
+            sizes="(min-width: 1578px) 14.2vw, 224px"
+            className="object-contain drop-shadow-[0_0.875rem_0.75rem_rgba(42,32,22,0.3)]"
           />
         </div>
       </div>
-      <div className="mt-4 flex items-start justify-between gap-3">
-        <h3 className="clash-display text-[1.25rem] font-medium leading-[1.2] text-[#282828]">
+      <div className="flex flex-1 flex-col px-5 pt-5 pb-4 lg:px-6">
+        <h3 className="clash-display text-[1.375rem] leading-[1.15] font-medium tracking-[-0.015em]">
           {project.title}
         </h3>
+        {project.subtitle && (
+          <p className="mt-1.5 text-sm leading-snug text-[#62574A]">
+            {project.subtitle}
+          </p>
+        )}
+
+        <div className="mt-auto pt-4">
+          <Link
+            href={project.caseStudyHref ?? calendlyBookingUrl}
+            aria-label={`${project.caseStudyHref ? "View case study" : "Ask about similar work"}: ${project.title}`}
+            className="flex min-h-10 items-center justify-between gap-3 rounded-sm border-t border-[#E6DCCD] pt-2 text-sm font-bold text-[#62451F] hover:text-[#292620] hover:underline hover:underline-offset-4 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#785727]"
+          >
+            {project.caseStudyHref ? "View case study" : "Ask about similar work"}
+            <FiArrowUpRight
+              data-button-arrow="up-right"
+              aria-hidden="true"
+              className="shrink-0 text-lg"
+            />
+          </Link>
+        </div>
       </div>
-      <Link
-        href={isFeaturedProject ? "/work/sub-work" : calendlyBookingUrl}
-        className="urbanist group mt-auto inline-flex w-fit items-center gap-3 pt-4 text-[0.8125rem] font-medium text-[#282828] transition-colors hover:text-[#8A6A35] focus-visible:rounded-sm focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#a36e3d]"
-      >
-        {isFeaturedProject ? "See How I Designed This Cover" : "Ask Me About Similar Work"}
-        <FiArrowRight data-button-arrow="right" aria-hidden="true" className="text-[1rem] text-[#A87932]" />
-      </Link>
     </article>
   );
 }
 
 export default function Projects({ slider = false }: { slider?: boolean }) {
+  const sectionHeadingId = useId();
+  const carouselId = useId();
   const sectionRef = useRef<HTMLElement>(null);
   const carouselRef = useRef<HTMLDivElement>(null);
   const [canScrollPrevious, setCanScrollPrevious] = useState(false);
@@ -127,7 +177,7 @@ export default function Projects({ slider = false }: { slider?: boolean }) {
       carousel.removeEventListener("scroll", updateControls);
       window.removeEventListener("resize", updateControls);
     };
-  }, []);
+  }, [slider]);
 
   useEffect(() => {
     const section = sectionRef.current;
@@ -194,84 +244,89 @@ export default function Projects({ slider = false }: { slider?: boolean }) {
   }, []);
 
   return (
-    <section ref={sectionRef} className="section-spacing w-full bg-[#F7F7F7] px-4 sm:px-6 lg:px-[5%]">
-      <div className="mx-auto w-full">
-        <header data-portfolio-header className="mb-8 flex flex-col gap-5 border-b border-[#D9D9D5] pb-7 sm:mb-10 sm:pb-8 lg:flex-row lg:items-end lg:justify-between">
-          <div className="max-w-5xl">
-          <div className="flex items-center gap-2">
-            <span
-              aria-hidden="true"
-              className="h-4 w-4 rounded-full border-3 border-[#282828] bg-[#D9B061]"
-            />
-            <span className="urbanist text-[1rem] font-light text-[#777777]">
-              Selected Projects
-            </span>
+    <section
+      ref={sectionRef}
+      aria-labelledby={sectionHeadingId}
+      className="section-spacing urbanist w-full bg-[#F7F2E8] px-5 text-[#292620] sm:px-8 lg:px-[5%]"
+    >
+      <div className="mx-auto w-full max-w-[88.75rem]">
+        <header
+          data-portfolio-header
+          className="mb-6 flex flex-col gap-3.5 border-b border-[#D8CCBB] pb-6 sm:mb-8 sm:gap-5 sm:pb-7 lg:flex-row lg:items-end lg:justify-between lg:gap-8"
+        >
+          <div>
+            <p className="flex items-center gap-3 text-xs font-bold tracking-[0.15em] text-[#725429] uppercase">
+              <span aria-hidden="true" className="h-px w-7 bg-[#A67A3C]" />
+              Selected projects
+            </p>
+            <h2
+              id={sectionHeadingId}
+              className="clash-display mt-3 text-[clamp(2.5rem,5.6vw,4.875rem)] leading-[0.98] font-medium tracking-[-0.035em]"
+            >
+              Book cover <span className="text-[#845E2D]">design</span>
+            </h2>
           </div>
-          <h2 className="clash-display mt-3 max-w-full break-words text-balance text-[2rem] font-medium leading-[1.1] text-[#282828] sm:text-[clamp(2.25rem,4.2vw,3.5rem)]">
-            I Design Book Covers with Purpose.
-          </h2>
-          <p className="urbanist mt-3 max-w-2xl text-base leading-[1.7] text-[#777777]">
-            Every title calls for a different visual approach. Here are selected covers I’ve designed to communicate a book&apos;s subject and tone clearly to potential readers.
-          </p>
-          </div>
-          {slider ? (
-            <div className="flex shrink-0 items-center justify-between gap-4 lg:flex-col lg:items-end lg:gap-3">
-              <p className="urbanist text-sm tracking-wide text-[#777777] sm:text-base">BOOK COVERS I’VE DESIGNED</p>
-              <div className="flex items-center gap-2">
+
+          <div className="flex items-end justify-between gap-4 sm:gap-6">
+            <p className="max-w-[31ch] text-base leading-relaxed text-[#62574A] sm:text-lg">
+              I design covers that communicate a book&rsquo;s subject and tone at a glance.
+            </p>
+            {slider && (
+              <div className="flex shrink-0 items-center gap-2">
                 <button
                   type="button"
                   aria-label="Previous projects"
-                  aria-controls="projects-slider"
+                  aria-controls={carouselId}
                   onClick={() => scrollProjects(-1)}
                   disabled={!canScrollPrevious}
-                  className="grid h-11 w-11 place-items-center rounded-full border border-[#282828]/20 bg-white text-[#282828] transition-colors hover:border-[#282828] hover:bg-[#282828] hover:text-white disabled:cursor-not-allowed disabled:opacity-40 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#A87932]"
+                  className={carouselButtonClassName}
                 >
                   <FiArrowLeft data-button-arrow="left" aria-hidden="true" size="1.25rem" />
                 </button>
                 <button
                   type="button"
                   aria-label="Next projects"
-                  aria-controls="projects-slider"
+                  aria-controls={carouselId}
                   onClick={() => scrollProjects(1)}
                   disabled={!canScrollNext}
-                  className="grid h-11 w-11 place-items-center rounded-full border border-[#282828]/20 bg-white text-[#282828] transition-colors hover:border-[#282828] hover:bg-[#282828] hover:text-white disabled:cursor-not-allowed disabled:opacity-40 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#A87932]"
+                  className={carouselButtonClassName}
                 >
                   <FiArrowRight data-button-arrow="right" aria-hidden="true" size="1.25rem" />
                 </button>
               </div>
-            </div>
-          ) : (
-            <p className="urbanist shrink-0 text-base tracking-wide text-[#777777]">BOOK COVERS I’VE DESIGNED</p>
-          )}
+            )}
+          </div>
         </header>
 
         <div
-          id={slider ? "projects-slider" : undefined}
+          id={slider ? carouselId : undefined}
           ref={slider ? carouselRef : undefined}
-          role="region"
-          aria-label="Portfolio projects"
-          tabIndex={0}
+          role={slider ? "region" : undefined}
+          aria-label={slider ? "Project carousel" : undefined}
+          tabIndex={slider ? 0 : undefined}
           className={
             slider
-              ? "scrollbar-hidden -mx-4 flex snap-x snap-mandatory scroll-px-4 scroll-smooth gap-5 overflow-x-auto overscroll-x-contain px-4 pb-4 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#D9B061] sm:-mx-6 sm:scroll-px-6 sm:gap-6 sm:px-6 lg:mx-0"
-              : "-mx-4 flex snap-x snap-mandatory scroll-px-4 gap-5 overflow-x-auto overscroll-x-contain px-4 pb-4 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#D9B061] [scrollbar-width:thin] sm:-mx-6 sm:scroll-px-6 sm:gap-6 sm:px-6 lg:mx-0 lg:grid lg:grid-cols-3 lg:gap-x-7 lg:gap-y-10 lg:overflow-visible lg:p-0"
+              ? "-mx-5 flex snap-x snap-mandatory scroll-px-5 gap-4 overflow-x-auto overscroll-x-contain px-5 pt-1 pb-4 [scrollbar-color:#A68B61_#E9DFCF] [scrollbar-width:thin] focus-visible:outline-2 focus-visible:-outline-offset-2 focus-visible:outline-[#785727] sm:-mx-8 sm:scroll-px-8 sm:gap-6 sm:px-8 lg:mx-0 lg:scroll-px-0 lg:px-0"
+              : "grid grid-cols-1 gap-5 sm:grid-cols-2 sm:gap-6 lg:grid-cols-3 xl:grid-cols-4"
           }
         >
           {projects.map((project) => (
-            <ProjectCard key={project.title} project={project} slider={slider} />
+            <ProjectCard key={project.id} project={project} slider={slider} />
           ))}
         </div>
 
-        <div className="mt-9 flex flex-col items-center justify-between gap-5 border-t border-[#D9D9D5] pt-7 text-center sm:mt-10 sm:flex-row sm:text-left">
-          <p className="clash-display text-base font-medium text-[#282828]">Have a story you’d like me to help bring to life?</p>
+        <div className="mt-8 flex flex-col items-start justify-between gap-4 rounded-3xl bg-[#282521] bg-[radial-gradient(ellipse_at_right_top,#4B3A25,transparent_70%)] px-6 py-6 text-[#FFFFF3] sm:mt-10 sm:flex-row sm:items-center sm:px-8">
+          <p className="clash-display text-xl leading-tight font-medium sm:text-2xl">
+            Have a book in the works?
+          </p>
           <a
             href={calendlyBookingUrl}
             data-portfolio-cta
-            className="urbanist inline-flex items-center gap-2 rounded-full bg-[#D9B061] py-1.5 pl-4 pr-1.5 text-[1rem] font-medium text-[#282828] shadow-[0_0.5rem_1rem_rgba(0,0,0,0.2)] transition-all duration-200 hover:bg-accent-hover hover:shadow-[0_0.6875rem_1.25rem_rgba(0,0,0,0.22)] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#282828] "
+            className="inline-flex min-h-12 shrink-0 items-center gap-3 rounded-full bg-[#D9B061] py-1.5 pr-1.5 pl-4 font-bold text-[#282521] hover:bg-[#E4BA6A] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#E4BA6A]"
           >
-            Plan Your Book Cover
-            <span className="flex h-7 w-7 items-center justify-center rounded-full bg-[#282828] text-lg leading-none text-[#D9B061]">
-              <FiArrowUpRight data-button-arrow="up-right" aria-hidden="true" />
+            Plan your book cover
+            <span className="grid size-9 shrink-0 place-items-center rounded-full bg-[#282521] text-[#E4BA6A]">
+              <FiArrowUpRight data-button-arrow="up-right" aria-hidden="true" size="1.125em" />
             </span>
           </a>
         </div>
