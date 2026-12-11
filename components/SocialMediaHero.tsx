@@ -13,9 +13,11 @@ import { useSectionReveal } from "@/components/social-media/useSectionReveal";
 import { calendlyBookingUrl } from "@/lib/links";
 
 const platforms = [
-  { label: "Instagram", Icon: FiInstagram },
-  { label: "Facebook", Icon: FiFacebook },
-  { label: "LinkedIn", Icon: FiLinkedin },
+  {
+    label: "LinkedIn",
+    href: "https://www.linkedin.com/in/megan-manicom-authorstrategist/",
+    Icon: FiLinkedin,
+  },
 ];
 
 export default function SocialMediaHero() {
@@ -91,10 +93,11 @@ export default function SocialMediaHero() {
               Where I help you show up
             </p>
             <div className="mt-3 flex flex-wrap gap-2.5">
-              {platforms.map(({ label, Icon }) => (
-                <span
+              {platforms.map(({ label, href, Icon }) => (
+                <a
                   key={label}
-                  className="urbanist inline-flex items-center gap-2 rounded-full border border-[#E7E1D5] bg-white/70 px-3.5 py-2 text-sm text-[#4F4F4F]"
+                  href={href}
+                  className="urbanist inline-flex items-center gap-2 rounded-full border border-[#E7E1D5] bg-white/70 px-3.5 py-2 text-sm text-[#4F4F4F] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#282828]"
                 >
                   <Icon
                     aria-hidden="true"
@@ -102,7 +105,7 @@ export default function SocialMediaHero() {
                     className="text-[#946A24]"
                   />
                   {label}
-                </span>
+                </a>
               ))}
             </div>
           </div>
