@@ -1,7 +1,7 @@
 import Image from "next/image";
 import Link from "next/link";
 import { FiArrowUpRight, FiLinkedin } from "react-icons/fi";
-import brandLogo from "../public/Megan_Manicom_Website_PNG.png";
+import brandLogo from "../public/Megan white logo.png";
 
 const navigation = [
   { label: "Home", href: "/" },
@@ -58,7 +58,7 @@ export default function Footer() {
               <Image
                 src={brandLogo}
                 alt=""
-                className="h-auto w-30 md:w-38"
+                className="h-auto w-44 sm:w-52 md:w-64"
               />
             </Link>
             <p className="max-w-[28ch] text-sm leading-relaxed text-[#D2CEC5]">
