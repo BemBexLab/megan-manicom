@@ -1,8 +1,5 @@
-"use client";
-
 import Image from "next/image";
 import { FiArrowUpRight } from "react-icons/fi";
-import { useSectionReveal } from "@/components/social-media/useSectionReveal";
 
 type CreativeSample = {
   title: string;
@@ -35,17 +32,14 @@ const creativeSamples: CreativeSample[] = [
 ];
 
 export default function SocialCreativeWork() {
-  const sectionRef = useSectionReveal<HTMLElement>();
-
   return (
     <section
-      ref={sectionRef}
       id="creative-work"
       aria-labelledby="social-creative-heading"
       className="section-spacing w-full bg-[#FBFAF7] px-5 sm:px-[5.1%]"
     >
       <div className="mx-auto w-full max-w-7xl">
-        <header data-reveal-item className="mb-9 max-w-3xl sm:mb-12">
+        <header className="mb-9 max-w-3xl sm:mb-12">
           <p className="urbanist text-sm font-medium text-[#946A24] sm:text-base">
             Selected books and reviews
           </p>
@@ -64,7 +58,6 @@ export default function SocialCreativeWork() {
           {creativeSamples.map((sample, index) => (
             <article
               key={sample.title}
-              data-reveal-item
               className="group flex min-w-0 flex-col rounded-[1.5rem] border border-[#E8E1D5] bg-white p-3 shadow-[0_0.5rem_1.75rem_rgba(46,38,24,0.045)] transition duration-300 hover:-translate-y-1 hover:shadow-[0_1rem_2.25rem_rgba(46,38,24,0.11)]"
             >
               <div className="relative isolate aspect-[4/5] overflow-hidden rounded-[1.1rem] bg-[#ECE6DA]">
@@ -98,7 +91,6 @@ export default function SocialCreativeWork() {
         </div>
 
         <div
-          data-reveal-item
           className="mt-6 flex flex-col gap-4 rounded-2xl border border-[#E7E3DA] bg-[#F7F5EF] p-5 sm:flex-row sm:items-center sm:justify-between sm:px-6"
         >
           <p className="urbanist max-w-3xl text-sm leading-[1.7] text-[#666666]">
