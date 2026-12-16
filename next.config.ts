@@ -15,6 +15,12 @@ const nextConfig: NextConfig = {
       },
       {
         protocol: "https",
+        hostname: "cdnec.sanmin.com.tw",
+        pathname: "/product_images/**",
+        search: "",
+      },
+      {
+        protocol: "https",
         hostname: "images.unsplash.com",
         pathname: "/photo-1455390582262-044cdead277a",
       },

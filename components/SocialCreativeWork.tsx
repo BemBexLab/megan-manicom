@@ -4,33 +4,33 @@ import Image from "next/image";
 import { FiArrowUpRight } from "react-icons/fi";
 import { useSectionReveal } from "@/components/social-media/useSectionReveal";
 
-const creativeSamples = [
+type CreativeSample = {
+  title: string;
+  author: string;
+  image: string;
+};
+
+const creativeSamples: CreativeSample[] = [
   {
-    label: "Content direction",
-    title: "Start with the message",
-    description:
-      "I bring the goal, audience, and plan into one clear content direction.",
-    image: "/0c2c7797fabb6552fe2de813d20747ddd623d7db.webp",
-    alt: "Social content strategy concept displayed on a laptop",
-    imageClass: "object-cover object-center",
+    title: "Restoration of Judah, From Distractions to Dominion",
+    author: "Dr. Ibrahim Dakubu",
+    image: "https://cdnec.sanmin.com.tw/product_images/890/890549203.jpg",
   },
   {
-    label: "Promotion creative",
-    title: "Give an offer a visual moment",
-    description:
-      "I design promotional artwork to make an offer easy to notice and understand.",
-    image: "/547ad26614441f4e48ee3ef03e7b75e0bf59a408.webp",
-    alt: "Tablet mockup showing a pink promotional campaign graphic",
-    imageClass: "object-cover object-center",
+    title: "The Quiet ReWrite: How Startups, AI and Cloud Are Rewriting Healthcare",
+    author: "Srinivas Jonnalagedda",
+    image: "https://cdnec.sanmin.com.tw/product_images/899/899697174.jpg",
   },
   {
-    label: "Feed planning",
-    title: "Make each post part of a whole",
-    description:
-      "I plan post formats to work together across a channel, rather than treating each one in isolation.",
-    image: "/home/Rectangle 4.webp",
-    alt: "A grid of sample social media post designs arranged as a feed",
-    imageClass: "object-cover object-center",
+    title:
+      "Finding Purpose and Passion in Small Business: Inspiring Stories of Authentic American Heroes",
+    author: "Stephen Sullivan",
+    image: "https://cdnec.sanmin.com.tw/product_images/899/899804641.jpg",
+  },
+  {
+    title: "The Spiral Protocol",
+    author: "Ronnie Sacco",
+    image: "https://cdnec.sanmin.com.tw/product_images/176/176467102.jpg",
   },
 ];
 
@@ -42,50 +42,55 @@ export default function SocialCreativeWork() {
       ref={sectionRef}
       id="creative-work"
       aria-labelledby="social-creative-heading"
-      className="section-spacing w-full bg-white px-5 sm:px-[5.1%]"
+      className="section-spacing w-full bg-[#FBFAF7] px-5 sm:px-[5.1%]"
     >
-      <div className="mx-auto w-full max-w-6xl">
-        <header data-reveal-item className="mb-8 max-w-3xl sm:mb-10">
+      <div className="mx-auto w-full max-w-7xl">
+        <header data-reveal-item className="mb-9 max-w-3xl sm:mb-12">
           <p className="urbanist text-sm font-medium text-[#946A24] sm:text-base">
-            Creative work &amp; advertisements
+            Selected books and reviews
           </p>
           <h2
             id="social-creative-heading"
             className="clash-display mt-2 text-balance text-[2rem] font-medium leading-[1.15] text-[#282828] sm:text-[clamp(2.25rem,4.2vw,3.5rem)]"
           >
-            I make creative choices with a clear job to do.
+            Stories made memorable at first glance.
           </h2>
           <p className="urbanist mt-3 max-w-2xl text-base leading-[1.7] text-[#666666]">
-            I connect the message, visual, and format choices so your social
-            content supports a larger goal.
+            A selection of covers and author projects from my creative work.
           </p>
         </header>
 
-        <div className="grid gap-5 md:grid-cols-2 lg:grid-cols-3">
-          {creativeSamples.map((sample) => (
+        <div className="grid items-stretch gap-6 sm:grid-cols-2 lg:grid-cols-3 lg:gap-7">
+          {creativeSamples.map((sample, index) => (
             <article
               key={sample.title}
               data-reveal-item
-              className="group flex min-w-0 flex-col overflow-hidden rounded-[1.25rem] border border-[#E7E3DA] bg-[#FBFAF7] transition-shadow duration-300 hover:shadow-[0_1rem_2.5rem_rgba(40,40,40,0.09)]"
+              className="group flex min-w-0 flex-col rounded-[1.5rem] border border-[#E8E1D5] bg-white p-3 shadow-[0_0.5rem_1.75rem_rgba(46,38,24,0.045)] transition duration-300 hover:-translate-y-1 hover:shadow-[0_1rem_2.25rem_rgba(46,38,24,0.11)]"
             >
-              <div className="relative aspect-[4/3] overflow-hidden bg-[#ECEAE5]">
+              <div className="relative isolate aspect-[4/5] overflow-hidden rounded-[1.1rem] bg-[#ECE6DA]">
+                <div
+                  aria-hidden="true"
+                  className="absolute inset-0 bg-[radial-gradient(ellipse_at_50%_38%,rgba(255,255,255,0.9),rgba(239,233,222,0.35)_55%,rgba(212,200,180,0.25))]"
+                />
                 <Image
                   src={sample.image}
-                  alt={sample.alt}
+                  alt={`${sample.title} book cover`}
                   fill
-                  sizes="(min-width: 1024px) 31vw, (min-width: 768px) 46vw, 92vw"
-                  className={`${sample.imageClass} transition-transform duration-500 group-hover:scale-[1.025]`}
+                  sizes="(min-width: 1024px) 31vw, (min-width: 640px) 46vw, 92vw"
+                  className="object-contain p-2 transition-transform duration-500 group-hover:scale-[1.035]"
                 />
               </div>
-              <div className="flex flex-1 flex-col p-5 sm:p-6">
-                <span className="urbanist w-fit rounded-full bg-[#F0E8D8] px-3 py-1 text-xs font-medium text-[#765A2D]">
-                  {sample.label}
-                </span>
-                <h3 className="clash-display mt-4 text-xl font-medium leading-[1.25] text-[#282828]">
+              <div className="flex flex-1 flex-col px-3 pb-3 pt-5 sm:px-4 sm:pb-4">
+                <p className="urbanist flex items-center gap-2 text-[0.6875rem] font-semibold uppercase tracking-[0.16em] text-[#946A24]">
+                  <span>{String(index + 1).padStart(2, "0")}</span>
+                  <span aria-hidden="true" className="h-px w-6 bg-[#D9B061]" />
+                  <span>Featured work</span>
+                </p>
+                <h3 className="clash-display mt-3 text-[1.35rem] font-medium leading-[1.2] text-[#282828] sm:text-2xl">
                   {sample.title}
                 </h3>
-                <p className="urbanist mt-2 text-sm leading-[1.7] text-[#6E6E6E]">
-                  {sample.description}
+                <p className="urbanist mt-4 border-t border-[#EAE4D9] pt-3 text-sm text-[#6E6E6E]">
+                  {sample.author}
                 </p>
               </div>
             </article>
