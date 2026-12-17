@@ -54,35 +54,31 @@ export default function SocialCreativeWork() {
           </p>
         </header>
 
-        <div className="grid items-stretch gap-6 sm:grid-cols-2 lg:grid-cols-3 lg:gap-7">
+        <div className="grid items-start gap-x-6 gap-y-10 sm:grid-cols-2 lg:gap-x-7 xl:grid-cols-4">
           {creativeSamples.map((sample, index) => (
             <article
               key={sample.title}
-              className="group flex min-w-0 flex-col rounded-[1.5rem] border border-[#E8E1D5] bg-white p-3 shadow-[0_0.5rem_1.75rem_rgba(46,38,24,0.045)] transition duration-300 hover:-translate-y-1 hover:shadow-[0_1rem_2.25rem_rgba(46,38,24,0.11)]"
+              className="group flex min-w-0 flex-col"
             >
-              <div className="relative isolate aspect-[4/5] overflow-hidden rounded-[1.1rem] bg-[#ECE6DA]">
-                <div
-                  aria-hidden="true"
-                  className="absolute inset-0 bg-[radial-gradient(ellipse_at_50%_38%,rgba(255,255,255,0.9),rgba(239,233,222,0.35)_55%,rgba(212,200,180,0.25))]"
-                />
+              <div className="relative isolate aspect-[4/5] overflow-hidden bg-[#EEEAE2]">
                 <Image
                   src={sample.image}
                   alt={`${sample.title} book cover`}
                   fill
-                  sizes="(min-width: 1024px) 31vw, (min-width: 640px) 46vw, 92vw"
-                  className="object-contain p-2 transition-transform duration-500 group-hover:scale-[1.035]"
+                  sizes="(min-width: 1280px) 22vw, (min-width: 640px) 46vw, 92vw"
+                  className="object-contain p-2 transition-transform duration-500 group-hover:scale-[1.02]"
                 />
               </div>
-              <div className="flex flex-1 flex-col px-3 pb-3 pt-5 sm:px-4 sm:pb-4">
+              <div className="flex flex-1 flex-col border-t border-[#DED7CA] pt-4">
                 <p className="urbanist flex items-center gap-2 text-[0.6875rem] font-semibold uppercase tracking-[0.16em] text-[#946A24]">
                   <span>{String(index + 1).padStart(2, "0")}</span>
                   <span aria-hidden="true" className="h-px w-6 bg-[#D9B061]" />
                   <span>Featured work</span>
                 </p>
-                <h3 className="clash-display mt-3 text-[1.35rem] font-medium leading-[1.2] text-[#282828] sm:text-2xl">
+                <h3 className="clash-display mt-3 text-[1.3rem] font-medium leading-[1.2] text-[#282828] sm:text-[1.4rem]">
                   {sample.title}
                 </h3>
-                <p className="urbanist mt-4 border-t border-[#EAE4D9] pt-3 text-sm text-[#6E6E6E]">
+                <p className="urbanist mt-3 text-sm text-[#6E6E6E]">
                   {sample.author}
                 </p>
               </div>
@@ -91,7 +87,7 @@ export default function SocialCreativeWork() {
         </div>
 
         <div
-          className="mt-6 flex flex-col gap-4 rounded-2xl border border-[#E7E3DA] bg-[#F7F5EF] p-5 sm:flex-row sm:items-center sm:justify-between sm:px-6"
+          className="mt-10 flex flex-col gap-4 border-y border-[#DED7CA] py-5 sm:flex-row sm:items-center sm:justify-between"
         >
           <p className="urbanist max-w-3xl text-sm leading-[1.7] text-[#666666]">
             I shape each campaign around its audience, message, and goal, then
