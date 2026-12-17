@@ -41,7 +41,7 @@ export default function SocialCreativeWork() {
       <div className="mx-auto w-full max-w-7xl">
         <header className="mb-9 max-w-3xl sm:mb-12">
           <p className="urbanist text-sm font-medium text-[#946A24] sm:text-base">
-            Selected books and reviews
+            Creative work & advertisements
           </p>
           <h2
             id="social-creative-heading"
