@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import PageHero from "@/components/PageHero";
+import { contactEmail } from "@/lib/links";
 
 export const metadata: Metadata = {
   title: "Privacy Policy",
@@ -46,9 +47,8 @@ export default function PrivacyPolicyPage() {
               <p className="urbanist mt-3 text-base leading-[1.7] text-[#666666]">
                 Submitting opens your device&apos;s configured email app. Your
                 details are sent only if you choose to send the email. If you
-                do, the message goes to mmanicom85@outlook.com and
-                meganmanicom844@gmail.com, and is handled through the email
-                services involved in sending and receiving it.
+                do, the message goes to {contactEmail} and is handled through
+                the email services involved in sending and receiving it.
               </p>
             </article>
             <article className="rounded-2xl border border-[#E5E5E5] bg-white p-5 sm:p-6 md:col-span-2">
@@ -57,8 +57,7 @@ export default function PrivacyPolicyPage() {
               </h3>
               <p className="urbanist mt-3 text-base leading-[1.7] text-[#666666]">
                 If you have a question about information you’ve sent me by
-                email, you can write to mmanicom85@outlook.com or
-                meganmanicom844@gmail.com.
+                email, you can write to {contactEmail}.
               </p>
             </article>
           </div>

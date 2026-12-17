@@ -4,6 +4,7 @@ import { useEffect, useRef } from "react";
 import gsap from "gsap";
 import Link from "next/link";
 import { FiArrowUpRight } from "react-icons/fi";
+import { emailMailtoHref } from "@/lib/links";
 
 type PageHeroProps = {
   heading: string;
@@ -89,7 +90,7 @@ export default function PageHero({
             {text}
           </p>
           <Link
-            href="mailto:mmanicom85@outlook.com,meganmanicom844@gmail.com"
+            href={emailMailtoHref}
             data-pagehero-cta
             className="urbanist group mx-auto mt-5 inline-flex min-h-[2.75rem] items-center justify-center gap-[0.375rem] whitespace-nowrap rounded-full bg-[#282828] py-1.5 pl-3.5 pr-1.5 text-[0.875rem] leading-none font-normal text-[#D9B061] shadow-[0_0.375rem_0.75rem_rgba(0,0,0,0.2)] transition-all duration-200 hover:bg-[#D9B061] hover:text-[#282828] hover:shadow-[0_0.5625rem_1.125rem_rgba(0,0,0,0.2)] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#a36e3d] sm:mt-6 min-[900px]:min-h-[3rem] min-[900px]:px-4 min-[900px]:text-base"
           >

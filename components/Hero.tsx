@@ -6,6 +6,7 @@ import { ScrollTrigger } from "gsap/ScrollTrigger";
 import Image from "next/image";
 import Link from "next/link";
 import { FiArrowUpRight } from "react-icons/fi";
+import { emailMailtoHref } from "@/lib/links";
 import heroPortrait from "../public/9415e7633ca7fb19f274a37c18a548db84e9b88d.webp";
 import "./Hero.css";
 
@@ -102,7 +103,7 @@ export default function HeroSection() {
             speakers, and businesses to bring books and content to the people
             they want to reach.
           </p>
-          <Link href="mailto:mmanicom85@outlook.com,meganmanicom844@gmail.com" className="hero-cta group">
+          <Link href={emailMailtoHref} className="hero-cta group">
             Tell Me About Your Project
             <span className="hero-cta-icon">
               <FiArrowUpRight data-button-arrow="up-right" aria-hidden="true" size="1.125rem" />

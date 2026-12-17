@@ -75,7 +75,7 @@ function StepCard({ step, index }: { step: ProcessStep; index: number }) {
   return (
     <article
       data-process-card
-      className={`relative z-10 flex min-h-[8.75rem] w-[min(84%,22.5rem)] min-w-0 shrink-0 snap-center flex-col justify-center break-words rounded-[1.5rem] border border-[#DDDDDD] bg-[#FBFBFB] px-4 py-5 shadow-[0_0.125rem_0.1875rem_rgba(0,0,0,0.10)] sm:w-[min(66%,26.25rem)] lg:min-h-[9.64cqw] lg:w-full lg:rounded-[1.93cqw] lg:p-[1.2cqw] ${stepPositions[index] ?? ""}`}
+      className={`relative z-10 flex w-[min(84%,22.5rem)] min-w-0 shrink-0 snap-center flex-col justify-center break-words rounded-[1.5rem] border border-[#DDDDDD] bg-[#FBFBFB] px-4 py-5 shadow-[0_0.125rem_0.1875rem_rgba(0,0,0,0.10)] sm:w-[min(66%,26.25rem)] lg:w-full lg:rounded-[1.93cqw] lg:p-[1.2cqw] ${stepPositions[index] ?? ""}`}
     >
       {step.number !== undefined && (
         <span className="clash-display mb-3 text-sm font-semibold leading-none text-[#282828] lg:mb-[0.9cqw] lg:text-[clamp(0.75rem,1.05cqw,0.9375rem)]">
@@ -90,7 +90,7 @@ function StepCard({ step, index }: { step: ProcessStep; index: number }) {
         tabIndex={0}
         data-lenis-prevent-wheel
         aria-label={`${step.title} details`}
-        className="mt-2 h-32 min-h-0 overflow-y-auto pr-2 [scrollbar-color:#D9B061_transparent] [scrollbar-width:thin] [&::-webkit-scrollbar]:w-[2px] [&::-webkit-scrollbar-track]:bg-transparent [&::-webkit-scrollbar-thumb]:rounded-full [&::-webkit-scrollbar-thumb]:bg-[#D9B061] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#D9B061] lg:mt-[0.39cqw]"
+        className="mt-2 min-w-0 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#D9B061] lg:mt-[0.39cqw]"
       >
         <p className="urbanist text-sm leading-[1.5] text-[#777777]">
           {step.text}

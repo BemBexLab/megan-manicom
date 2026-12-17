@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import PageHero from "@/components/PageHero";
+import { contactEmail } from "@/lib/links";
 
 export const metadata: Metadata = {
   title: "Terms of Service",
@@ -66,8 +67,7 @@ export default function TermsOfServicePage() {
               <p className="urbanist mt-3 text-base leading-[1.7] text-[#666666]">
                 Please do not copy or reuse text or images from this website
                 without permission from the relevant rights holder. For
-                questions about these terms, email me at
-                mmanicom85@outlook.com or meganmanicom844@gmail.com.
+                questions about these terms, email me at {contactEmail}.
               </p>
             </article>
           </div>

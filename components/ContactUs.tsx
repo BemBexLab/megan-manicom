@@ -11,23 +11,25 @@ import {
 import gsap from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
 import { FiArrowUpRight, FiCalendar, FiChevronDown } from "react-icons/fi";
-import { FaEnvelope, FaPhoneAlt } from "react-icons/fa";
-import { calendlyBookingUrl } from "@/lib/links";
+import { FaEnvelope, FaLinkedinIn, FaPhoneAlt } from "react-icons/fa";
+import { calendlyBookingUrl, contactEmail, emailMailtoHref } from "@/lib/links";
 
 const fieldClassName =
   "h-[2.625rem] w-full rounded-[0.8125rem] border border-[#C8C8C8] bg-transparent px-3 text-[0.8125rem] text-[#333333] outline-none placeholder:text-[#C6C6C6] focus:border-[#D9B061] focus:ring-1 focus:ring-[#D9B061]/30";
+
+const contactLinkClassName =
+  "group flex w-fit items-center gap-4 rounded-full text-[#777777] transition-colors hover:text-[#D9B061] focus-visible:rounded-md focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#a36e3d]";
+
+const contactIconClassName =
+  "flex h-9 w-9 shrink-0 items-center justify-center rounded-full bg-[#D9B061] text-[#282828] transition-colors group-hover:bg-accent-hover";
 
 export type ContactService = { value: string; label: string };
 type ContactEmailLink = { href: string; label: string };
 
 const defaultEmailLinks: ContactEmailLink[] = [
   {
-    href: "mailto:mmanicom85@outlook.com",
-    label: "mmanicom85@outlook.com",
-  },
-  {
-    href: "mailto:meganmanicom844@gmail.com",
-    label: "meganmanicom844@gmail.com",
+    href: emailMailtoHref,
+    label: contactEmail,
   },
 ];
 
@@ -302,21 +304,31 @@ export default function ContactUs({
             {phone && <a
               data-contact-link
               href={phone.href}
-              className="group flex w-fit items-center gap-4 rounded-full text-[#777777] transition-colors hover:text-[#D9B061] focus-visible:rounded-md focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#a36e3d]"
+              className={contactLinkClassName}
             >
-              <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-full bg-[#D9B061] text-[#282828] transition-colors group-hover:bg-accent-hover">
+              <span className={contactIconClassName}>
                 <FaPhoneAlt aria-hidden="true" size="0.875rem" />
               </span>
               <span className="urbanist text-[1rem]">{phone.label}</span>
             </a>}
+            <a
+              data-contact-link
+              href="https://www.linkedin.com/in/megan-manicom-authorstrategist"
+              className={contactLinkClassName}
+            >
+              <span className={contactIconClassName}>
+                <FaLinkedinIn aria-hidden="true" size="0.875rem" />
+              </span>
+              <span className="urbanist text-[1rem]">LinkedIn</span>
+            </a>
             {emailLinks.map((emailLink) => (
               <a
                 key={emailLink.href}
                 data-contact-link
                 href={emailLink.href}
-                className="group flex w-fit items-center gap-4 rounded-full text-[#777777] transition-colors hover:text-[#D9B061] focus-visible:rounded-md focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#a36e3d]"
+                className={contactLinkClassName}
               >
-                <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-full bg-[#D9B061] text-[#282828] transition-colors group-hover:bg-accent-hover">
+                <span className={contactIconClassName}>
                   <FaEnvelope aria-hidden="true" size="0.875rem" />
                 </span>
                 <span className="urbanist min-w-0 break-all text-[1rem]">
@@ -331,7 +343,7 @@ export default function ContactUs({
               href={cta.href}
               className="group mt-3 flex w-fit items-center gap-4 rounded-full text-[#777777] transition-colors hover:text-[#946A24] focus-visible:rounded-md focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#a36e3d]"
             >
-              <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-full bg-[#D9B061] text-[#282828] transition-colors group-hover:bg-accent-hover">
+              <span className={contactIconClassName}>
                 <FiCalendar aria-hidden="true" size="0.875rem" />
               </span>
               <span className="urbanist inline-flex items-center gap-1.5 text-[1rem] underline decoration-[#D9B061] decoration-1 underline-offset-4">
@@ -501,11 +513,8 @@ export default function ContactUs({
               <div role="alert" className="urbanist text-sm leading-[1.6] text-red-700">
                 <p>I couldn’t send your enquiry just now. You can email me directly:</p>
                 <div className="mt-1 flex flex-col items-start gap-1">
-                  <a className="underline underline-offset-2" href="mailto:mmanicom85@outlook.com">
-                    mmanicom85@outlook.com
-                  </a>
-                  <a className="underline underline-offset-2" href="mailto:meganmanicom844@gmail.com">
-                    meganmanicom844@gmail.com
+                  <a className="underline underline-offset-2" href={emailMailtoHref}>
+                    {contactEmail}
                   </a>
                 </div>
               </div>

@@ -1,9 +1,5 @@
 import nodemailer from "nodemailer";
-
-const recipients = [
-  "mmanicom85@outlook.com",
-  "meganmanicom844@gmail.com",
-];
+import { contactEmail } from "@/lib/links";
 
 const emailPattern = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
 
@@ -110,7 +106,7 @@ export async function POST(request: Request) {
   try {
     await transporter.sendMail({
       from,
-      to: recipients,
+      to: contactEmail,
       replyTo: submission.email,
       subject: `Website enquiry from ${fullName}`,
       text: [
